@@ -130,6 +130,12 @@ mcp.call("rendr_generate_video", {
   durationSeconds: 15,
   model: "seedance-2.0"
 });
+
+// 6. Full-Page Website Screenshot & Scraping (Firecrawl)
+mcp.call("rendr_firecrawl_screenshot", {
+  url: "https://searlesagro.com",
+  fullPage: true
+});
 ```
 
 ---
