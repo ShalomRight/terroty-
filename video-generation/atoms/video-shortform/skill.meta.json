@@ -1,0 +1,13 @@
+{
+  "id": "video-shortform",
+  "title": "Short-Form Video Clip Generator (5s - 15s)",
+  "tier": "atoms",
+  "domain": "video-generation",
+  "status": "active",
+  "endpoint": "https://rendr-mcp-app-dis5.vercel.app/mcp",
+  "tool_binding": "rendr_generate_video",
+  "agents": [
+    "Agent 7 (Cinematic Director)"
+  ],
+  "description": "Generates single 5-15s continuous motion clips using Kling 3.0 Pro and Seedance 2.0."
+}

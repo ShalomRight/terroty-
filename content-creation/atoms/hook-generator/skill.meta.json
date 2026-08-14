@@ -1,0 +1,13 @@
+{
+  "id": "hook-generator",
+  "title": "Hook Generator (Brendan Kane 3s Rules)",
+  "tier": "atoms",
+  "domain": "content-creation",
+  "status": "active",
+  "endpoint": "https://rendr-mcp-app-dis5.vercel.app/mcp",
+  "tool_binding": "rendr_generate_brand_script",
+  "agents": [
+    "Agent 3 (Content Strategist)"
+  ],
+  "description": "Generates 6-variation high-retention video and social hooks using pattern interrupts and curiosity gaps."
+}

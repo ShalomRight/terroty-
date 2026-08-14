@@ -1,0 +1,13 @@
+{
+  "id": "brand-positioning",
+  "title": "Brand Positioning (April Dunford + SB7)",
+  "tier": "composites",
+  "domain": "brand",
+  "status": "active",
+  "endpoint": "https://rendr-mcp-app-dis5.vercel.app/mcp",
+  "tool_binding": "rendr_generate_brand_script",
+  "agents": [
+    "Agent 2 (Brand Strategist)"
+  ],
+  "description": "Creates competitive positioning, category definition, and value differentiation."
+}

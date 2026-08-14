@@ -1,0 +1,1189 @@
+=== CH06: Video Transitions and Edit Categories (Pages 178–209) ===
+
+--- Page 178 ---
+The Four Major Categories of Transition Types
+Chapter Six  |  Video Transitions and Edit Categories  161
+4.	 Camera Angle – Whether you are working on a short narrative film or a 
+non-fiction program, you will generally dissolve between two shots that present 
+differing camera angles on the action, either from coverage within the same 
+scene or from two adjacent segments in the story. It is as if the audience can 
+“move about” the film space and observe different actions or locations from a 
+variety of camera angles at different times.
+Sometimes, you may need to collapse time for one long, continuous event 
+recorded from the same angle.
+Consider the following example from a fictional narrative film of a bank robber 
+who is “trapped” in his cabin hideout waiting for his partner to arrive. The scene 
+encompasses time from late afternoon to late evening with appropriate lighting 
+changes throughout. It is all shot from only one stationary camera angle: Backed 
+into the corner of the small space facing into the room. To compress time and 
+quickly show the escalating agitation of the man, the editor dissolves between 
+short portions of footage. From daylight through drawn shades to dim desk 
+lamp, the audience gets to watch the character move around the room, sit down, 
+lie down, check his phone, peek out the window, etc. – all over elapsed film time 
+via these multiple, slow dissolves. Dissolves collapsing time across long takes 
+is used very frequently in YouTube videos also. The camera sees the events or 
+processes from one, unchanging angle and the content creator extracts the 
+“boring bits” and uses dissolves across the remaining clip edits to sew together 
+the elapsed moments in time.
+5.	 Sound – It is customary to also mix the audio tracks of the two shots being 
+dissolved in what is often called an audio cross-fade. As the picture for Shot 
+A is dissolving away gradually under the incoming image of Shot B, the audio 
+tracks for Shot A are also fading down (growing quieter) while the audio tracks 
+for Shot B are fading up (growing louder). As discussed in Chapter Five, sound 
+bridges (audio tracks spanning across the cut point) may require long, slow audio 
+dissolves to properly blend the incoming audio element.
+The audio content of each track (outgoing A and incoming B) must be analyzed 
+closely for there may be an unwelcomed sound element living in the handle 
+(such as an off-camera sneeze, a dog bark, or the director calling a premature 
+“cut”). Picture tracks look fine in the visual dissolve, but the audio handle reveals 
+a problematic sound issue not present when the edit was a straight cut. Isolate 
+the problem sound to either the A-side or B-side and customize the placement or 
+duration of the audio cross-fade as required.
+
+
+--- Page 179 ---
+162  Grammar of the Edit
+6.	 Time – An important element in the efficacy of the dissolve is its duration, or 
+how long it lingers on screen. One second is usually the default duration for 
+dissolves in video-editing software, but a dissolve can last for as long as there 
+is visual material in each shot involved in the transition. In general, the dissolve 
+should last as long as is required for its purpose in the motion picture. A quick 
+dissolve of just a few overlapping frames, sometimes referred to as a soft cut, 
+might be preferable to an instantaneous straight cut – but beware that this can 
+imitate a jump cut. A long dissolve can be on screen for several seconds and 
+may, along the midpoint of this longer duration, appear more like a superimpo­
+sition of the two shots rather than a dissolve. If the story calls for such a visual 
+treatment of these two images uniting for this longer period, then so be it. Such 
+lingering dissolves often accompany slow-motion imagery, are used in “sad” 
+song music videos, and throughout beauty-shot B-roll montage segments in 
+YouTube videos.
+The dissolve allows the editor to play with time differently than the straight cut. If you 
+are editing a story that involves a flashback, you could dissolve from the last shot of 
+the present time to the first shot of the events from the past. The audience are softly 
+escorted through story time with the blending of these images and scenes. The dissolve 
+is also often used to create a montage of many different images of events over time. 
+For example, a full day at an amusement park can be condensed down into ten differ­
+ent shots that dissolve from one to the next. The final sequence lasts only 30 seconds 
+of screen time. Usually, such special treatments of visual material are planned by the 
+filmmakers from the outset of the project, but editors should feel free to experiment 
+with dissolving time if they find certain scenes to be too long or choose to rearrange 
+segments or sections of the originally proposed narrative.
+It is important to note that dissolves can also slow down time and manipulate the emo­
+tions of the audience when accompanied by slow-motion imagery. This technique is 
+often used in motion media commercial advertising of products, as a means of trying 
+to make them seem sexy, alluring, or delicious. In fiction filmmaking, you often see this 
+treatment of slowing down fast action to reveal the true efforts, emotions, and pain 
+of the subjects, such as in a boxing movie or in battle scenes. A romantic or maybe 
+an emotionally sad sequence can also use dissolves rather effectively to slow down 
+events and give the audience time to view and digest the meaning of the material. 
+The gradual transition from image to image softens the experience. It is said that the 
+dissolve is the “tear jerker” transition. Dissolves allow the viewer time to think and feel, 
+
+
+--- Page 180 ---
+The Four Major Categories of Transition Types
+Chapter Six  |  Video Transitions and Edit Categories  163
+and are associated with more thoughtful, languid, somber, ethereal, dreamy, or quietly 
+emotional responses to the visual story elements. This proves especially effective if the 
+slowly dissolving, slow-motion imagery is accompanied by slow tempo or “sad” music 
+on the soundtrack.
+As a technical reminder (expanding on a reference above), you should already be aware 
+that most video-editing software applications must “borrow” frames from the full 
+source clips to generate the dissolve of the requested duration at the cut point in the 
+sequence. Sometimes, the “hidden” frames within the handle (the tail of Shot A and 
+the head of Shot B) reveal visual or aural information that is not desired, such as a clap 
+slate in the shot or hearing the director call out, “Action” (Figure 6.6). There are methods 
+present in the software to address this, such as trimming the transition point earlier or 
+later, altering the dissolve duration, or adding a freeze frame for just a few frames at 
+the transition. It should be noted that all transition types, except the cut, require the 
+use of these handle frames, and the presence of unwanted picture and sound elements 
+should be closely monitored. The visual or aural blip (present for only fractions of a 
+second) can be maddening to discover, but locating and resolving the dissolve’s inherent 
+media issues must be done. An audience will detect these blips and wonder why they 
+are present. Massage them out of the transition and keep everyone happy.
+Dissolves can be used in any time-based motion media piece such as fictional nar­
+rative movies, television shows, music videos, vlogs, documentaries, animated car­
+toons, how-to’s, and wedding videos, etc. There was a time when you would have 
+been hard pressed to find dissolves in the daily broadcast news, but even factual 
+reporting has incorporated the “manipulative” transition – an indication of how the 
+rules of visual grammar are changing with our never-ending, 24-hour mobile access 
+to motion media.
+The Wipe
+The wipe may be thought of as a cross between a cut and a dissolve. It happens across 
+time like a dissolve, but it tends to be performed very quickly. You get to see both 
+images on the screen at once, as in a dissolve, but there is usually no superimposition 
+involved. Wipes are meant to be noticed by the audience and often appear as shapes, or 
+with other graphic elements associated with them. Wipes can sawtooth, iris, or spiral, 
+and move diagonally, horizontally, or vertically across the screen, replacing the previous 
+shot with a new shot (Figure 6.7).
+
+
+--- Page 181 ---
+164  Grammar of the Edit
+The wipe is most often used where:
+•	 There is a change in time
+•	 There is a change in location
+•	 There is no strong visual relationship between the outgoing and the incoming 
+images
+ 
+ 
+ 
+ 
+FIGURE 6.6  The two shots work well as a straight cut, but when a dissolve is added, the clap slate is revealed 
+in the frames borrowed from Shot B’s head handle. 
+
+
+[IMAGE_MARKER: images/fig_218_p181_04d77dba.jpeg]
+
+
+[IMAGE_MARKER: images/fig_219_p181_040e6b63.jpeg]
+
+
+[IMAGE_MARKER: images/fig_220_p181_766980c9.jpeg]
+
+
+[IMAGE_MARKER: images/fig_221_p181_f1c4b9be.jpeg]
+
+
+[IMAGE_MARKER: images/fig_222_p181_b4382daa.jpeg]
+
+
+[IMAGE_MARKER: images/fig_223_p181_8eb738c7.jpeg]
+
+
+[IMAGE_MARKER: images/fig_224_p181_c18ef9e9.jpeg]
+
+
+[IMAGE_MARKER: images/fig_225_p181_12daa7e2.jpeg]
+
+
+--- Page 182 ---
+The Four Major Categories of Transition Types
+Chapter Six  |  Video Transitions and Edit Categories  165
+•	 Projects call for more graphically visual, engaging, or fanciful treatments at 
+transitions
+•	 There is an ending to a scene, act, or program (as an “iris out to black” in silent 
+cinema)
+A good wipe, often a highly stylized transition effect, does not always demand consid­
+eration of the standard elements that lead to good edits.
+1.	 Information – Certainly, the shot wiping onto the screen will provide the 
+viewing audience with new information, but it need not be related to the 
+existing shot that is being wiped off. It is also possible to use a graphic (like 
+a team logo) or large-typeface text to wipe across the screen. This additional 
+visual wiping element provides even more information to the viewer – and can 
+often “mask” the otherwise awkward wiping motion as the shots transition 
+on screen.
+ 
+ 
+FIGURE 6.7  The wipe literally wipes one image off the screen and replaces it with a new one. Wipes may be 
+used as fast and fun transitions from any shot to any other shot. 
+
+
+[IMAGE_MARKER: images/fig_226_p182_8257fd05.jpeg]
+
+
+[IMAGE_MARKER: images/fig_227_p182_694549ea.jpeg]
+
+
+[IMAGE_MARKER: images/fig_228_p182_a4faee31.jpeg]
+
+
+[IMAGE_MARKER: images/fig_229_p182_38a3201e.jpeg]
+
+
+[IMAGE_MARKER: images/fig_230_p182_597054e7.jpeg]
+
+
+--- Page 183 ---
+166  Grammar of the Edit
+2.	 Motivation – The simple need for an editor to leave one location or one 
+segment of a program can be enough motivation for the use of a wipe. The 
+movement of an object in the outgoing shot may also provide motivation for a 
+certain shape, timing, or direction for a wipe effect. Sometimes, if you have no 
+purposeful way of getting from one place, time, or topic to another, you can use 
+a creative wipe to “entertain” the audience across the duration of the transition 
+and lead them to a totally new place, time, or topic. 
+Within the grammar of editing transitions, the wipe may be considered the 
+most fanciful way of moving around film time and film space. If the motivation 
+for the edit transition is to quicken the pace, then fast wipes are a fun and 
+stylized way to achieve this need-for-speed while changing the visual elements 
+of the motion picture.
+3.	 Composition – With careful planning, a clever filmmaker may conceive of 
+strong vertical or horizontal movements within the shot composition, and 
+a clever editor will turn these visual elements into what are called natural 
+wipes. Objects found within the action of the outgoing picture frames (typi­
+cally solid and vertically hard-edged, such as doorways, corners of buildings, or 
+a bus passing across the foreground) appear to push, pull, or in some way wipe 
+across the screen (either through object or camera movement). This provides 
+motivation for a “compositional” cut or a wipe to the next incoming shot. 
+Because there will be portions of two different shots on screen, it can be benefi­
+cial to have the compositions match, mirror, or balance one another in some way 
+during the wiping process. You may also find that the style or shape of the wiping 
+element is an interesting graphical composition in itself, and the shots just ending 
+and just beginning around the wipe do not require any special visual connection.
+4.	 Camera Angle – Much like the freedom offered by the images’ compositions 
+around the wipe, there is no real need to adhere to the differing camera angle 
+rules here. The wipe serves to literally wipe the slate clean from the previous 
+shot and introduce new visual content; camera angles are beside the point, 
+although you should still feel free to creatively explore your options.
+5.	 Sound – Depending on the type or style of wipe you choose to use, sound can 
+be treated as a straight cut, an L-cut, a J-cut, or a cross-fade at the transition. 
+Sound may lead the wiping shot or follow it. You have a great deal of freedom 
+in playing with how the audio behaves during the wipe. Depending on the type 
+of program being edited, it is often appropriate to give the wipe action its own 
+sound effect, such as a swoosh.
+
+
+--- Page 184 ---
+The Four Major Categories of Transition Types
+Chapter Six  |  Video Transitions and Edit Categories  167
+6.	 Time – Just as dissolves happen across time, wipes need to have durations 
+as well. Fast wipes can transition quickly from one shot to the next when the 
+tempo of the edited piece necessitates moving the story along rapidly. If the 
+edited show calls for slower, more lingering wipes, then they could last for 
+a second or more, although this may get tedious for a viewer. Fast and fun 
+is generally the way to go, but experiment to see if slower pacing works for 
+your project.
+The graphical wipe often acts as an energy enhancer, a fun distraction, or a visually 
+stimulating way to bridge two disparate and otherwise not easily joined segments of 
+a program. In classic Hollywood films of the 1930s (especially musicals), wipes were 
+a fanciful, graphically pleasing way to transition from one place or time to another. In 
+recent history, the Star Wars movies have used wipes rather effectively – often moti­
+vated by character or vehicle movements pulling or pushing the wipe transition across 
+the screen. They take the place of the more mundane dissolves and have more pep. 
+Within today’s motion media landscape, wipes can take on any shape or form and are 
+appropriate to use in most genres, such as non-fiction pieces, comedy, fantasy, sci-fi, 
+children’s programming, and even “fluff” news segments. They are less common in 
+dramatic, feature-length fiction filmmaking these days.
+The Fade
+If you have ever gone to the theater to see a stage play, you know that at the start 
+of Act I, the house lights dim down, the curtain opens, and the stage lights fade up 
+to reveal the setting and the actors. At the end of the scene, act, or play, the stage 
+lights fade down to darkness. Motion pictures and some sequences from television 
+programs also traditionally begin and end with a fade. If you have ever read a screen­
+play, you probably saw that the first line was FADE IN and the last line was FADE OUT. 
+This is like the fade up and fade down lighting cue in the theater. The movie screen 
+starts out entirely black and then the black gradually disappears as we fade into the 
+fully visible image signaling that the story has begun. As a fade-out, the frames of 
+the images at the end of your show gradually fade into a fully opaque black screen 
+signaling that the segment or story has ended. Fades can take on any color in your 
+video-editing software (with the default color usually being black), but most often you 
+will see black and occasionally white used professionally – although commercials or 
+other marketing videos may tie in the precise color of the corporate branding logo or 
+so forth.
+
+
+--- Page 185 ---
+168  Grammar of the Edit
+The fade-in is most often used:
+•	 At the beginning of a program
+•	 At the beginning of a chapter, scene, sequence, or act
+•	 Where there is a change in topic
+•	 Where there is a change in time
+•	 Where there is a change in location
+The fade-out is most often used:
+•	 At the end of a program
+•	 At the end of a chapter, scene, sequence, or act
+•	 Where there is a need to change topics
+•	 Where there is a change in time
+•	 Where there is a change in location
+For a fade to be most effective, the following elements should be considered:
+1.	 Motivation – The fact that the motion picture is beginning motivates the 
+use of a fade-in, and when you have reached the end of a segment or act, it 
+is acceptable to fade out. That is motivation enough for the fade. A fade-out 
+followed immediately by a fade-in at the cut point is often called a dip to 
+black or kissing black and serves as a means of slowing the pacing between 
+segments – like a long, slow blink of your eyes (Figure 6.8).
+2.	 Composition – It can be very helpful in achieving a clean fade-in or fade-out 
+to use shots that will either begin or end (or both) with a low-contrast image. 
+Compositionally speaking, you would not wish to have prominent areas of dark 
+and light within the frame, because as the opacity gradually takes the video image 
+away toward black or fills it in from darkness, the discrepancy between the very 
+prominent light and dark areas of the high-contrast frame will create an imbalance 
+in brightness and make the fading action appear uneven or poorly timed.
+3.	 Sound – It is traditional to have the sound levels rise under the brightening 
+picture of the fade-in. The audio should also fade as the picture exhibits the 
+fade-to-black or fade-out at the end. If a fade-out from one scene lingers on the 
+all-black screen, it is often acceptable to fade up the new audio of the yet-to-be-
+seen next segment before the picture track fade-in occurs. This is an example of 
+sound leading picture.
+
+
+--- Page 186 ---
+The Four Major Categories of Transition Types
+Chapter Six  |  Video Transitions and Edit Categories  169
+4.	 Time – Like the dissolve and the wipe, the fade requires an appropriate duration. 
+Depending on the project, it could last anywhere from half a second to several 
+seconds. Usually, you will just feel what the right amount of time is because staring 
+at an all-black screen for too long, without any new information on the audio track, 
+will feel off-putting. This is a good example of when you should listen to your gut 
+and feel the appropriate beats to establish contextually appropriate timing.
+ 
+ 
+ 
+FIGURE 6.8  The fade-out ends one segment and leads the viewer to new visual material as it transitions 
+through a fade-in at the head of the first shot in the next segment. (Photo credit: G – Mike Neilan) 
+
+
+[IMAGE_MARKER: images/fig_231_p186_2e16af06.jpeg]
+
+
+[IMAGE_MARKER: images/fig_232_p186_d9b4c2f4.jpeg]
+
+
+[IMAGE_MARKER: images/fig_233_p186_8dd4bd62.jpeg]
+
+
+[IMAGE_MARKER: images/fig_234_p186_aa3a45b6.jpeg]
+
+
+[IMAGE_MARKER: images/fig_235_p186_10d08a00.jpeg]
+
+
+[IMAGE_MARKER: images/fig_236_p186_12401337.jpeg]
+
+
+--- Page 187 ---
+170  Grammar of the Edit
+The default duration for fade effects in most video-editing software is one sec­
+ond. This is obviously a good starting point for the duration, but you may wish 
+to go longer depending on the purpose of the fade at that point in the motion 
+media piece and the type or genre of show you are editing. Typically, a fade 
+does not require access to the master clip’s handle frames, but is applied to and 
+manipulates those frames already cut into the timeline at the tail or head of the 
+selected shot.
+Fade-ins and fade-outs have long been part of film language and standard tools of the 
+editor when starting or ending any motion picture project. They act as transitions into 
+and out of the dream-like state that is motion picture viewing.
+The Five Major Categories of Edit Types
+So far, we have explored three categories of shot types, 11 kinds of basic shots, six ele­
+ments that help to make a good edit possible, and four major categories of transitions. 
+Now, we are going to examine five categories of edit types encompassing the major 
+kinds of edits that can be performed with most material. Granted, the type of project 
+that you are editing will help you to decide which kinds of edits you will be able to 
+execute. Certain genres call for certain editorial treatments, but most programs could 
+be completed using one or more of these edit categories.
+Our five categories for the different types of edit are:
+•	 The action edit
+•	 The screen position edit
+•	 The form edit
+•	 The concept edit
+•	 The combined edit.
+In Chapter Five, six elements were outlined, consideration of which helps to make edits 
+stronger. The five categories listed above are all different types of edits; therefore, it 
+would hold that consideration of the same six elements should also benefit each type of 
+edit. Let us examine each one and provide some examples.
+The Action Edit
+The action edit is nearly always a straight cut. As its name implies, this category encom­
+passes edits between shots that depict continuous action or movement of subjects or 
+
+
+--- Page 188 ---
+The Five Major Categories of Edit Types
+Chapter Six  |  Video Transitions and Edit Categories  171
+objects. As a result, this type of edit may also be called a movement edit or a continu­
+ity edit. A general action edit scenario could be: Shot A showing a subject performing 
+an action in a long shot (LS) – CUT TO – Shot B depicting a continuation of that action 
+as seen from a different angle around the subject and in an MS. Performance of the 
+movements appears to be smooth and continuous across the cut. Time is unbroken.
+To demonstrate the action edit in a simple film narrative, let’s say we see an LS of a 
+woman, sitting at a cafe table, pick up a book and open it. She begins to lift the book 
+closer to her face. Then there is a cut to a new shot. After the cut, we are shown the 
+woman in CU (seen from a different horizontal angle) as she finishes lifting the book into 
+reading position. We can see the title on the cover and watch her eyes scan the pages 
+rapidly (Figure 6.9).
+The LS provides the audience with important information about the location, the sub­
+ject, and the time of day, how the woman is dressed, and what her actions are like: slow, 
+quick, smooth, or stylized. The new CU shot shows the book title and her eye movement 
+indicates that she is reading.
+In the LS, the woman will pick up the book from the cafe table and raise it closer to her 
+face. The action of lifting the book will be a good place to make the cut. The action is the 
+motivator, using the raising of the book to initiate a cut into the closer shot that reveals 
+the book’s title and the woman’s eyes.
+Regarding the composition of the shots, we find the arrangements of subject, objects, 
+and set dressing within the frame of the LS create a strong diagonal exterior space. 
+There are foreground, middle ground, and background layers. The CU shot offers 
+a centrally weighted frame with the details of the book taking up most of the space. 
+Although framing the woman toward the right may have been more in line with her 
+placement in the wider shot, the title of the book and the appearance of the woman’s 
+ 
+FIGURE 6.9  In this action edit, the lifting of the book up to the face motivates the cut. The book raise will begin 
+in the wide shot. This movement motivates the cut to the close-up, which shows the action complete. 
+
+
+[IMAGE_MARKER: images/fig_237_p188_45cdcf8f.jpeg]
+
+
+[IMAGE_MARKER: images/fig_238_p188_4cdee03f.jpeg]
+
+
+--- Page 189 ---
+172  Grammar of the Edit
+eyes are the most important things in this new shot. Their just-right-of-center framing is 
+working better for the “showing” of narrative information in this case.
+In the LS, the camera angle is on a 3/4 profile of the woman’s left cheek. In the CU, the 
+camera has moved around the arc and approaches her face with a more frontal fram­
+ing. The change in shot type helps, and the difference between the horizontal camera 
+angles of these two shots is more than adequate for the cut to appear natural.
+The most important aspect of the action edit is the continuity, and the continuity of 
+movement really should match at this cut point – hence the use of related terms “match 
+cut” and “matching action.” The coverage in the LS of our current example does provide 
+the action of the woman raising the book from the table and opening it in front of her 
+face. The CU repeats that same overlapping action of the book raising and opening, plus 
+it continues along with the woman’s eye movements across the pages.
+As the editor of this action edit, you would be free to cut and match the movement 
+of the book at any point during the action. It may be advised to show only the initial 
+movements of the action in Shot A and then have the remaining action complete itself 
+in Shot B. Furthermore, some suggest starting the second (continuing) shot three to five 
+frames before the actual frame of “best match” for still-frame continuity. The theory is 
+that those fractions of a second of screen action are “lost” as the viewer reorients her 
+or his vision to the different locations of objects continuing the movement within the 
+new screen content. Because you cut on action, the audience are less likely to perceive 
+the edit, and merely register the presentation of new information about the book and 
+about the woman’s eyes.
+Finally, because this is a street scene, the ambient sounds could be rather varied. 
+There should probably be some sounds associated with the background of the location: 
+Perhaps a bus driving by or a car horn honking here and there, plus the chirping of birds, 
+etc. You could even address the sound of the book being picked up or the pages turning 
+by adding some Foley effects of these actions once you move into the CU shot. The 
+sound bed should match across the cut.
+The action edit is quite common and can be used in very elaborate action hero chase 
+scenes or in very quiet, slow-moving melodramas. As long as there is a continuous 
+action or movement in the frame, the editor can use that to match the same action 
+from another coverage shot from the scene. Some recommend a one-third/two-thirds 
+approach, where you cut away from Shot A at a point where the action is one-third 
+complete and cut into Shot B when the matching action has two-thirds remaining. 
+
+
+--- Page 190 ---
+The Five Major Categories of Edit Types
+Chapter Six  |  Video Transitions and Edit Categories  173
+In practice, you are free to cut anywhere along the action that makes the edit work. 
+If you have adequately considered the six elements listed above, then the action edit 
+should be smooth and unobtrusive, and allow an uninterrupted visual flow for the story 
+unfolding on the screen.
+The Screen Position Edit
+The screen position edit is sometimes called a directional edit or a placement 
+edit – “directional” because it helps to direct the viewer’s eyes around the screen, and 
+“placement” because it is the unique placement of subjects or objects in the two shots 
+cut together that makes the viewer’s eyes move around the frame. This type of edit can 
+be a cut, a dissolve, or even a wipe, but it is usually a cut if there is no passage of time 
+implied by the edit.
+The way that the shots of a scene are originally conceived (through storyboards or script 
+notes), composed, and recorded will help an editor to construct a screen position edit. 
+Two shots in the coverage were designed to lead the audience’s eyes around the screen. 
+Usually, one strong visual element occupies one side of the frame and casts its atten­
+tion, movement, or line toward the opposite side of the frame. Cutting to the new shot, 
+the object of attention is usually shown on the opposite side, fulfilling the viewer’s need 
+to see something occupy that visual space. The goal is to engage the audience physi­
+cally (eye movement around the screen image), mentally (seeking and finding new visual 
+information about characters and the plot), and emotionally (what you draw their eye to 
+in the new shot may be cute, horrific, breath-taking, etc.).
+A basic example of a screen position edit is the traditional two-person dialogue scene 
+shot with master scene technique. Beginning with a MLS, two people, in profile to cam­
+era, face one another and have a conversation. The standard coverage would call for 
+solo MSs and maybe MCUs of each of the two characters. When it is time to edit, you 
+could go from the wider two-shot into the solo MCU shot of Character A, who is shown 
+frame left. While speaking, his gaze is directed toward frame right. You cut to an MCU 
+shot of Character B, who is shown frame right looking frame left (Figure 6.10).
+The new, CU shot of Character B yields new information for the audience, in the look 
+on her face or in her eyes or in the words she chooses to say or not say. Any gesture by 
+Character A, or even the line of dialogue being uttered, would be a motivator for the cut. 
+The mirrored screen position satisfies the composition category. The audience had their 
+eyes over on frame left for Character A and then had to move them across the screen 
+at the cut point to observe Character B in the new shot. The camera angles around the 
+
+
+--- Page 191 ---
+174  Grammar of the Edit
+shooting arc are significantly different. Continuity of dialogue delivery is achieved with 
+the cut, which also means that the sound is continuous as well. Not every screen posi­
+tion edit will take into account all six of the edit elements, but this simple example does.
+The Form Edit
+The form edit is best described as a transition from a shot that has a pronounced shape, 
+color, or dimensional composition, to another shot that has a similar shape, color, or 
+dimensional composition. These types of edits are usually preconceived during the writ­
+ing or pre-production phase because the visual elements that will match require the cor­
+rect treatment of composition and, sometimes, screen direction. Rarely is the form edit 
+just blind luck on the part of the editor, but it can happen, so watch for the opportunity 
+in the visual material. Form edits are sometimes called graphic edits.
+If using sound as the motivation, the form edit can be a straight cut, but in most cases, 
+the transition will be a dissolve. This is particularly true when there is a change of 
+location and/or perhaps a change in time from one shot to the next. The term “match 
+dissolve” is often used to describe this type of form edit. Our werewolf eye-pupil/
+full-moon dissolve mentioned earlier is a good example.
+A simple scenario will serve to demonstrate a form edit. In a story about a man returning 
+to his small rural village after finding success in the big city, we experience a series of 
+CU shots of a jet plane tire, a car tire, a bicycle tire, and a wagon wheel. The objects 
+are also spinning counterclockwise as they travel over the ground. The four circular 
+shapes are roughly the same size and occupy the center of the film frame in each shot. 
+Essentially, they all match. As the editor, if your goal is to condense the man’s travel 
+time, you could dissolve from one wheel shot into the next until you end up with the CU 
+of the wagon wheel (Figure 6.11). You could then cut to a shot of the man sitting among 
+some goats and dried corn stalks in the back of a mule-drawn wagon.
+ 
+FIGURE 6.10  The screen position edit in its most basic form. One subject is frame left while the other occupies 
+space over on frame right in the next shot. The eyes of the audience are directed across the screen at the edit 
+point following the sight lines. 
+
+
+[IMAGE_MARKER: images/fig_239_p191_7c466bfc.jpeg]
+
+
+[IMAGE_MARKER: images/fig_240_p191_7812f43f.jpeg]
+
+
+--- Page 192 ---
+The Five Major Categories of Edit Types
+Chapter Six  |  Video Transitions and Edit Categories  175
+The audience will understand that the dissolve transitions are condensing time. The 
+technological de-evolution of the wheel shapes will show the audience that the man 
+is moving further into the rural area of his home village. The consistency of shape and 
+composition helps to keep the viewer’s eye trained on the center of the screen and 
+allows the viewer the focus needed to comprehend the meaning. Modern audiences 
+would also be fine with accepting these shots joined as a series of quick cuts, if the 
+tempo of the “return to home” sequence needs to be faster. Supporting the audience’s 
+sense of location change, the sound elements will also change from very loud to rather 
+quiet as they either cross-fade into one another under the corresponding dissolving 
+pictures – or transition immediately under the straight-cuts. Music under this mini-
+montage could also be appropriate.
+Form edits are also often used in advertising and television commercials. It can be diffi­
+cult to deliver your message concisely in 30 seconds or less, so most often advertisers 
+try to show their message in easily understood graphical ways and with visual met­
+aphors. Take, for instance, a public service announcement (PSA) for an anti-smoking 
+campaign. The spot calls for a studio shot of several cigarette packs standing up in a 
+field of endless white. One pack is the most prominent, in front of all others. During the 
+spot, this shot dissolves into a shot of headstones at a cemetery. Each grave marker is 
+now positioned in the exact spot where the cigarette packs had been in the previous 
+shot (Figure 6.12).
+ 
+ 
+FIGURE 6.11  The form edit of the wheels dissolving into one another quickly takes the audience to new, and 
+increasingly rural, locations. 
+
+
+[IMAGE_MARKER: images/fig_241_p192_65f56754.jpeg]
+
+
+[IMAGE_MARKER: images/fig_242_p192_3c478f92.jpeg]
+
+
+[IMAGE_MARKER: images/fig_243_p192_e92f1d7f.jpeg]
+
+
+[IMAGE_MARKER: images/fig_244_p192_3775a129.jpeg]
+
+
+--- Page 193 ---
+176  Grammar of the Edit
+The audience can draw a conclusion from this form edit: That smoking cigarettes 
+may lead to an early death. Whatever the perceived message of this PSA, the use 
+of the form edit (match dissolve) is what helps the audience to interpret meaning. 
+The shapes are simple rectangles. The compositions match exactly. The juxtaposition 
+of these “charged objects” and their “union” during the dissolve generates a rather 
+clear meaning and also conveys the message smoothly and succinctly. Provided the 
+duration of the dissolve for this form edit is long enough, and the audio tracks work 
+together, the audience would be carried easily from one shot into the next thanks to 
+the matching shapes. This form edit may even work well as a straight cut, or a very 
+quick series of back-and-forth cuts flickering on the screen very rapidly, generating a 
+“lightning” flash effect.
+The Concept Edit
+The concept edit may stand alone as a purely mental suggestion. This type of edit is 
+sometimes called a dynamic edit, an idea edit, an intellectual edit, or intellectual 
+montage. The concept edit can take two shots of different content and, through the 
+juxtaposition of these visual elements at one particular time in a story, can generate 
+implied meaning not explicitly told in the story. This type of edit can cover changes in 
+place, time, people, and even the story itself, and it can do so without any obvious visual 
+break for the viewer.
+ 
+FIGURE 6.12  The form edit of the packs dissolving into the headstones generates a new meaning in the mind 
+of the viewer. 
+
+
+[IMAGE_MARKER: images/fig_245_p193_bd508375.jpeg]
+
+
+[IMAGE_MARKER: images/fig_246_p193_44d1870a.jpeg]
+
+
+[IMAGE_MARKER: images/fig_247_p193_5a140a92.jpeg]
+
+
+--- Page 194 ---
+The Five Major Categories of Edit Types
+Chapter Six  |  Video Transitions and Edit Categories  177
+Most often, the concept edit is planned by the filmmaker from an early stage of pic­
+ture development. He or she already knows that the two separate shots, when joined 
+together in the narrative at a certain point, will convey a mood, make some dramatic 
+emphasis, or even create an abstract idea in the mind of the viewer. It is rare, but not 
+impossible, for an editor to create a concept edit from footage that was not intended to 
+form a concept edit. Be forewarned, though, that these types of edits can be tricky, and 
+if the intended meaning is not clear to the viewer, then you may just contribute to an 
+unwanted interruption of the flow of visual information and cause confusion.
+The previous example of the cigarette packs and the gravestones is very much like a 
+concept edit. The idea that smoking may be bad for you stems from the picture of the 
+packs dissolving into the picture of the gravestones. Their blending on screen joins 
+them together in the mind of the viewer – formulating the concept that smoking can 
+lead to death.
+Another example of a concept edit would be the following scenario. Two couples are 
+out on a date and one woman announces to the group that she and her boyfriend are 
+now engaged to be married. The male friend turns to the newly engaged man and asks, 
+“So how does it feel to be getting married?” – CUT TO – A CU of a television screen; 
+an old black-and-white prison movie is playing and the inmate wears shackles around 
+his ankles – CUT TO – A wide shot of the engaged man and woman, sitting on a couch, 
+watching the old movie (Figure 6.13).
+ 
+FIGURE 6.13  The concept edit conjures an idea in the mind of the viewer through the juxtaposition of seem­
+ingly unrelated shots. Does the newly engaged man feel that marriage may be like a prison sentence? 
+
+
+[IMAGE_MARKER: images/fig_248_p194_1c639bfc.jpeg]
+
+
+[IMAGE_MARKER: images/fig_249_p194_f2e6bf4a.jpeg]
+
+
+[IMAGE_MARKER: images/fig_250_p194_d48be7ac.jpeg]
+
+
+--- Page 195 ---
+178  Grammar of the Edit
+Neither shot has anything to do with the other. The group shot of the couples at the 
+restaurant is in no way connected to the CU shot of the old prison movie. The insert 
+shot of the prison movie is only contextually related to the third shot of the living room 
+because that movie is playing on the TV in that physical space. The six elements need 
+not be considered here, for it is not the elements in the shots that make the concept 
+edit, but the effect of what happens in the viewer’s mind when these shots are joined 
+together at that time. Clearly, the engaged man is having some second thoughts about 
+the concept of marriage.
+Almost 100 years ago, filmmakers from Soviet Russia became entirely enamored of the 
+power that editing possesses over an audience’s reaction. They found that the mere 
+juxtaposition of the clip content created a new meaning in the mind of the viewer that 
+the content alone could not necessarily convey. Lev Kuleshov is famous for conducting a 
+film-editing experiment where he took the same CU clip of a man’s expressionless face 
+and intercut it with shots of a bowl of soup, an apparently dead child in a coffin, and an 
+attractive woman reclining on a sofa. When he showed this mini-sequence of unrelated 
+clips to audiences and asked them what they thought, the audiences overwhelmingly 
+assigned different emotions to the actor’s neutral facial expression: Hunger, sadness, 
+and desire. Thus was born the Kuleshov effect and the idea behind our concept edit 
+is based partly on this psychological reaction within an audience when they view juxta­
+posed images (Figure 6.14).
+The filmmaker Sergei Eisenstein helped to popularize the Soviet montage style of 
+story showing. He favored discontinuous action and often juxtaposed disconnected 
+imagery back-to-back-to-back in his sequences to get the audience to formulate 
+new meanings and new feelings in their own minds. Intellectual montage explored 
+this thought-inducing technique to the fullest. Some edits could generate clear and 
+common reactions within the audience, but others may have been more open to 
+interpretation or even too difficult or confusing to draw a real conclusion about 
+the intended meaning. Some argued that this ambiguity was also part of the pro­
+cess and anything that made a viewer think was a good outcome. Today, common 
+examples of the concept edit are not nearly as esoteric to decipher – for better or 
+for worse.
+The Combined Edit
+The combined edit can be a difficult edit to come by in edited programming because 
+it requires a good deal of pre-production planning on the part of the filmmaker. It would 
+
+
+--- Page 196 ---
+The Five Major Categories of Edit Types
+Chapter Six  |  Video Transitions and Edit Categories  179
+be rare that two unplanned shots could be cut into a combined edit by the editor alone. 
+The combined edit combines two or more of the four other types of edits. One transition 
+may contain an action edit combined with a screen position edit, and there may be a 
+form edit and a concept edit all in one.
+FIGURE 6.14  Our version of the Kuleshov effect. When these images are edited in motion across time, the audi­
+ence are likely to assign an emotional response to the otherwise neutral facial expression of the actor. The mere 
+juxtaposition of the images generates a new concept in the mind of the viewer. (Photo credit: Anthony Martel)
+
+
+[IMAGE_MARKER: images/fig_251_p196_8842559a.jpeg]
+
+
+--- Page 197 ---
+180  Grammar of the Edit
+Consider a children’s fantasy story where young brothers, dressed in their pajamas, are 
+playing together just before bedtime. They are pretending to fight off some goblins with 
+a flashlight and a pillow. One brother tosses the flashlight to the other – CUT TO – the 
+handle of a sword landing in the outstretched hand of the second brother, now clad in 
+battle armor, standing on a narrow ledge in a cave fighting off real goblins (Figure 6.15).
+If planned well and shot properly, this scenario has many elements that will make it a 
+good candidate for a combined edit. First, the action of tossing the flashlight across the 
+room makes this an action edit. Second, the screen position of the flashlight and sword 
+is similar. Third, the forms of the two objects are similar: The flashlight and the handle 
+of the sword. And lastly, the concept of the power of imagination may be gleaned from 
+this edit. The boys at play actually transform into the heroes of their fantasy.
+Chapter Six – Final Thoughts: Apply 
+Reasoning, Don’t Memorize It
+The job of the editor is not to memorize the six elements to consider when creating 
+an edit or the five types of edit categories as presented in this book, but to use the 
+reasoning behind these concepts to inform his or her choices while making the edits. 
+Knowing that cuts, dissolves, wipes, and fades are made in different ways, have dif­
+ferent meanings, and can convey different experiences to the viewing audience is very 
+important. Joining shots at a certain time, in a certain way, for those certain reasons 
+is really what your goal should be. Remember that the editor has an obligation to 
+create an informative, engaging, and, hopefully, entertaining experience for the target 
+audience. How you assemble the video and sound clips helps to guide the audience 
+and manipulate them (in a good way). Knowing the grammar of the edit will help you 
+to better execute the edit. This, and practice, will assist you in developing your skills 
+even more over time.
+ 
+FIGURE 6.15  The combined edit takes on multiple attributes of several other edit categories. Action, screen 
+position, form, and concept edit elements are present in this cut from the boy playing to the boy fantasizing about 
+actual heroic deeds. 
+
+
+[IMAGE_MARKER: images/fig_252_p197_2ab04d58.jpeg]
+
+
+[IMAGE_MARKER: images/fig_253_p197_aa855baa.jpeg]
+
+
+--- Page 198 ---
+Chapter Six – Principles in Practice
+Chapter Six  |  Video Transitions and Edit Categories  181
+Chapter Six – Principles in Practice
+Reason
+A straight cut-to-black is a very serious statement in narrative film production. 
+Because it is an abrupt change-over from visible picture to full black, it carries with it 
+a very dramatic weight, especially when you cut straight out of that black to a new, 
+full image in the next shot (Figure 6.16). Reserve this bold treatment for an appropri­
+ate project whose visual style can absorb this dramatic editing practice.
+Solution
+Some possible combinations for the end of a sequence or scene and the start of 
+another are:
+•	 Cutting to the next picture
+•	 Dissolving to the next picture
+•	 Wiping to the next picture
+•	 Fading to black and then fading up to the next picture (dipping to black)
+•	 Cutting to black and then fading up to the next picture
+•	 Fading to black and then cutting to the next picture
+ 
+FIGURE 6.16  A hard cut from a full picture to a full screen of opaque black can be jarring for the audience. Treat 
+this dramatic transition with respect and use it appropriately. (Photo credit: A – Anthony Martel) 
+☞  PIP #1 Beware of Editing a Cut-to-Black 
+Followed by a Cut-to-Full-Picture
+
+
+[IMAGE_MARKER: images/fig_254_p198_c06f4003.jpeg]
+
+
+[IMAGE_MARKER: images/fig_255_p198_882cd5b0.jpeg]
+
+
+--- Page 199 ---
+182  Grammar of the Edit
+Exception
+The cut-to-black and cut-to-picture are used to break two entire programs, two pro­
+ductions, or two complete items from each other, or for a very dramatic effect. Cuts-
+to-black are often used in editing feature film trailers because the shots that are 
+joined together to advertise the movie were not meant to be joined together and 
+cuts-to-black add to the drama and mystery of the story. Non-fiction videos produced 
+for social media or YouTube distribution may also use the quick cuts to black screen 
+and then picture; stylistically it works and reduces the video’s duration. Also, the 
+cut-to-black may quickly lead into a title (typically white font over black, opaque 
+background).
+Reason
+Natural wipes occur any time that an object moves past the camera lens and 
+momentarily blocks the view of the intended composition of the frame. The move­
+ment (typically horizontal, but sometimes vertical) provides the perfect motivation 
+to make a cut or a wipe to a new shot in the same scene, or to transition into a 
+new scene.
+Solution
+Thoughtful filmmakers will pre-plan the talent blocking of main characters, or more 
+often “extras,” to create the natural wipe moment for the editor to use. Other times, a 
+simple happenstance like a van driving through the foreground of the shot on a long-
+lens exterior set-up can provide the motivation and the physical “image blocker” for 
+the editor to create the natural wipe on his or her own initiative.
+Regardless of who constructs it, a natural wipe is “natural” because it occurs during 
+the shot while it is recorded – the wiping of the image on screen is inherent to the 
+production footage. Sometimes, during a complex dolly shot, the camera may crab 
+past columns or pillars in a hotel lobby or a parking garage structure. Even though 
+the objects are solid and unmoving, the camera’s movement past them will create a 
+natural (solid vertical) wipe across the recorded images. These may become conven­
+ient or clever transition points for the editor to use (Figure 6.17).
+It may be helpful to have several of these natural wipes within one scene but cer­
+tainly within the entire motion media piece, as only one may stand out as awkward 
+☞  PIP #2 Take Advantage of the Transition 
+Point That Natural Wipes Offer
+
+
+--- Page 200 ---
+Chapter Six – Principles in Practice
+Chapter Six  |  Video Transitions and Edit Categories  183
+or uncharacteristic of the established visual style of the program. Multiple natural 
+wipes create a visual motif for the show. This suggestion holds true for almost any 
+kind of story-showing trick that may be employed – use several so it becomes a 
+“thing” instead of having just one.
+Also be watchful for production footage that may allow for (or require, if scripted that 
+way) a natural wipe that occurs on vertical camera movement. A camera may rise up 
+in Shot 1 (via a tilt, a jib arm boom, a gimbal, etc.) and move past a solid horizontal 
+object, such as a ceiling, the wall over a doorway, heavily leafed tree branches, or 
+even a star-filled night sky. Shot 2 of this mini-sequence would typically also have 
+matching upward vertical movement, such as up from behind a desk or counter, or 
+even “through” the floor. Join these two shots to make it seem as though the camera 
+has gone “up” to a new place, in both space and time. Ending and beginning two 
+shots with downward movement can unite them in a vertical natural wipe also.
+ 
+ 
+ 
+FIGURE 6.17  An editor can take advantage of a natural wipe within the footage and either cut or wipe to a 
+new shot at that time. 
+
+
+[IMAGE_MARKER: images/fig_256_p200_60c0a7b5.jpeg]
+
+
+[IMAGE_MARKER: images/fig_257_p200_bbee5a38.jpeg]
+
+
+[IMAGE_MARKER: images/fig_258_p200_f4f3985b.jpeg]
+
+
+[IMAGE_MARKER: images/fig_259_p200_1d315abd.jpeg]
+
+
+[IMAGE_MARKER: images/fig_260_p200_a8a3dc53.jpeg]
+
+
+[IMAGE_MARKER: images/fig_261_p200_ed79a16b.jpeg]
+
+
+--- Page 201 ---
+184  Grammar of the Edit
+Exception
+Just because a natural wipe occurs within the footage does not mean that you must 
+avail yourself of it and cut or wipe at that point, especially if it does not add to the 
+overall scene or story flow.
+Reason
+Much like the natural wipe, the whip pan (or flash pan) offers a very convenient 
+and visually interesting motivation to transition from one shot to another. If planned 
+by the filmmaker, the fast motion blur generated at the end of a shot as the camera 
+quickly spins horizontally will match with a corresponding motion blur at the start of 
+another shot that is supposed to follow. The editor will join the head blur of Shot B 
+to the existing tail blur of Shot A and the illusion, when watching the transition play 
+itself through, will be that the motion of the blurring whip pan hurtles the viewer into 
+a new location, time, or entirely different scene (Figure 6.18).
+Solution
+These whip pans (and, much less frequently, whip tilts) are usually designed and shot 
+on purpose by the filmmaker during production. Unless there is a great deal of handheld 
+footage that whips quickly left or right, then there will be little opportunity for an editor 
+to create his or her own whip pans, although editing software may provide a cheat with 
+some transition blur effects. Highly stylized shows or those with frenetic space/time 
+jumps (like children’s programming, travel shows, or home and garden DIY shows) often 
+employ these constructed pan/blur shot transition effects in post-production.
+Exception
+Not all whip pan transitions will play correctly. The tail of Shot A and the head of 
+Shot B must whip pan in the same direction and roughly at the same speed for this 
+transition trick to work.
+Reason
+Dissolves typically represent a passage of time or change of location between the 
+two video clips that are joined by that transition effect. Dissolves are also associated 
+☞  PIP #3 Take Advantage of the Transition 
+Point That Whip Pans Offer
+☞  PIP #4 Do Not Use Video Track Dissolves during a  
+Dialogue Scene
+
+
+--- Page 202 ---
+Chapter Six – Principles in Practice
+Chapter Six  |  Video Transitions and Edit Categories  185
+with a slowing of story time or a blending together of related visual elements to 
+create a more profound, romantic, or otherwise “emotional” moment in the story. 
+Dialogue scenes, typically, happen at one moment in continuous story time and 
+should not need a transition effect to join the coverage shots together (Figure 6.19).
+Solution
+Straight cuts will most often be your safest bet when it comes to editing together 
+the coverage shots of a dialogue scene. The pacing of the conversation is set by the 
+timing between the video/audio clips of each character saying his or her lines or 
+reacting to the lines of the others present. Time is usually immediate and continuous. 
+A dissolve would suggest to the viewing audience that a more significant passage 
+of time has somehow elapsed between clips. Additionally, as dissolve effects also 
+act like audio cross-fades, there is a risk of compromising the outgoing and incoming 
+lines of dialogue on the associated audio tracks.
+ 
+ 
+FIGURE 6.18  An editor can take advantage of the whip pan contained within two clips that were planned to 
+be joined in this way. If no such whip pan occurred in either clip, then most video-editing software allows you to 
+add blur effects and an editor could create the transition from scratch. 
+
+
+[IMAGE_MARKER: images/fig_262_p202_bf9977da.jpeg]
+
+
+[IMAGE_MARKER: images/fig_263_p202_cccc2888.jpeg]
+
+
+[IMAGE_MARKER: images/fig_264_p202_030ea761.jpeg]
+
+
+[IMAGE_MARKER: images/fig_265_p202_a58a1cb6.jpeg]
+
+
+[IMAGE_MARKER: images/fig_266_p202_386ba053.jpeg]
+
+
+--- Page 203 ---
+186  Grammar of the Edit
+Exception
+Using dissolves to join video clips within a dialogue scene may be appropriate if the 
+dialogue scene happens across a longer period of time. Example: Two friends lounge 
+around their apartment on a lazy Sunday afternoon – only speaking occasionally – 
+and the dissolves cover up the gaps in time between their spoken words to one 
+another. It may also be appropriate to use dissolves during a dialogue scene if 
+the scene also contains a short montage sequence of the subjects involved in the 
+ 
+ 
+ 
+ 
+FIGURE 6.19  Stay clear of using dissolve transition effects between dialogue coverage shots within a single 
+scene, as shown in the first five images above. Unless the dialogue happens across a very long span of time, just 
+use straight cuts within the dialogue scene edit. 
+
+
+[IMAGE_MARKER: images/fig_267_p203_288cb87e.jpeg]
+
+
+[IMAGE_MARKER: images/fig_268_p203_1216e3a3.jpeg]
+
+
+[IMAGE_MARKER: images/fig_269_p203_3344f862.jpeg]
+
+
+[IMAGE_MARKER: images/fig_270_p203_3a3cf34a.jpeg]
+
+
+[IMAGE_MARKER: images/fig_271_p203_689cf069.jpeg]
+
+
+[IMAGE_MARKER: images/fig_272_p203_f5506a14.jpeg]
+
+
+[IMAGE_MARKER: images/fig_273_p203_9ff9186a.jpeg]
+
+
+--- Page 204 ---
+Chapter Six – Principles in Practice
+Chapter Six  |  Video Transitions and Edit Categories  187
+conversation simultaneously doing things and speaking across a longer period of 
+time. Otherwise, stick to straight cuts.
+Reason
+It is inevitable that an editor will have to cut down or in some way condense or 
+“clean up” the spoken-word responses of an interviewee. This extraction of unus­
+able words and picture will often result in a jump cut for the image. If the editor 
+is lucky enough, the person being interviewed moved very little while speaking 
+on camera in his or her MS or MCU. A short dissolve effect can smooth over this 
+minor visual discrepancy. This technique also applies to a vlog monologue where 
+the video host/content creator needs to extract media from a clip to save time, or, 
+more often, to smooth out the delivery of the spoken words. To many, masking the 
+edit in this fashion is preferable to the blatant jump cuts that will be otherwise 
+visible to the audience.
+Solution
+Rather than using B-roll or some other cutaway to layer over the very subtle jump 
+cuts, the editor may use a two- to five-frame dissolve across the cut to quickly but 
+gently morph the two almost exactly matching video images of the speaker. A dis­
+solve of such a short duration will either go entirely unnoticed (if the talent remained 
+very still) or appear as a “soft cut” or minor melding effect rather than a hard jump 
+in picture alignment.
+Exception
+Obviously, if the interviewee changed his or her body positioning or facial expression 
+too much at the cut point, the dissolve, no matter how brief or long, will not success­
+fully morph the two video clips together. A B-roll clip over audio would be preferable, 
+or perhaps a noddy of the interviewer, if that is how the show is constructed.
+Reason
+As you may know, a simile is a comparison of two unrelated subjects using the 
+words “like” or “as” (e.g., “She’s as tough as nails”). Two shots that may not have 
+anything in common within the context of the present scene or story can behave 
+☞  PIP #5 Use a “Soft Cut” or Mini-Dissolve  
+to Mask a Cut in Interview Footage
+☞ PIP #6 Use a Dissolve between Simile Shots
+
+
+--- Page 205 ---
+188  Grammar of the Edit
+like a simile. The dissolve will unite the two different shots and a new meaning is 
+created in the mind of the audience. A straight cut would not unite the subjects of 
+the two different shots as blatantly; therefore, the audience might not understand 
+the filmmaker’s “literary” intentions. Although a very old and slightly heavy-handed 
+method of visual storytelling, the dissolved simile shot is still effectively used today, 
+particularly in comedies and animations. Consider this a form of concept or intellec­
+tual edit (Figure 6.20).
+Solution
+Sometimes, a filmmaker wishes to make a visual simile with two distinctly different 
+shots. In our example, we compare the young man with a dog. Although the dog is 
+part of the narrative, a cut to him may not create the sought-after visual connection. 
+A dissolve to the dog and back to the young man would unite them and allow the 
+audience to understand the visual simile connection.
+ 
+ 
+ 
+FIGURE 6.20  A dissolve across these two shots of the man and the dog will help to make a connection 
+between them in the mind of a viewer. A simile is formed: The young man is like a watchful dog. (Photo credits: 
+A – Anthony Martel; B, D, and F – Zach Benard) 
+
+
+[IMAGE_MARKER: images/fig_274_p205_20a9b61d.jpeg]
+
+
+[IMAGE_MARKER: images/fig_275_p205_a6356986.jpeg]
+
+
+[IMAGE_MARKER: images/fig_276_p205_8be0fe0f.jpeg]
+
+
+[IMAGE_MARKER: images/fig_277_p205_df1c7686.jpeg]
+
+
+[IMAGE_MARKER: images/fig_278_p205_c1ac3dcc.jpeg]
+
+
+[IMAGE_MARKER: images/fig_279_p205_2ac80fc4.jpeg]
+
+
+--- Page 206 ---
+Chapter Six – Principles in Practice
+Chapter Six  |  Video Transitions and Edit Categories  189
+The composition of these two simile shots need not be matching (as in a form edit) 
+but it can help to “meld” these disparate objects and generate a sort of intellectual 
+form of simile edit.
+Exception
+This sort of visual simile treatment has its origins in silent cinema and, if used today, 
+can often feel heavy-handed. Through the use of sound and other less obvious visual 
+elements, you might be able to convey a similar connection.
+Reason
+The audience typically expect continuous motion when they watch a scene from a 
+story that was shot in the continuity style of filmmaking. The movements of subjects 
+and objects would be constant and uninterrupted in reality, so they should appear 
+to have the same fluidity in a movie of this style. The various shots, from different 
+angles and with different framing, should be cut together to present this illusion of 
+continuous motion. The “blink” of the actual edit is masked by the matching move­
+ments from one shot of the coverage of the action to another shot of the continuation 
+of that same action. The cut goes unnoticed by the audience (Figure 6.21).
+Solution
+Perhaps this can be best demonstrated with an example. The simple scene involves 
+a woman sitting at a patio table. As she enjoys the morning, she lifts a mug of 
+coffee and drinks. Shot A is an MS of the woman at the table and she lifts her mug 
+of coffee – CUT TO – Shot B, a CU  shot continuing the coffee mug lift and showing 
+the actual sipping of the beverage.
+ 
+FIGURE 6.21  Cutting on the action of subject movement (about two-thirds completed) will most often make 
+for a smoother transition across the action edit. Viewers ignore the matching action cut as they absorb the new 
+information in the second shot. 
+☞  PIP #7 Create Continuous Motion Action  
+Edits by Matching Physical Movements
+
+
+[IMAGE_MARKER: images/fig_280_p206_9a7e9edb.jpeg]
+
+
+[IMAGE_MARKER: images/fig_281_p206_64a60ddd.jpeg]
+
+
+--- Page 207 ---
+190  Grammar of the Edit
+As you near the end of Shot A (the medium clip), you would cut somewhere along the 
+motion path of the woman’s arm rising – not before the arm begins to move and not 
+after it has fully brought the mug up to her mouth. This new tail frame, cut during the 
+motion, will inform you where to begin Shot B.
+You may start by trying to match the mug’s position in the first frame of Shot B exactly 
+to the frame at the end of Shot A. This may or may not work. It is often suggested 
+to begin Shot B three to five frames prior to the “ideal” visual frame for “perfect” 
+physical continuity. Those fractions of a second of action are lost on viewers as they 
+acclimate their eyes and minds to the new information on the screen in the second 
+shot. Remember to always back up toward the beginning of Shot A and watch the edit 
+at normal playback speed (scrubbing across the cut will not give you the true timing of 
+the actions even though the object placement may seem correct on the screen at the 
+two frames around the cut point).
+If there is a jump of some kind (not smooth movement), then experiment with cutting 
+action a little earlier or a little later, and judge for yourself. The Trim Tools in your video-
+editing application will make this editing process easier. Most continuous action will 
+benefit from trimming just a few frames at either the tail or the head, or sometimes 
+a bit from both.
+Exception
+Any project that calls for a special visual style, such as jump cuts, or playing with the 
+space/time continuum of actions and reactions, etc., does not always need to follow 
+this practice.
+Additionally, if the performance of an actor’s dialogue delivery during this scene is 
+particularly engaging and dynamic, then allowing minor gaps in motion continuity 
+may be fine because the audience will most likely be so attentive to the character’s 
+words and face that the glitch in motion may go unnoticed.
+Chapter Six – Review
+1.	 Straight cuts are great for continuous action, when there needs to be a sudden 
+change for visual impact, and when there is a change in plot point or location.
+2.	 Dissolves may be used to change film time or location, to draw out an emotion, 
+or where there is a strong visual and/or thematic relationship between the 
+
+
+--- Page 208 ---
+Chapter Six – Review
+Chapter Six  |  Video Transitions and Edit Categories  191
+outgoing and incoming imagery. Audio dissolve transitions (audio crossfades) 
+perform a similar function for your audio track content.
+3.	 The wipe can be used to jump in film time or location, to unite two totally 
+unrelated shots simply to move the story along, or just because the project calls 
+for a more upbeat, graphically engaging transition.
+4.	 The fade-in begins a program, scene, or sequence. The fade-out ends a program, 
+scene, or sequence. Fade-ins and fade-outs are also used often on audio clips 
+for smooth entrance/exit of sound elements.
+5.	 Action edits join shots that cover continuous, uninterrupted action or movement.
+6.	 Screen position edits, through well-planned shot composition, purposefully 
+draw the audience’s attention from one section of the screen to another at the 
+cut point.
+7.	 The form edit unites two shots with two similarly framed objects that have 
+similar shapes or movements. This is usually executed with a dissolve to show 
+the audience how the objects look alike and momentarily meld on screen.
+8.	 The concept edit unites two seemingly unrelated visual shots at a certain point 
+in the story and the result is a new idea, concept, or relationship in the minds 
+of the viewers. It hits them on an intellectual level and makes them think. It is 
+based on Soviet montage theory.
+9.	 The combined edit is still just a cut, a dissolve, or a wipe at one transition, 
+but it combines elements of several of the edit types, often matching actions, 
+positions, and forms, and generating ideas. These make for rather powerful 
+storytelling moments, but are rarely coincidental in their manufacture.
+10.	 Cutting from a frame of full picture to a full black frame and then to another full 
+picture is usually treated as a dramatic means of changing location, time, and 
+mood within the narrative.
+11.	 Natural wipes can be planned by production or just serendipitously captured in 
+the footage. Either way, try to use this unique wiping element as a transition 
+between shots.
+12.	 Whip pans have typically been planned by the production team. Use your soft­
+ware to smooth out timing, blur, and opacity issues.
+13.	 A typical dialogue scene would never use dissolves between video clips, but only 
+straight cuts, as the spoken interactions all occur at the same place and at the 
+same time. If the dialogue is supposed to happen across a very extended time 
+period, then perhaps using dissolves may then help convey that passage of time.
+
+
+--- Page 209 ---
+192  Grammar of the Edit
+14.	 A “soft-cut” or a mini-dissolve (of just four frames) may effectively mask a 
+necessary picture edit during an interviewee’s response.
+15.	 Use a dissolve between shots designed to portray a visual simile – uniting the 
+two objects in this dissolving concept edit.
+Chapter Six – Exercises
+1.	 Either record your own or acquire the media for a simple dialogue scene. 
+Assemble it with straight cuts, fine-tune the rhythm through trimming the tails 
+and heads of the shots, and watch your sequence. Then add dissolves at every 
+cut point and watch the sequence again. How does it feel? Which way do you 
+prefer and why? Have the dissolves caused any technical or aesthetic problems 
+with the pacing, mood, or visual elements of the scene?
+2.	 Create any kind of wipe across an edit point for any two video clips in a 
+sequence. Copy and paste those same two clips again in this mini-sequence and 
+keep the same wipe effect. On the second instance of the wipe, add some sort 
+of swoosh or other sound effect so the timings and duration feel right. Watch 
+both versions (without added sound effects and with). Which do you prefer and 
+why?
+3.	 Record a variety of shots (LS, MS, MCU, CU) of a friend juggling, bouncing 
+a ball, or doing something that shows controlled and repeated subtle move­
+ments. Edit a brief sequence of these coverage shots with action edits, timing 
+their continuity of action and movement as smoothly as possible. Practice 
+using your trim tools at the cut points to really fine-tune the illusion of uninter­
+rupted action.
+4.	 Take the action edit sequence from Exercise 3 and add one-second dissolves 
+to each cut. Is the illusion of continuity maintained? If not, can you tweak the 
+head and tail timings of the clips to smooth it out? What happens if you replace 
+these dissolves with some kind of wipe effect? Does it change the continuity of 
+action? Does it alter the pacing or change the “energy” of the piece?
+Chapter Six – Quiz Yourself
+1.	 Name the four basic traditional video transitions discussed in this chapter. For 
+what editorial purposes might you use each one in a sequence?
+2.	 What is a “jump cut?” What can cause it? When might you choose to use one?

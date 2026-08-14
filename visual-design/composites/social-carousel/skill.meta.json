@@ -1,0 +1,13 @@
+{
+  "id": "social-carousel",
+  "title": "Social Carousel Designer",
+  "tier": "composites",
+  "domain": "visual-design",
+  "status": "active",
+  "endpoint": "https://rendr-mcp-app-dis5.vercel.app/mcp",
+  "tool_binding": "rendr_generate_carousel",
+  "agents": [
+    "Agent 4 (Creative Director)"
+  ],
+  "description": "Multi-slide carousel layout design with visual continuity across swipe cards."
+}

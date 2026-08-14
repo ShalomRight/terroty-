@@ -1,0 +1,195 @@
+=== CH12: Storyboarding Essentials ===
+
+Storyboarding Essentials
+
+[IMAGE_MARKER: Rous_9780385345590_epub_123_r1.jpg]
+
+[IMAGE_MARKER: Rous_9780385345590_epub_124_r1.jpg]
+
+Aspect Ratios
+
+The creation of any form of motion media, such as film, television, video games, and webisodes, requires the use of a system to capture images (for example, cameras or computers). The presentation of any form of motion media requires the use of a system to display those images (for example, televisions, projectors, or monitors). Due to the constraints of these types of systems, it is necessary that standard image dimensions be employed. These standard image dimensions are known as aspect ratios.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_125_r1.jpg]
+
+Aspect ratio is an expression of width relative to height. Width is always listed first; height is fixed and always expressed as a unit of 1.
+
+Modern aspect ratios have developed alongside emerging technologies. As a result, certain aspect ratios no longer exist. Because aspect ratios are set by the limitations of the era, at least one aspect ratio discussed in this chapter will be phased out with the advent and acceptance of new technologies, such as HDTV.
+
+Remember, aspect ratios correspond directly to the formats used by the production team. They reflect what the camera “sees.” Boarding in the wrong ratio causes confusion, creates compositional issues resulting in cost overruns, and damages the reputation of the storyboard artist!
+
+What Aspect Ratio Is Right for You?
+
+Someone once asked, “Which aspect ratio is best?” The answer is simple: whichever one is right for the job!
+
+The storyboard artist doesn’t have much of a say when it comes to choosing the appropriate aspect ratio. This decision is made by the director and cinematographer, and it is often influenced by the chosen medium (film, television, or the Internet). Therefore, it is vital that the illustrator confirm the aspect ratio before drawing a single thumbnail sketch.
+
+Once the aspect ratio has been chosen, the illustrator must understand the compositional limitations of the format.
+
+Let’s take a look at these storyboards featuring the CSS Georgia, an actual ironclad warship, now scuttled and rusting off the coast from Old Fort Jackson near Savannah, Georgia. The ironclad is seen in the storyboards floating on the Savannah River. It shares compositional space with a fair amount of sky and water. From the visual cues presented in this illustration, the audience understands that the environment is just as important as the ship itself. This choice was made because of the limitations associated with the Academy aperture of 1.33:1.
+
+As we progress from Academy to widescreen apertures, sky and river diminish as the warship increasingly dominates the frame. On the silver screen, with the widescreen aspect ratio of 2.39:1, one might even be able to count rivets on the metal plating or clearly witness the activities of the soldiers milling about on the deck.
+
+Is one better than the other? Hardly. Each composition works within the literal framework of the appropriate aspect ratio.
+
+Tip
+
+To help speed things along, some illustrators create storyboarding templates in various aspect ratios. Templates of four common formats can be found in the Appendix on this page.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_126_r1.jpg]
+
+1.33:1 (4 × 3): For nearly a century, this was the standard format of television programming. Adapted from the ratio of film stock used in the silent era, this ratio is no longer the only standard for television.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_127_r1.jpg]
+
+1.78:1 (16 × 9): This has become the standard format for high-definition displays, such as modern televisions and computer monitors.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_128_r1.jpg]
+
+1.85:1: This widescreen format has been the predominant film ratio since the mid-1950s. It is still widely used decades after its introduction.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_129_r1.jpg]
+
+2.39:1: Typically used for big-budget blockbusters, this aspect ratio has been the standard anamorphic widescreen format since the early 1970s. Prior to 1970, this ratio was 2.35:1.
+
+Getting Started
+
+As described in Chapter 2, storyboard artists will pore over the script and make notations. They may even create a list of important elements, such as props, vehicles, wardrobes, and settings, in order to help them focus on the work ahead. Many artists will go one step further; they will draw little sketches in the margins to help them keep track of the work and to visualize the appropriate shots for the film (see this page). These marginalia are called thumbnail sketches.
+
+Thumbnail sketches are not meant to be pretty. They are not even meant to be seen by anyone other than the artist or perhaps the director. They are simple tools to help the artist preplan the composition of a shot before committing to the drawing of a larger panel. If the artist isn’t satisfied with the composition, he or she simply sketches a few more thumbnail drawings.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_130_r1.jpg]
+
+Blocking the Composition
+
+Once the illustrator is satisfied with the composition, he or she continues with a loose sketch, lightly drawing quick and expressive lines in order to define form. The artist gradually develops the drawing until he or she is satisfied with the outcome—and then moves on. (For examples of the working process for illustrating storyboards, see Chapter 3.)
+
+Speed is essential for storyboarding. Some illustrators prefer to generate as many panels as possible in order to submit storyboards to the client in a timely fashion, often leaving complex boards until the end. Many artists use this as a way to warm up before tackling the more intricate panels.
+
+Even for experienced artists, this process can be confusing. Fortunately, illustrators use a simple numbering system for organizing the dozens of panels needed for any given scene.
+
+Staying Organized
+
+Film productions are very complex. Therefore, they rely on an effective and timely dissemination of information. In other words, the crew must have the right information at the right time. Storyboards are an important part of that multifaceted communication system.
+
+Even in a comparatively simple 30-second television commercial, the number of storyboards can pile up quickly. Without a consistent means of organizing the images, the illustrator can lose track of which boards go where in the shot sequence; this is where numbering comes in handy.
+
+There are obvious reasons for numbering storyboards, such as preserving the order of shots for the sake of continuity. Beyond that, numbered storyboards reinforce the scene and shot designations found in a shooting script. Think of this as visual shorthand that helps the assistant director and cinematographer settle on the number of shots for each scene as determined by camera angle, framing height, and movement. In other words, storyboards help the crew stay organized and focused.
+
+When compared to their animation counterparts, live action editorial storyboards employ a slightly different and arguably simpler numbering system for scenes and shots. This is mostly due to the complexities associated with animation involving issues related to timing, movement, setting, and performance. In live action, each scene (as defined by a complete sequence of events) restarts the numbering of the panels. This is true in animation, except a “scene” is often called a “sequence” due to the fact that scene refers to the setting or location. As a result, each scene within a sequence will have multiple panels that will be numbered accordingly. This fundamental difference is why scenes and sequences are numbered in animation, but only scenes are numbered in live action.
+
+If you do land an animation storyboarding gig, don’t worry about numbering. The production company will most likely provide you with its specific submission requirements and numbering guidelines.
+
+There is one pesky thing to consider: since scene numbers are not provided until after the production team locks down the screenplay, the storyboard artist will often start a project without scene numbers—especially when creating storyboards for spec scripts.
+
+Frustrated? Please don’t be. As long as you are consistent, the overall process is fairly straightforward.
+
+Terms
+
+Panel: Also frame. This is a single illustration of a specific shot.
+
+Scene: In live action, a scene is a series of shots that constitutes a continuous action depicting an incident or situation. In animation, a scene is defined by a change of location and/or time. In other words, a new scene is required every time the background (or scenery) changes—even if the action is taking place in the same room.
+
+Sequence: In live action, this is simply a set of related actions or events, such as a chase sequence, which may take place within a scene but does not necessarily become the scene. For example, a scene in which the bank robbers make their getaway after a botched heist may result in several sequences: a gunfight, car chase, foot chase, fistfight, and arrest or evasion. In animation, a sequence is the equivalent of a live action scene.
+
+Shot: This is the portion of the scene that is visible to the camera, as framed by its lens. In animation, shot and scene are sometimes synonymous.
+
+Numbering
+
+Numbering consists of three basic components: scenes (for live action) or sequences (for animation), shots, and then panels. Each new scene or sequence resets the numbering of the storyboard panels.
+
+If you have no idea what the scene, sequence, or even shot number is, simply focus on numbering the panels for a given scene or sequence; include an obvious title for the scene, such as “Foot Chase.” Since so much of storyboarding for live action revolves around action sequences and complex setups, this descriptive labeling is very appropriate.
+
+Practically speaking, many storyboard artists will recommend leaving room for inserts by using a three-digit numbering system. For example, the first panel for the foot chase action sequence may be labeled as Foot Chase 001. This numbering system also provides a smooth transition from paper files to digital naming conventions. After all, unless you are on set or in the production office, odds are pretty good that you will be sending digital files to your clients.
+
+Look to the examples of these next two pages for some basic file naming guidelines.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_131_r1.jpg]
+
+If you do not have scene numbers provided to you, use a descriptive name, such as Foot_Chase_01.jpg, for the scene or sequence.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_132_r1.jpg]
+
+If you have the scene numbers provided to you, number your files starting with the scene number, followed by the panel number: 02_01.jpg.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_133_r1.jpg]
+
+If you know there will be more than one hundred boards, start with double zeroes and give the files names such as 02_001.jpg.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_134_r1.jpg]
+
+Of course, these files would be nested within an appropriately named folder that would include a working title and/or the artist: Storyboard_Movie_Rousseau_Phillips_2011.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_135_r1.jpg]
+
+By the way, the reason for using zero and double zero prefixes is simple: the computer will order files numerically, and then alphabetically. Given this, a file named 2_1.jpg may find itself next to a file named 2_11.jpg or 22_1.jpg, which could cause confusion if the recipient is in a hurry.
+
+Tip
+
+Never make up scene numbers. Leave the scene number blank until you are given the scene numbers by the production team.
+
+How to Insert Shots
+
+Given the dynamic and collaborative nature of animation and filmmaking, it sometimes becomes necessary to insert an additional shot for a scene after the initial storyboards are completed. There are many reasons for this, but most revolve around issues related to continuity (for live action) and timing (for animation).
+
+The fix is easy. Rather than renumber all of the boards, simply number the “insert” shot. The new shot carries the number of the shot before it, but a letter is added, starting with “A” and continuing alphabetically if needed.
+
+For example, a director realizes that the flow of a sequence is a little off, so he instructs the artist to draw an insert shot. The panel inserted between shots 1 and 2 would be named 1A. Its digital naming convention would follow suit: 04.01A.jpg. Having a system to track your scenes and shots on the storyboards is a “must-have” professional practice for staying organized and keeping preproduction on track.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_136_r1.jpg]
+
+Note how these live action editorial storyboards are numbered.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_137_r1.jpg]
+
+[IMAGE_MARKER: Rous_9780385345590_epub_138_r1.jpg]
+
+Note the alphabetic suffix attached to the inserted shot.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_139_r1.jpg]
+
+[IMAGE_MARKER: Rous_9780385345590_epub_140_r1.jpg]
+
+Note how the word panel instead of shot is used. In animation, individual storyboards in the scene are labeled as panels.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_141_r1.jpg]
+
+[IMAGE_MARKER: Rous_9780385345590_epub_142_r1.jpg]
+
+[IMAGE_MARKER: Rous_9780385345590_epub_143_r1.jpg]
+
+The extra motion needed before the leap is an example of an insert shot for animation.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_144_r1.jpg]
+
+[IMAGE_MARKER: Rous_9780385345590_epub_145_r1.jpg]
+
+[IMAGE_MARKER: Rous_9780385345590_epub_L02_r1.jpg]
+
+ Numbering
+
+Here are several panels from a short animation sequence, “Shocking Secret,” illustrated by Lavinia Westfall. The first six are considered part of the “original” sequence. The next three are “insert” shots. Feel free to photocopy this page and then cut out each panel. Arrange the first six panels so that the continuity makes sense, and then number them accordingly. Then, find the appropriate insert shots; rearrange the panels so that the overall continuity makes sense, and then number the inserts accordingly.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_146_r1.jpg]
+
+[IMAGE_MARKER: Rous_9780385345590_epub_147_r1.jpg]
+
+[IMAGE_MARKER: Rous_9780385345590_epub_148_r1.jpg]
+
+[IMAGE_MARKER: Rous_9780385345590_epub_149_r1.jpg]
+
+[IMAGE_MARKER: Rous_9780385345590_epub_150_r1.jpg]
+
+[IMAGE_MARKER: Rous_9780385345590_epub_151_r1.jpg]
+
+[IMAGE_MARKER: Rous_9780385345590_epub_152_r1.jpg]
+
+[IMAGE_MARKER: Rous_9780385345590_epub_153_r1.jpg]
+
+[IMAGE_MARKER: Rous_9780385345590_epub_154_r1.jpg]
+
+Answer Key
+
+Correct order for original six: 03, 05, 06, 02, 01, 04.
+
+Correct order with insert shots: 03, Insert 01, 05, 06, 02, Insert 02, 01, Insert 03, 04.

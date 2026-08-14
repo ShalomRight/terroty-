@@ -1,0 +1,135 @@
+=== CH14: Chapter 5: Brand Extensions ===
+
+Chapter 5: Brand Extensions
+
+
+
+
+
+
+
+Chapter 5
+
+
+Brand Extensions
+
+
+Let’s go back to our example of the client asking you to “make the logo bigger.” As I stated previously, in most cases the size of the logo is not the real issue. The real issue is that the branding in the layout is not strong enough. The way to keep your design work “on-brand” is to integrate the geometry of the brand mark into as many brand elements as possible. Integrate it into the patterns, the icons, the badge shape, photo crops, and photo art direction.
+
+
+A well-designed brand should remind you of the brand mark at every touch point without needing a gigantic logo on each page. Once I began integrating the DNA of the brand mark into all of the other design elements, I have not been asked to “make the logo bigger.” Hard to believe, but it is true.
+
+
+In this chapter, I will explain how I integrate the geometry of a brand mark into patterns, icons, flourishes, custom typography, and illustration.
+
+
+
+
+[IMAGE_MARKER: f0093-01.jpg | Alt: image | Caption: PDCo Number Set 2015–2023]
+
+
+
+
+
+
+
+Brand Patterns
+
+
+Patterns are a tasteful way to add branding to a layout. Patterns are excellent for the top of the brand’s Facebook page, the tissue paper a product is wrapped in, or the back of a business card. A good brand pattern should feel like the brand at a single glance. It can be the logo repeated, but it does not need to be. It can be an element from the logo, a series of stripes from a logo, or even the outlined shape of the logo repeated.
+
+
+When I provide a client with a set of brand patterns, I like to give them a variety of patterns that range from “subtle” to “can’t look away.” That way the marketing and design teams will have versatility within the system.
+
+
+In the examples I am sharing here, I show a few different ways that I turned the Peters Design Company logo into a brand pattern. The first example takes the initial spiral established in the brand mark and continues it in an endless spiral. The second example creates a repeating pattern with the brand mark; however, to keep it interesting, I intertwined the shapes to create series of linked logos. The third example takes two of the badges from the brand family and combines them in a pleasing pattern that has an intentionally vintage feel. In the fourth example, the pattern from the first example is used, but I’ve warped it visually. I created this illusion by printing out the pattern, warping the paper, and photographing a handful of examples.
+
+
+A large variety is shown here and that is on purpose. This is my company’s brand identity and I am intentionally selling my creativity by putting it on display. Not all brands need such a wide variety of patterns. Usually a few complex and a few simple patterns will work perfectly.
+
+
+
+
+[IMAGE_MARKER: f0094-01.jpg | Alt: image | Caption: PDCo Patterns 2016–2022]
+
+
+
+
+
+
+
+Brand Icons
+
+
+When creating an icon set, first determine your subject matter. Next figure out the simplest way to illustrate each idea. Lastly, skin your icon set with a set of geometric rules established with your brand mark. Your brand mark has a set of rules integrated in the DNA of how it was created.
+
+
+In the example to the right, the squirrel has the same line width as the brand mark. It also shares the same negative space relationship between the strokes. Additionally, it integrates the same curved shape in a way that illustrates the tail. The circle of the eye is the same shape and size as the center negative space of the brand mark. This squirrel would not feel on-brand for any brand other than Peters Design Company.
+
+
+That is how you know your icon is doing its job. If you saw this icon without seeing the brand mark, it would make you think of the brand mark, therefore reducing the need for a gigantic logo on each page or layout.
+
+
+
+
+[IMAGE_MARKER: f0097-01.jpg | Alt: image | Caption: PDCo Squirrel Icon 2020]
+
+
+
+
+
+
+
+Brand Flourishes & Badge Shapes
+
+
+When creating branded elements like flourishes and badge containers, use the geometry of the brand mark as the blueprint. In the example on the facing page, the badge shape is created using the same positive and negative stroke system established in the brand mark. I have also used subtle rounded corners to give an illusion of motion. When you see the brand mark next to the badge shape they feel like they belong together.
+
+
+It is important that all of your branded elements feel like they came from the same artist and the same branding system. When designers start pairing a custom logo with a random font and some vector flourishes that they found online, all of the elements feel like a group of strangers forced to live together. This may be the premise of your favorite reality TV show, but it does not work when creating a cohesive brand system. Even if each element is beautiful on its own, they need to feel harmonious together. Creating custom elements allows the design to convey a unified visual language.
+
+
+
+
+[IMAGE_MARKER: f0098-01.jpg | Alt: image | Caption: PDCo Badge 2016]
+
+
+
+
+
+
+
+Brand Typography
+
+
+It is rare that a client has the budget to create a custom font. However, when they do, this is your time to shine. Take all of the geometric learnings from the approved brand mark and build a typeface based on this visual-DNA. Match the line widths, the negative space, the curves, and the level of organic versus geometric structure.
+
+
+When creating a custom font, remember that the true purpose of typography is communication. The font should not only be legible, but should also be a pleasure to read. Many young type designers create fonts that have too much personality and therefore are frustrating to read, especially in long form body copy. As you create letterforms, try them in sentences to test their legibility. I believe a good font should have no more than two or three unique characters that catch your eye. The rest of the font should harmonize with those characters and help them to feel like they belong. An example that is familiar to most designers is the lowercase “a” from the font Helvetica. The Helvetica “a” is pretty sassy and unique, but the font is designed to help the “a” belong as part of the family.
+
+
+
+
+[IMAGE_MARKER: f0101-01.jpg | Alt: image | Caption: PDCo Typography 2016]
+
+
+
+
+
+
+
+Brand Illustrations
+
+
+Brand illustrations add to the visual identity in a similar way to brand icons. Creating branded illustrations is a great way to tell a story for an advertisement, social media, or even an internal facing poster series. Repeatedly using the same memorable brand mark geometry will keep the brand system consistent and memorable. Each element will remind the viewer of the brand mark, strengthening the overall brand identity experience
+
+
+I begin my illustration work by first sketching out my ideas for each illustration. Next, I apply the geometric learnings from the brand mark to bring my idea to life visually. This works well not only for very simple illustrations like the example to the left, but also with complex and detailed illustrations.
+
+
+My favorite types of brand illustrations are ones that combine branded vector art with human or product photography. It’s a lovely way to integrate the photography into the brand identity package.
+
+
+
+
+[IMAGE_MARKER: f0102-01.jpg | Alt: image | Caption: PDCo Attribute Poster Series 2016]

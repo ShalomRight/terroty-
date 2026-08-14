@@ -1,0 +1,13 @@
+{
+  "id": "character-consistency-model",
+  "title": "Character Consistency Model (C/S/P Reference)",
+  "tier": "atoms",
+  "domain": "image-generation",
+  "status": "active",
+  "endpoint": "https://rendr-mcp-app-dis5.vercel.app/mcp",
+  "tool_binding": "rendr_generate_image",
+  "agents": [
+    "Agent 5 (Visual Production)"
+  ],
+  "description": "Locks character facial features and anatomy using 3-view turnaround plates on #B8B8B8 grey."
+}

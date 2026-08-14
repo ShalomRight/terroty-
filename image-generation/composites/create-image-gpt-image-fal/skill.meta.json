@@ -1,0 +1,13 @@
+{
+  "id": "create-image-gpt-image-fal",
+  "title": "GPT Image 2 & Seedream Generation",
+  "tier": "composites",
+  "domain": "image-generation",
+  "status": "active",
+  "endpoint": "https://rendr-mcp-app-dis5.vercel.app/mcp",
+  "tool_binding": "rendr_generate_image",
+  "agents": [
+    "Agent 5 (Visual Production)"
+  ],
+  "description": "Executes commercial grade image generation via WaveSpeed API."
+}

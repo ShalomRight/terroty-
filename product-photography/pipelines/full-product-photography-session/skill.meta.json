@@ -1,0 +1,14 @@
+{
+  "id": "full-product-photography-session",
+  "title": "Full Product Photography Studio Session (10 Modes)",
+  "tier": "pipelines",
+  "domain": "product-photography",
+  "status": "active",
+  "endpoint": "https://rendr-mcp-app-dis5.vercel.app/mcp",
+  "tool_binding": "rendr_edit_product_image",
+  "agents": [
+    "Agent 4",
+    "Agent 5"
+  ],
+  "description": "Executes multi-angle commercial photoshoot across 10 studio setups (Hero, Macro, In-Context, Flat Lay, Splash)."
+}

@@ -1,0 +1,33 @@
+============================================================
+IMAGE REFERENCE VALIDATION REPORT
+============================================================
+Total references found: 22
+  PASS: 22
+  FAIL: 0
+
+[PASS] chapters/ch01-what-makes-a-logo-last.md: images/fig_063_f0019-01.jpg
+[PASS] chapters/ch01-what-makes-a-logo-last.md: images/fig_087_f0039-01.jpg
+[PASS] chapters/ch02-brand-mark-process.md: images/fig_046_f0040-01.jpg
+[PASS] chapters/ch02-brand-mark-process.md: images/fig_121_f0067-01.jpg
+[PASS] chapters/ch03-inspiration-hunting.md: images/fig_141_f0068-01.jpg
+[PASS] chapters/ch03-inspiration-hunting.md: images/fig_089_f0079-01.jpg
+[PASS] chapters/ch04-badge-design-process.md: images/fig_042_f0081-01.jpg
+[PASS] chapters/ch04-badge-design-process.md: images/fig_080_f0091-01.jpg
+[PASS] chapters/ch05-brand-extensions.md: images/fig_142_f0093-01.jpg
+[PASS] chapters/ch05-brand-extensions.md: images/fig_061_f0102-01.jpg
+[PASS] chapters/ch06-brand-evolution.md: images/fig_090_f0105-01.jpg
+[PASS] chapters/ch06-brand-evolution.md: images/fig_110_f0118-01.jpg
+[PASS] chapters/ch07-the-shop.md: images/fig_135_f0121-01.jpg
+[PASS] chapters/ch07-the-shop.md: images/fig_091_f0126-01.jpg
+[PASS] chapters/ch08-case-studies.md: images/fig_044_f0129-01.jpg
+[PASS] chapters/ch08-case-studies.md: images/fig_045_f0180-01.jpg
+[PASS] chapters/ch09-passion-projects.md: images/fig_006_f0183-01.jpg
+[PASS] chapters/ch09-passion-projects.md: images/fig_073_f0201-03.jpg
+[PASS] patterns.md: images/fig_046_f0040-01.jpg
+[PASS] patterns.md: images/fig_121_f0067-01.jpg
+[PASS] patterns.md: images/fig_042_f0081-01.jpg
+[PASS] patterns.md: images/fig_135_f0121-01.jpg
+
+============================================================
+ALL REFERENCES VALID ✓
+============================================================

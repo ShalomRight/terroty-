@@ -1,0 +1,13 @@
+{
+  "id": "storybrand-messaging",
+  "title": "StoryBrand 7-Part Framework",
+  "tier": "atoms",
+  "domain": "creative-strategy",
+  "status": "active",
+  "endpoint": "https://rendr-mcp-app-dis5.vercel.app/mcp",
+  "tool_binding": "rendr_generate_brand_script",
+  "agents": [
+    "Agent 2 (Brand Strategist)"
+  ],
+  "description": "Core StoryBrand messaging formulas: Hero, Problem, Guide, Plan, CTA, Stakes, Success."
+}

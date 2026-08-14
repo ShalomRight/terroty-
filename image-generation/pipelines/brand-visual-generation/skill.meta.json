@@ -1,0 +1,14 @@
+{
+  "id": "brand-visual-generation",
+  "title": "Brand Visual Asset Generation Pipeline",
+  "tier": "pipelines",
+  "domain": "image-generation",
+  "status": "active",
+  "endpoint": "https://rendr-mcp-app-dis5.vercel.app/mcp",
+  "tool_binding": "rendr_generate_image",
+  "agents": [
+    "Agent 4",
+    "Agent 5"
+  ],
+  "description": "End-to-end character, location, and prop asset generation with locked handle registry."
+}

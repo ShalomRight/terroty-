@@ -1,0 +1,27 @@
+{
+  "source_file": "/Users/shalomsutherland/Documents/Books2Skill/books/Going-Viral-Guide-Free-Version.pdf",
+  "filename": "Going-Viral-Guide-Free-Version.pdf",
+  "format": "pdf",
+  "extraction_method": "PyPDF2",
+  "extraction_mode": "text",
+  "file_size_mb": 9.32,
+  "pages": 290,
+  "chars": 403037,
+  "words": 62122,
+  "estimated_tokens": 82829,
+  "estimated_tokens_human": "~82K",
+  "output_text": "/Users/shalomsutherland/Documents/Books2Skill/analysis/full_text.txt",
+  "chapters_detected": 9,
+  "chapter_headings_sample": [
+    "13. At Hook Point, we often \u0000nd that working with marketing experts who",
+    "1. Grabbing attention. Rising above the noise is crucial. If you can’t",
+    "2. Holding attention. Providing maximum value to your audience",
+    "3. Monetizing attention. Your content strategy needs to align with",
+    "1. Capitalize on social media’s expansive reach. Recognize that",
+    "2. Invest in the process, and embrace the learning curve. Allow",
+    "3. Stay committed and persistent, even when immediate success",
+    "4. Realize that each piece of content on social media tells a story.",
+    "CHAPTER 1"
+  ],
+  "has_toc": false
+}

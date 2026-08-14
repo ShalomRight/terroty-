@@ -1,0 +1,13 @@
+{
+  "id": "youtube-thumbnail",
+  "title": "YouTube High-CTR Thumbnail Designer",
+  "tier": "atoms",
+  "domain": "marketing-assets",
+  "status": "active",
+  "endpoint": "https://rendr-mcp-app-dis5.vercel.app/mcp",
+  "tool_binding": "rendr_generate_image",
+  "agents": [
+    "Agent 4 (Creative Director)"
+  ],
+  "description": "3-element rule (Face, Action, Focus Item) with high-contrast text overlays."
+}

@@ -1,0 +1,15 @@
+{
+  "id": "brand-intelligence-pipeline",
+  "title": "Full Brand Intelligence Pipeline",
+  "tier": "pipelines",
+  "domain": "brand",
+  "status": "active",
+  "endpoint": "https://rendr-mcp-app-dis5.vercel.app/mcp",
+  "tool_binding": "rendr_save_brand_data",
+  "agents": [
+    "Pipeline Coordinator",
+    "Agent 1",
+    "Agent 2"
+  ],
+  "description": "End-to-end orchestration: Intake -> Background Scraping -> Identity Mirror -> PVP Audience -> SB7 -> Axioms -> Neon DB."
+}

@@ -1,0 +1,15 @@
+{
+  "slug": "product-photography-generator",
+  "version": "1.0.0",
+  "tier": "composite",
+  "domain": "product-photography",
+  "status": "active",
+  "tags": ["product", "photography", "generation"],
+  "agents": ["creative-director"],
+  "requires_skills": ["product-photography-intelligence", "mcsla-assembler"],
+  "requires_tools": ["generate_image", "save_asset"],
+  "requires_kbs": ["KB-01", "KB-02"],
+  "prompt_library": null,
+  "created": "2026-07-07",
+  "updated": "2026-07-07"
+}

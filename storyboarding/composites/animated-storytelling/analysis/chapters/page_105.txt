@@ -1,0 +1,47 @@
+=== PAGE 105 ===
+
+for	Karin	Fong	(director,	designer,	and	founding	member	of	Imaginary	Forces)	was	in
+finding	a	balance	between	the	game’s	modern	3D	world	and	its	ancient	backstory.	Says
+Fong,	“The	design	of	the	titles	and	the	sequences	were	meant	to	stand	as	flashbacks,
+through	the	lens	of	memory,	and	not	be	at	all	confused	with	the	‘real-time’	happenings	of
+the	current	(3D)	game.”
+
+Fong	took	inspiration	from	ancient	Greek	pottery	as	a	way	to	relate	to	the	story’s	roots	in
+Greek	mythology.	She	used	Greek	motifs	in	the	borders,	patterns,	and	ornaments,	allowing
+for	some	strikingly	graphic	moments.
+
+But	her	technique	was	even	more	striking.	Through	a	long	production	pipeline,	2D	and	3D
+animators	worked	together	to	find	the	right	balance	between	the	two	techniques.	They
+adapted	the	original	3D	CGI	models	from	the	GOW	III	game,	rendering	and	adding
+texture	to	achieve	the	graphic	silhouettes	that	were	more	organic	to	Greek	friezes.	Says
+Fong,	“We	were	very	deliberate	in	finding	a	flat	and	graphic	2D	influence	to	contrast	with
+the	look	of	the	3D	game.	It	became	a	play	between	this	extremely	flat	language	and
+dimensional	elements,	with	the	hope	that	the	tension	between	the	two	made	for
+compelling	imagery.”
+
+The	result:	animation	and	transitions	that	are	startlingly	elegant	and	classic	but	also
+modern	and	immediate.	The	sequence	has	a	strange	mix	of	dimensionality	and	flatness,	a
+perfect	mesh	of	2D	and	3D.	Fong’s	adaptation	came	about	by	stretching	the	limits	of	the
+chosen	technique	to	create	the	feel	that	was	embodied	in	the	message	of	the	title	sequence.
+Fong’s	thoughts	guide	and	confirm	how	important	it	is	to	select	the	technique	that	best
+works	for	your	story,	and	not	the	one	you	are	most	enamored	with:	“You	need	to	know
+what	message	and	emotion	you	want	to	convey	first.	Then	you	make	sure	the	look	is
+answering	those	questions.	Don’t	be	seduced	by	the	technique,	because	it	can	really	take
+away	from	the	message	of	your	project.”
+
+Workarounds
+
+If	you	did	not	find	a	satisfactory	hybrid	method	within	your	program,	then	it’s	time	to	seek
+a	workaround.	This	means	getting	a	little	DIY.	Still-images,	live-action	footage,	and	(gasp)
+hiring	help	are	all	good	moves.	None	of	these	options	should	feel	daunting,	and	certainly
+should	not	feel	like	cheating.	Instead,	finding	a	good	workaround	is	a	sign	of	flexibility—
+successful	industry	professionals	do	it	all	the	time,	and	Darwin	would	be	proud.
+
+Workaround	1:	Import	still	images
+
+Perhaps	the	most	common	workaround	in	animation	and	motion	graphics	is	to	simply
+import	still	images	and	work	with	them	inside	your	program.	By	using	editing	tools	like
+masking	(hiding	and	revealing	parts	of	the	image)	and	camera	panning,	you	can	get	a	still
+image	“moving”	in	a	way	that	almost	feels	like	full-on	animation.	In	the	instance	of	our
+Chinese	calligraphy,	“unmasking”	the	lettering	could	even	simulate	the	human	quality	of	a
+real	brushstroke	executed	by	a	human	hand.

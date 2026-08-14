@@ -1,0 +1,14 @@
+{
+  "id": "one-page-marketing",
+  "title": "1-Page Marketing Plan Framework",
+  "tier": "references",
+  "domain": "creative-strategy",
+  "status": "active",
+  "endpoint": "https://rendr-mcp-app-dis5.vercel.app/mcp",
+  "tool_binding": "rendr_save_brand_data",
+  "agents": [
+    "Agent 2",
+    "Agent 3"
+  ],
+  "description": "9-square marketing canvas covering Before (Prospect), During (Lead), and After (Customer) phases."
+}

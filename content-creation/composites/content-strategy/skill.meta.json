@@ -1,0 +1,13 @@
+{
+  "id": "content-strategy",
+  "title": "Authority Flywheel Content Strategy",
+  "tier": "composites",
+  "domain": "content-creation",
+  "status": "active",
+  "endpoint": "https://rendr-mcp-app-dis5.vercel.app/mcp",
+  "tool_binding": "rendr_save_brand_data",
+  "agents": [
+    "Agent 3 (Content Strategist)"
+  ],
+  "description": "90-day content calendar architecture across 11 Authority Flywheel content types."
+}

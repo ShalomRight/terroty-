@@ -1,0 +1,13 @@
+{
+  "id": "storyboarding-essentials",
+  "title": "Storyboarding Essentials (Legacy)",
+  "tier": "atoms",
+  "domain": "storyboarding",
+  "status": "active",
+  "endpoint": "https://rendr-mcp-app-dis5.vercel.app/mcp",
+  "tool_binding": "rendr_generate_shotlist",
+  "agents": [
+    "Agent 6 (Storyboard Artist)"
+  ],
+  "description": "Core camera angles, movement notation, and panel layout."
+}

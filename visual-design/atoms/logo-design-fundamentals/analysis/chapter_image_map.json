@@ -1,0 +1,356 @@
+{
+  "ch01": {
+    "title": "Cover",
+    "spine_index": 0,
+    "html_file": "xhtml/01_Cover.xhtml",
+    "item_id": "Cover1",
+    "images": [
+      "9780760383186.jpg"
+    ]
+  },
+  "ch02": {
+    "title": "Logos That Last",
+    "spine_index": 1,
+    "html_file": "xhtml/02_End01.xhtml",
+    "item_id": "a02_End01",
+    "images": [
+      "front01.jpg"
+    ]
+  },
+  "ch03": {
+    "title": "Logos That Last",
+    "spine_index": 2,
+    "html_file": "xhtml/03_End02.xhtml",
+    "item_id": "a03_End02",
+    "images": [
+      "front02.jpg"
+    ]
+  },
+  "ch04": {
+    "title": "Logos That Last",
+    "spine_index": 3,
+    "html_file": "xhtml/04_Frontm01.xhtml",
+    "item_id": "a04_Frontm01",
+    "images": [
+      "f0002-01.jpg"
+    ]
+  },
+  "ch05": {
+    "title": "Title",
+    "spine_index": 4,
+    "html_file": "xhtml/05_Title.xhtml",
+    "item_id": "a05_Title",
+    "images": [
+      "pub.jpg"
+    ]
+  },
+  "ch06": {
+    "title": "Contents",
+    "spine_index": 5,
+    "html_file": "xhtml/06_Contents.xhtml",
+    "item_id": "a06_Contents",
+    "images": []
+  },
+  "ch07": {
+    "title": "Hello",
+    "spine_index": 6,
+    "html_file": "xhtml/07_Hello.xhtml",
+    "item_id": "a07_Hello",
+    "images": [
+      "f0006-01.jpg"
+    ]
+  },
+  "ch08": {
+    "title": "The Pursuit of Perfection",
+    "spine_index": 7,
+    "html_file": "xhtml/08_Perfection.xhtml",
+    "item_id": "a08_Perfection",
+    "images": [
+      "f0008-01.jpg",
+      "f0011-01.jpg"
+    ]
+  },
+  "ch09": {
+    "title": "The Beginning",
+    "spine_index": 8,
+    "html_file": "xhtml/09_Begin.xhtml",
+    "item_id": "a09_Begin",
+    "images": [
+      "f0013-01.jpg",
+      "f0013-02.jpg",
+      "f0013-03.jpg",
+      "f0015-01.jpg",
+      "f0015-02.jpg",
+      "f0015-03.jpg",
+      "f0017-01.jpg"
+    ]
+  },
+  "ch10": {
+    "title": "Chapter 1: What Makes a Logo Last?",
+    "spine_index": 9,
+    "html_file": "xhtml/10_Chapter01.xhtml",
+    "item_id": "a10_Chapter01",
+    "images": [
+      "f0019-01.jpg",
+      "f0020-01.jpg",
+      "f0023-01.jpg",
+      "f0024-01.jpg",
+      "f0027-01.jpg",
+      "f0028-01.jpg",
+      "f0031-01.jpg",
+      "f0032-01.jpg",
+      "f0035-01.jpg",
+      "f0036-01.jpg",
+      "f0039-01.jpg"
+    ]
+  },
+  "ch11": {
+    "title": "Chapter 2: Brand Mark Process",
+    "spine_index": 10,
+    "html_file": "xhtml/11_Chapter02.xhtml",
+    "item_id": "a11_Chapter02",
+    "images": [
+      "f0040-01.jpg",
+      "arrow.jpg",
+      "f0042-01.jpg",
+      "f0042-02.jpg",
+      "f0042-03.jpg",
+      "f0043-01.jpg",
+      "f0043-02.jpg",
+      "f0043-03.jpg",
+      "arrow.jpg",
+      "f0046-01.jpg",
+      "f0049-01.jpg",
+      "f0050-01.jpg",
+      "f0053-01.jpg",
+      "f0053-02.jpg",
+      "f0053-03.jpg",
+      "f0053-04.jpg",
+      "f0054-01.jpg",
+      "f0054-02.jpg",
+      "f0054-03.jpg",
+      "f0054-04.jpg",
+      "f0057-01.jpg",
+      "f0057-02.jpg",
+      "f0057-03.jpg",
+      "f0057-04.jpg",
+      "f0058-01.jpg",
+      "f0058-02.jpg",
+      "f0058-03.jpg",
+      "f0058-04.jpg",
+      "f0060-01.jpg",
+      "f0063-01.jpg",
+      "f0064-01.jpg",
+      "f0064-02.jpg",
+      "f0064-03.jpg",
+      "f0067-01.jpg"
+    ]
+  },
+  "ch12": {
+    "title": "Chapter 3: Inspiration Hunting",
+    "spine_index": 11,
+    "html_file": "xhtml/12_Chapter03.xhtml",
+    "item_id": "a12_Chapter03",
+    "images": [
+      "f0068-01.jpg",
+      "f0071-01.jpg",
+      "f0072-01.jpg",
+      "f0075-01.jpg",
+      "f0077-01.jpg",
+      "f0079-01.jpg"
+    ]
+  },
+  "ch13": {
+    "title": "Chapter 4: Badge Design Process",
+    "spine_index": 12,
+    "html_file": "xhtml/13_Chapter04.xhtml",
+    "item_id": "a13_Chapter04",
+    "images": [
+      "f0081-01.jpg",
+      "f0083-01.jpg",
+      "f0084-01.jpg",
+      "f0084-02.jpg",
+      "f0084-03.jpg",
+      "f0084-04.jpg",
+      "f0084-05.jpg",
+      "f0084-06.jpg",
+      "f0087-01.jpg",
+      "f0088-01.jpg",
+      "f0091-01.jpg"
+    ]
+  },
+  "ch14": {
+    "title": "Chapter 5: Brand Extensions",
+    "spine_index": 13,
+    "html_file": "xhtml/14_Chapter05.xhtml",
+    "item_id": "a14_Chapter05",
+    "images": [
+      "f0093-01.jpg",
+      "f0094-01.jpg",
+      "f0097-01.jpg",
+      "f0098-01.jpg",
+      "f0101-01.jpg",
+      "f0102-01.jpg"
+    ]
+  },
+  "ch15": {
+    "title": "Chapter 6: Brand Evolution",
+    "spine_index": 14,
+    "html_file": "xhtml/15_Chapter06.xhtml",
+    "item_id": "a15_Chapter06",
+    "images": [
+      "f0105-01.jpg",
+      "f0105-02.jpg",
+      "f0106-01.jpg",
+      "f0109-01.jpg",
+      "f0109-02.jpg",
+      "f0110-01.jpg",
+      "f0110-02.jpg",
+      "f0112-01.jpg",
+      "f0114-01.jpg",
+      "f0114-02.jpg",
+      "f0117-01.jpg",
+      "f0117-02.jpg",
+      "f0118-01.jpg"
+    ]
+  },
+  "ch16": {
+    "title": "Chapter 7: The Shop",
+    "spine_index": 15,
+    "html_file": "xhtml/16_Chapter07.xhtml",
+    "item_id": "a16_Chapter07",
+    "images": [
+      "f0121-01.jpg",
+      "f0122-01.jpg",
+      "f0125-01.jpg",
+      "f0126-01.jpg"
+    ]
+  },
+  "ch17": {
+    "title": "Chapter 8: Case Studies",
+    "spine_index": 16,
+    "html_file": "xhtml/17_Chapter08.xhtml",
+    "item_id": "a17_Chapter08",
+    "images": [
+      "f0129-01.jpg",
+      "f0130-01.jpg",
+      "f0130-02.jpg",
+      "f0131-01.jpg",
+      "f0132-01.jpg",
+      "f0135-01.jpg",
+      "f0136-01.jpg",
+      "f0138-01.jpg",
+      "f0138-02.jpg",
+      "f0139-01.jpg",
+      "f0140-01.jpg",
+      "f0143-01.jpg",
+      "f0144-01.jpg",
+      "f0146-01.jpg",
+      "f0146-02.jpg",
+      "f0147-01.jpg",
+      "f0148-01.jpg",
+      "f0151-01.jpg",
+      "f0152-01.jpg",
+      "f0154-01.jpg",
+      "f0154-02.jpg",
+      "f0155-01.jpg",
+      "f0156-01.jpg",
+      "f0159-01.jpg",
+      "f0160-01.jpg",
+      "f0163-01.jpg",
+      "f0164-01.jpg",
+      "f0167-01.jpg",
+      "f0168-01.jpg",
+      "f0171-01.jpg",
+      "f0172-01.jpg",
+      "f0175-01.jpg",
+      "f0176-01.jpg",
+      "f0179-01.jpg",
+      "f0180-01.jpg"
+    ]
+  },
+  "ch18": {
+    "title": "Chapter 9: Passion Projects",
+    "spine_index": 17,
+    "html_file": "xhtml/18_Chapter09.xhtml",
+    "item_id": "a18_Chapter09",
+    "images": [
+      "f0183-01.jpg",
+      "f0185-01.jpg",
+      "f0186-01.jpg",
+      "f0189-01.jpg",
+      "f0190-01.jpg",
+      "f0193-01.jpg",
+      "f0194-01.jpg",
+      "f0197-01.jpg",
+      "f0198-01.jpg",
+      "f0201-01.jpg",
+      "f0201-02.jpg",
+      "f0201-03.jpg"
+    ]
+  },
+  "ch19": {
+    "title": "Thank You",
+    "spine_index": 18,
+    "html_file": "xhtml/19_Thank.xhtml",
+    "item_id": "a19_Thank",
+    "images": [
+      "f0202-01.jpg"
+    ]
+  },
+  "ch20": {
+    "title": "Acknowledgments",
+    "spine_index": 19,
+    "html_file": "xhtml/20_Ack.xhtml",
+    "item_id": "a20_Ack",
+    "images": []
+  },
+  "ch21": {
+    "title": "About the Author",
+    "spine_index": 20,
+    "html_file": "xhtml/21_Author.xhtml",
+    "item_id": "a21_Author",
+    "images": [
+      "f0205-01.jpg"
+    ]
+  },
+  "ch22": {
+    "title": "Index",
+    "spine_index": 21,
+    "html_file": "xhtml/22_Index.xhtml",
+    "item_id": "a22_Index",
+    "images": []
+  },
+  "ch23": {
+    "title": "Dedication",
+    "spine_index": 22,
+    "html_file": "xhtml/23_Dedication.xhtml",
+    "item_id": "a23_Dedication",
+    "images": []
+  },
+  "ch24": {
+    "title": "Copyright",
+    "spine_index": 23,
+    "html_file": "xhtml/24_Copyright.xhtml",
+    "item_id": "a24_Copyright",
+    "images": []
+  },
+  "ch25": {
+    "title": "Logos That Last",
+    "spine_index": 24,
+    "html_file": "xhtml/25_End03.xhtml",
+    "item_id": "a25_End03",
+    "images": [
+      "back01.jpg"
+    ]
+  },
+  "ch26": {
+    "title": "Logos That Last",
+    "spine_index": 25,
+    "html_file": "xhtml/26_End04.xhtml",
+    "item_id": "a26_End04",
+    "images": [
+      "back02.jpg"
+    ]
+  }
+}

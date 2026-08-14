@@ -1,0 +1,15 @@
+{
+  "slug": "refactoring-ui",
+  "version": "1.0.0",
+  "tier": "atom",
+  "domain": "visual-design",
+  "status": "active",
+  "tags": ["ui", "design"],
+  "agents": ["creative-director"],
+  "requires_skills": [],
+  "requires_tools": [],
+  "requires_kbs": [],
+  "prompt_library": null,
+  "created": "2026-07-07",
+  "updated": "2026-07-07"
+}

@@ -1,0 +1,17 @@
+{
+  "source_file": "/Users/shalomsutherland/Documents/Books2Skill/books/sanet.st_Designing Brand Identity.pdf",
+  "filename": "sanet.st_Designing Brand Identity.pdf",
+  "format": "pdf",
+  "extraction_method": "PyPDF2",
+  "extraction_mode": "text",
+  "file_size_mb": 199.51,
+  "pages": 357,
+  "chars": 648356,
+  "words": 96348,
+  "estimated_tokens": 128464,
+  "estimated_tokens_human": "~128K",
+  "output_text": "/Users/shalomsutherland/Documents/Books2Skill/analysis/full_text.txt",
+  "chapters_detected": 0,
+  "chapter_headings_sample": [],
+  "has_toc": true
+}

@@ -1,0 +1,13 @@
+{
+  "id": "cinematic-video-director",
+  "title": "Cinematic Video Director (Kling & Seedance)",
+  "tier": "composites",
+  "domain": "video-generation",
+  "status": "active",
+  "endpoint": "https://rendr-mcp-app-dis5.vercel.app/mcp",
+  "tool_binding": "rendr_generate_video",
+  "agents": [
+    "Agent 7 (Cinematic Director)"
+  ],
+  "description": "Directs camera motion, lens choice, lighting behavior, and multi-shot narrative pacing."
+}

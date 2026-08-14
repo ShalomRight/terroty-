@@ -1,0 +1,15 @@
+{
+  "slug": "website-to-award-design",
+  "version": "1.0.0",
+  "tier": "composite",
+  "domain": "visual-design",
+  "status": "active",
+  "tags": ["web-design", "redesign", "ui"],
+  "agents": ["creative-director"],
+  "requires_skills": [],
+  "requires_tools": ["generate_image"],
+  "requires_kbs": ["KB-01"],
+  "prompt_library": null,
+  "created": "2026-07-07",
+  "updated": "2026-07-07"
+}

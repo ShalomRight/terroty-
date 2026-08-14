@@ -1,0 +1,28 @@
+{
+  "source_file": "/Users/shalomsutherland/Documents/Books2Skill/books/dokumen.pub_hook-point-how-to-stand-out-in-a-3-second-world-1949001008-9781949001006 (1).epub",
+  "filename": "dokumen.pub_hook-point-how-to-stand-out-in-a-3-second-world-1949001008-9781949001006 (1).epub",
+  "format": "epub",
+  "extraction_method": "ebooklib",
+  "extraction_mode": "text",
+  "file_size_mb": 1.29,
+  "spine_items": 21,
+  "chars": 460195,
+  "words": 76514,
+  "estimated_tokens": 102018,
+  "estimated_tokens_human": "~102K",
+  "output_text": "/Users/shalomsutherland/Documents/Books2Skill/analysis/full_text.txt",
+  "chapters_detected": 11,
+  "chapter_headings_sample": [
+    "CHAPTER 1",
+    "CHAPTER 2",
+    "CHAPTER 3",
+    "CHAPTER 4",
+    "CHAPTER 5",
+    "CHAPTER 6",
+    "CHAPTER 7",
+    "CHAPTER 8",
+    "CHAPTER 9",
+    "CHAPTER 10"
+  ],
+  "has_toc": true
+}

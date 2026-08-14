@@ -1,0 +1,13 @@
+{
+  "id": "marketplace-card-generator",
+  "title": "Marketplace Card Generator (Amazon/Shopify)",
+  "tier": "composites",
+  "domain": "product-photography",
+  "status": "active",
+  "endpoint": "https://rendr-mcp-app-dis5.vercel.app/mcp",
+  "tool_binding": "rendr_generate_image",
+  "agents": [
+    "Agent 5 (Visual Production)"
+  ],
+  "description": "Creates high-converting e-commerce marketplace product cards with feature callouts."
+}

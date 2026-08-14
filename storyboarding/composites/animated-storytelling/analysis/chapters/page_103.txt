@@ -1,0 +1,51 @@
+=== PAGE 103 ===
+
+as	naturalistic	as	CGI	(see	Henry	Selick’s	Coraline)	but	can	also	maintain	a	quirky,
+handmade	quality	depending	on	the	material	used.	“Found	objects”	can	feel	especially
+poetic	when	used	in	3D	stop	motion	and	tend	to	have	a	humorous	or	metaphoric	affect
+(see	Jan	Švankmajer	and	PES).	Please	note:	The	principles	and	practices	of	3D	stop
+motion	naturally	translate	to	a	3D	CGI	environment.
+
+2D	CGI
+
+2D	CGI	is	animation	that	is	created	in	a	flat	or	two-dimensional	software	environment.
+This	technique	is	clean,	is	highly	scalable,	and	reads	well	for	type,	which	is	why	most
+broadcast	graphics	(print,	Web,	and	TV)	are	done	with	2D	CGI	animation.	For	narrative
+films,	2D	CGI	tends	to	feel	warmer	and	more	innocent	than	3D,	and	its	long	history	of	use
+in	children’s	programming	has	an	emotionally	“relatable”	feeling.	2D	CGI	can	be	made	in
+many	software	programs	that	use	both	bitmap	and	vector	images.
+
+3D	CGI
+
+3D	CGI	is	animation	that	is	made	in	a	three-dimensional	software	environment.	Elements
+are	modeled,	rigged,	textured,	puppeted,	and	animated	in	a	virtual	space.	The	process	is
+similar	to	stop	motion,	with	the	key	difference	being	that	in	3D	CGI	there	is	no	gravity
+and	virtually	no	limitations.	Because	there	are	so	many	options,	it	can	be	the	hardest
+technique	to	master	and	yet	has	some	of	the	greatest	rewards.	3D	CGI	allows	you	to	create
+environments	and	characters	that	are	almost	indecipherable	from	real	life.	The	immense
+power	of	3D	CGI	to	create	hyper-realistic	worlds	makes	it	the	technique	of	choice	for
+special	effects,	video	games,	and	many	commercials.
+
+Conform	or	Adapt
+
+Ideally	the	chart	shown	earlier	helped	you	choose	the	right	techniques	and	styles	for	your
+story,	and	you’re	off	to	the	races.	Once	you’ve	chosen,	head	to	the	Web	and	research
+examples	of	that	technique/style	in	action.	Seek	inspiration	in	what	others	have	done	well,
+and	decide	if	there	is	guidance	you	can	glean	from…	WAIT,	what?	You	don’t	know	that
+technique?	And	you’ve	got	no	time	to	learn	it??	No	worries!	You	simply	need	to	do	the
+Darwinian	thing:	Adapt.
+
+Say	that	after	some	soul-searching	you	recognize	that	a	hand-drawn	technique,
+specifically	the	ancient	art	of	Chinese	calligraphy,	will	work	best	for	your	project.	That
+fluid,	black	brush	stroke	will	sell	your	idea	beautifully	and	nail	your	tone.	And	yet	you
+have	zero	experience	in	hand-lettering	and	can	barely	find	Asia	on	the	map!	Don’t	panic,
+you’re	simply	on	the	road	to	finding	an	adaptation.
+
+First	thing	to	do	is	identify	the	defining	characteristics	of	your	desired	technique.	In	the
+case	of	Chinese	calligraphy,	this	is	black	brush	strokes	with	a	“liquid”	quality.	Now	head
+back	to	the	medium	you’re	most	comfortable	with.	Research	tools,	plug-ins,	and	tutorials
+to	see	if	there’s	any	way	to	achieve	the	desired	effect	within	your	favorite	medium.	Many
+programs	will	offer	some	kind	of	workaround	that	captures	(at	very	least)	some	crucial
+element	of	your	desired	technique.	With	some	luck,	you’ll	find	a	near	match.	If	you	get
+very	lucky	(and	stay	flexible),	you	may	even	find	a	hybrid	that	both	embodies	what	you’re
+looking	for	and	also	aligns	with	your	unique	artistic	point	of	view.

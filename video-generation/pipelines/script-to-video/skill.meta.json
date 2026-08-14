@@ -1,0 +1,15 @@
+{
+  "id": "script-to-video",
+  "title": "Script to Video Production Pipeline",
+  "tier": "pipelines",
+  "domain": "video-generation",
+  "status": "active",
+  "endpoint": "https://rendr-mcp-app-dis5.vercel.app/mcp",
+  "tool_binding": "rendr_generate_video",
+  "agents": [
+    "Agent 6",
+    "Agent 7",
+    "Agent 9"
+  ],
+  "description": "Script -> Storyboard -> FRAME Image Briefs -> 15s Seedance/Kling Clips -> Final Assembly."
+}

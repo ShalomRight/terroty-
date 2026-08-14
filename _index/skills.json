@@ -1,0 +1,1138 @@
+[
+  {
+    "id": "copywriting",
+    "title": "Direct Response & Brand Copywriting",
+    "tier": "atoms",
+    "domain": "content-creation",
+    "status": "active",
+    "endpoint": "https://rendr-mcp-app-dis5.vercel.app/mcp",
+    "tool_binding": "rendr_generate_brand_script",
+    "agents": [
+      "Agent 3 (Content Strategist)"
+    ],
+    "description": "Writes high-conversion captions, ad copy, and video scripts using StoryBrand principles."
+  },
+  {
+    "id": "hook-generator",
+    "title": "Hook Generator (Brendan Kane 3s Rules)",
+    "tier": "atoms",
+    "domain": "content-creation",
+    "status": "active",
+    "endpoint": "https://rendr-mcp-app-dis5.vercel.app/mcp",
+    "tool_binding": "rendr_generate_brand_script",
+    "agents": [
+      "Agent 3 (Content Strategist)"
+    ],
+    "description": "Generates 6-variation high-retention video and social hooks using pattern interrupts and curiosity gaps."
+  },
+  {
+    "slug": "gsb-scoring-reference",
+    "version": "1.0.0",
+    "tier": "reference",
+    "domain": "content-creation",
+    "status": "active",
+    "tags": [
+      "gsb",
+      "benchmarks",
+      "research"
+    ],
+    "agents": [
+      "research-agent",
+      "content-strategist"
+    ],
+    "requires_skills": [],
+    "requires_tools": [],
+    "requires_kbs": [],
+    "prompt_library": null,
+    "created": "2026-07-07",
+    "updated": "2026-07-07"
+  },
+  {
+    "id": "brandscript-to-viral-script",
+    "title": "BrandScript to Viral Script Studio",
+    "tier": "composites",
+    "domain": "content-creation",
+    "status": "active",
+    "endpoint": "https://rendr-mcp-app-dis5.vercel.app/mcp",
+    "tool_binding": "rendr_generate_brand_script",
+    "agents": [
+      "Agent 3",
+      "Agent 6"
+    ],
+    "description": "Transforms BrandScript into viral video scripts using Robert McKee Expectation Gaps and EOV engineering."
+  },
+  {
+    "id": "content-strategy",
+    "title": "Authority Flywheel Content Strategy",
+    "tier": "composites",
+    "domain": "content-creation",
+    "status": "active",
+    "endpoint": "https://rendr-mcp-app-dis5.vercel.app/mcp",
+    "tool_binding": "rendr_save_brand_data",
+    "agents": [
+      "Agent 3 (Content Strategist)"
+    ],
+    "description": "90-day content calendar architecture across 11 Authority Flywheel content types."
+  },
+  {
+    "id": "generation-seed-manager",
+    "title": "Generation Seed Manager",
+    "tier": "atoms",
+    "domain": "image-generation",
+    "status": "active",
+    "endpoint": "https://rendr-mcp-app-dis5.vercel.app/mcp",
+    "tool_binding": "rendr_save_brand_data",
+    "agents": [
+      "Agent 5 (Visual Production)"
+    ],
+    "description": "Archives, tracks, and retrieves generation seeds and prompt parameters from Neon DB ledger."
+  },
+  {
+    "id": "verify-product-image",
+    "title": "Product Image Verification & QC",
+    "tier": "atoms",
+    "domain": "image-generation",
+    "status": "active",
+    "endpoint": "https://rendr-mcp-app-dis5.vercel.app/mcp",
+    "tool_binding": "rendr_save_brand_data",
+    "agents": [
+      "Agent 8 (Evaluation Agent)"
+    ],
+    "description": "Audits generated imagery against brand axioms, label readability, and optical realism."
+  },
+  {
+    "id": "mcsla-assembler",
+    "title": "MCSLA Prompt Assembler",
+    "tier": "atoms",
+    "domain": "image-generation",
+    "status": "active",
+    "endpoint": "https://rendr-mcp-app-dis5.vercel.app/mcp",
+    "tool_binding": "rendr_assemble_mcsla_prompt",
+    "agents": [
+      "Agent 4 (Creative Director)"
+    ],
+    "description": "Assembles Model, Camera, Subject, Look, Action (MCSLA) 80+ word dense cinematic prompts."
+  },
+  {
+    "id": "negative-prompt-builder",
+    "title": "Negative Prompt Builder (Anti-Pattern Bank)",
+    "tier": "atoms",
+    "domain": "image-generation",
+    "status": "active",
+    "endpoint": "https://rendr-mcp-app-dis5.vercel.app/mcp",
+    "tool_binding": "rendr_assemble_mcsla_prompt",
+    "agents": [
+      "Agent 4 (Creative Director)"
+    ],
+    "description": "Injects category-specific negative exclusions to prevent AI slop, plastic textures, and anatomy errors."
+  },
+  {
+    "id": "model-prompt-engineering",
+    "title": "Model Prompt Engineering (GPT Image 2, Seedream, FLUX)",
+    "tier": "atoms",
+    "domain": "image-generation",
+    "status": "active",
+    "endpoint": "https://rendr-mcp-app-dis5.vercel.app/mcp",
+    "tool_binding": "rendr_assemble_mcsla_prompt",
+    "agents": [
+      "Agent 4 (Creative Director)",
+      "Agent 5 (Visual Production)"
+    ],
+    "description": "Optimizes prompt structure, style tokens, and camera notation for specific image model architectures."
+  },
+  {
+    "id": "character-consistency-model",
+    "title": "Character Consistency Model (C/S/P Reference)",
+    "tier": "atoms",
+    "domain": "image-generation",
+    "status": "active",
+    "endpoint": "https://rendr-mcp-app-dis5.vercel.app/mcp",
+    "tool_binding": "rendr_generate_image",
+    "agents": [
+      "Agent 5 (Visual Production)"
+    ],
+    "description": "Locks character facial features and anatomy using 3-view turnaround plates on #B8B8B8 grey."
+  },
+  {
+    "slug": "mcsla-reference",
+    "version": "1.0.0",
+    "tier": "reference",
+    "domain": "image-generation",
+    "status": "active",
+    "tags": [
+      "mcsla",
+      "prompt-formula"
+    ],
+    "agents": [
+      "creative-director"
+    ],
+    "requires_skills": [],
+    "requires_tools": [],
+    "requires_kbs": [],
+    "prompt_library": null,
+    "created": "2026-07-07",
+    "updated": "2026-07-07"
+  },
+  {
+    "slug": "anti-pattern-library",
+    "version": "1.0.0",
+    "tier": "reference",
+    "domain": "image-generation",
+    "status": "active",
+    "tags": [
+      "anti-pattern",
+      "evaluation",
+      "taste-filter"
+    ],
+    "agents": [
+      "creative-director",
+      "evaluation-agent"
+    ],
+    "requires_skills": [],
+    "requires_tools": [],
+    "requires_kbs": [],
+    "prompt_library": null,
+    "created": "2026-07-07",
+    "updated": "2026-07-07"
+  },
+  {
+    "slug": "caribbean-visual-guide",
+    "version": "1.0.0",
+    "tier": "reference",
+    "domain": "image-generation",
+    "status": "active",
+    "tags": [
+      "caribbean",
+      "style-index",
+      "visual-identity"
+    ],
+    "agents": [
+      "creative-director",
+      "evaluation-agent"
+    ],
+    "requires_skills": [],
+    "requires_tools": [],
+    "requires_kbs": [],
+    "prompt_library": null,
+    "created": "2026-07-07",
+    "updated": "2026-07-07"
+  },
+  {
+    "id": "fal-recipes",
+    "title": "Multi-Step Generation Recipes",
+    "tier": "composites",
+    "domain": "image-generation",
+    "status": "active",
+    "endpoint": "https://rendr-mcp-app-dis5.vercel.app/mcp",
+    "tool_binding": "rendr_edit_product_image",
+    "agents": [
+      "Agent 5 (Visual Production)"
+    ],
+    "description": "Multi-pass inpainting, upscaling, and relighting recipes."
+  },
+  {
+    "id": "goose-graphics",
+    "title": "Goose Graphics Studio (36 Presets, 7 Formats)",
+    "tier": "composites",
+    "domain": "image-generation",
+    "status": "active",
+    "endpoint": "https://rendr-mcp-app-dis5.vercel.app/mcp",
+    "tool_binding": "rendr_generate_image",
+    "agents": [
+      "Agent 5 (Visual Production)"
+    ],
+    "description": "Multi-format graphics generation across 36 design presets and aspect ratios."
+  },
+  {
+    "id": "image-generation-master",
+    "title": "Image Generation Master Composite",
+    "tier": "composites",
+    "domain": "image-generation",
+    "status": "active",
+    "endpoint": "https://rendr-mcp-app-dis5.vercel.app/mcp",
+    "tool_binding": "rendr_generate_image",
+    "agents": [
+      "Agent 5 (Visual Production)"
+    ],
+    "description": "Dispatches high-fidelity text-to-image jobs to WaveSpeed (GPT Image 2, Seedream Pro) with S3 storage mirroring."
+  },
+  {
+    "id": "cinematic-still-generator",
+    "title": "Cinematic Still Generator",
+    "tier": "composites",
+    "domain": "image-generation",
+    "status": "active",
+    "endpoint": "https://rendr-mcp-app-dis5.vercel.app/mcp",
+    "tool_binding": "rendr_generate_image",
+    "agents": [
+      "Agent 5 (Visual Production)"
+    ],
+    "description": "Produces film stills with 35mm anamorphic characteristics, motivated lighting, and color grading."
+  },
+  {
+    "id": "create-image-gpt-image-fal",
+    "title": "GPT Image 2 & Seedream Generation",
+    "tier": "composites",
+    "domain": "image-generation",
+    "status": "active",
+    "endpoint": "https://rendr-mcp-app-dis5.vercel.app/mcp",
+    "tool_binding": "rendr_generate_image",
+    "agents": [
+      "Agent 5 (Visual Production)"
+    ],
+    "description": "Executes commercial grade image generation via WaveSpeed API."
+  },
+  {
+    "id": "brand-visual-generation",
+    "title": "Brand Visual Asset Generation Pipeline",
+    "tier": "pipelines",
+    "domain": "image-generation",
+    "status": "active",
+    "endpoint": "https://rendr-mcp-app-dis5.vercel.app/mcp",
+    "tool_binding": "rendr_generate_image",
+    "agents": [
+      "Agent 4",
+      "Agent 5"
+    ],
+    "description": "End-to-end character, location, and prop asset generation with locked handle registry."
+  },
+  {
+    "id": "product-photography-pipeline",
+    "title": "Product Photography Generation Pipeline",
+    "tier": "pipelines",
+    "domain": "image-generation",
+    "status": "active",
+    "endpoint": "https://rendr-mcp-app-dis5.vercel.app/mcp",
+    "tool_binding": "rendr_edit_product_image",
+    "agents": [
+      "Agent 4",
+      "Agent 5",
+      "Agent 8"
+    ],
+    "description": "Executes full loop: Product Spec -> Lighting Rig -> In-Scene Edit -> S3 Upload -> QC Verification."
+  },
+  {
+    "id": "shot-list-builder",
+    "title": "Shot List Builder",
+    "tier": "atoms",
+    "domain": "storyboarding",
+    "status": "active",
+    "endpoint": "https://rendr-mcp-app-dis5.vercel.app/mcp",
+    "tool_binding": "rendr_generate_shotlist",
+    "agents": [
+      "Agent 6 (Storyboard Artist)"
+    ],
+    "description": "Creates structured camera shot lists with framing heights (ELS to ECU), angles, and focal lengths."
+  },
+  {
+    "id": "scene-description-writer",
+    "title": "Scene Description Writer",
+    "tier": "atoms",
+    "domain": "storyboarding",
+    "status": "active",
+    "endpoint": "https://rendr-mcp-app-dis5.vercel.app/mcp",
+    "tool_binding": "rendr_assemble_mcsla_prompt",
+    "agents": [
+      "Agent 6 (Storyboard Artist)"
+    ],
+    "description": "Writes geo-spatial blocking and environmental descriptions for visual generation."
+  },
+  {
+    "id": "storyboarding-fundamentals",
+    "title": "Storyboarding Fundamentals (180\u00b0 Rule & Shot Grammar)",
+    "tier": "atoms",
+    "domain": "storyboarding",
+    "status": "active",
+    "endpoint": "https://rendr-mcp-app-dis5.vercel.app/mcp",
+    "tool_binding": "rendr_generate_shotlist",
+    "agents": [
+      "Agent 6 (Storyboard Artist)"
+    ],
+    "description": "Enforces the 180\u00b0 Axis of Action, shot sizing as emotional compression, and motion arrow notation."
+  },
+  {
+    "id": "storyboarding-essentials",
+    "title": "Storyboarding Essentials (Legacy)",
+    "tier": "atoms",
+    "domain": "storyboarding",
+    "status": "active",
+    "endpoint": "https://rendr-mcp-app-dis5.vercel.app/mcp",
+    "tool_binding": "rendr_generate_shotlist",
+    "agents": [
+      "Agent 6 (Storyboard Artist)"
+    ],
+    "description": "Core camera angles, movement notation, and panel layout."
+  },
+  {
+    "id": "plot-and-structure",
+    "title": "Plot and Narrative Structure",
+    "tier": "references",
+    "domain": "storyboarding",
+    "status": "active",
+    "endpoint": "https://rendr-mcp-app-dis5.vercel.app/mcp",
+    "tool_binding": "rendr_generate_brand_script",
+    "agents": [
+      "Agent 2",
+      "Agent 6"
+    ],
+    "description": "Three-act dramatic structure, inciting incidents, midpoint turns, and resolutions."
+  },
+  {
+    "id": "animated-storytelling",
+    "title": "Animated Storytelling (Blazer Methodology)",
+    "tier": "composites",
+    "domain": "storyboarding",
+    "status": "active",
+    "endpoint": "https://rendr-mcp-app-dis5.vercel.app/mcp",
+    "tool_binding": "rendr_generate_shotlist",
+    "agents": [
+      "Agent 6 (Storyboard Artist)"
+    ],
+    "description": "Directs motion paths, timing notation, and visual rhythm for animated content."
+  },
+  {
+    "id": "script-to-storyboard",
+    "title": "Script to Storyboard Studio",
+    "tier": "composites",
+    "domain": "storyboarding",
+    "status": "active",
+    "endpoint": "https://rendr-mcp-app-dis5.vercel.app/mcp",
+    "tool_binding": "rendr_generate_shotlist",
+    "agents": [
+      "Agent 6 (Storyboard Artist)"
+    ],
+    "description": "Converts 30s/60s scripts into 4-act storyboards with C/S/P manifest, color scripts, and animatic timings."
+  },
+  {
+    "slug": "model-prompt-craft",
+    "version": "1.1.0",
+    "tier": "atom",
+    "domain": "prompt-engineering",
+    "status": "active",
+    "tags": [
+      "prompting",
+      "model-family",
+      "byok",
+      "routing"
+    ],
+    "agents": [
+      "creative-director"
+    ],
+    "requires_skills": [
+      "model-routing"
+    ],
+    "requires_tools": [],
+    "requires_kbs": [],
+    "prompt_library": null,
+    "created": "2026-07-07",
+    "updated": "2026-08-01"
+  },
+  {
+    "id": "prompt-master",
+    "title": "Prompt Master & Optimization Engine",
+    "tier": "atoms",
+    "domain": "prompt-engineering",
+    "status": "active",
+    "endpoint": "https://rendr-mcp-app-dis5.vercel.app/mcp",
+    "tool_binding": "rendr_assemble_mcsla_prompt",
+    "agents": [
+      "Agent 4 (Creative Director)"
+    ],
+    "description": "Iteratively optimizes prompts for realism, optical coherence, and aesthetic fidelity."
+  },
+  {
+    "id": "prompt-improver",
+    "title": "Prompt Improver & Linter",
+    "tier": "atoms",
+    "domain": "prompt-engineering",
+    "status": "active",
+    "endpoint": "https://rendr-mcp-app-dis5.vercel.app/mcp",
+    "tool_binding": "rendr_assemble_mcsla_prompt",
+    "agents": [
+      "Agent 4 (Creative Director)"
+    ],
+    "description": "Lints image and video prompts against known model failure modes and anti-patterns."
+  },
+  {
+    "id": "kling-prompt-guide",
+    "title": "Kling 3.0 Complete Prompt Reference",
+    "tier": "references",
+    "domain": "prompt-engineering",
+    "status": "active",
+    "endpoint": "https://rendr-mcp-app-dis5.vercel.app/mcp",
+    "tool_binding": "rendr_generate_video",
+    "agents": [
+      "Agent 7 (Cinematic Director)"
+    ],
+    "description": "5-layer formula, camera movements, physical interactions, and Mode 1/2/3 parameters."
+  },
+  {
+    "id": "ai-visual-prompt-cookbook",
+    "title": "AI Visual Prompt Cookbook",
+    "tier": "references",
+    "domain": "prompt-engineering",
+    "status": "active",
+    "endpoint": "https://rendr-mcp-app-dis5.vercel.app/mcp",
+    "tool_binding": "rendr_assemble_mcsla_prompt",
+    "agents": [
+      "Agent 4",
+      "Agent 5"
+    ],
+    "description": "Curated formulas for camera rigs, lens characteristics, lighting setups, and material rendering."
+  },
+  {
+    "id": "rendr-ai-prompt-skill",
+    "title": "RENDR AI Prompt Skill (Master Multi-Model Engine)",
+    "tier": "composites",
+    "domain": "prompt-engineering",
+    "status": "active",
+    "endpoint": "https://rendr-mcp-app-dis5.vercel.app/mcp",
+    "tool_binding": "rendr_assemble_mcsla_prompt",
+    "agents": [
+      "Agent 4 (Creative Director)",
+      "Agent 5 (Visual Production)",
+      "Agent 7 (Cinematic Director)"
+    ],
+    "description": "Comprehensive multi-engine AI prompt master for Seedance 2.0, Kling 3.0, GPT Image 2, Seedream, Nano Banana Pro, camera motion presets, and MCSLA assembly."
+  },
+  {
+    "slug": "prompt-engineering-master",
+    "version": "1.0.0",
+    "tier": "composite",
+    "domain": "prompt-engineering",
+    "status": "active",
+    "tags": [
+      "prompting",
+      "optimization"
+    ],
+    "agents": [
+      "creative-director"
+    ],
+    "requires_skills": [
+      "mcsla-assembler"
+    ],
+    "requires_tools": [],
+    "requires_kbs": [],
+    "prompt_library": null,
+    "created": "2026-07-07",
+    "updated": "2026-07-07"
+  },
+  {
+    "slug": "refactoring-ui",
+    "version": "1.0.0",
+    "tier": "atom",
+    "domain": "visual-design",
+    "status": "active",
+    "tags": [
+      "ui",
+      "design"
+    ],
+    "agents": [
+      "creative-director"
+    ],
+    "requires_skills": [],
+    "requires_tools": [],
+    "requires_kbs": [],
+    "prompt_library": null,
+    "created": "2026-07-07",
+    "updated": "2026-07-07"
+  },
+  {
+    "id": "viis2",
+    "title": "Visual Identity Intelligence System v2 (VIIS2)",
+    "tier": "atoms",
+    "domain": "visual-design",
+    "status": "active",
+    "endpoint": "https://rendr-mcp-app-dis5.vercel.app/mcp",
+    "tool_binding": "rendr_save_brand_data",
+    "agents": [
+      "Agent 4 (Creative Director)"
+    ],
+    "description": "Audits brand visuals across 12 dimensions: palette ratios, typography scale, iconography, elevation."
+  },
+  {
+    "id": "web-typography",
+    "title": "Web Typography & Pairing System",
+    "tier": "atoms",
+    "domain": "visual-design",
+    "status": "active",
+    "endpoint": "https://rendr-mcp-app-dis5.vercel.app/mcp",
+    "tool_binding": "rendr_generate_image",
+    "agents": [
+      "Agent 4 (Creative Director)"
+    ],
+    "description": "Typeface pairing rules, modular scale, optical line height, and accessibility standards."
+  },
+  {
+    "id": "logo-design-fundamentals",
+    "title": "Logo Design Fundamentals",
+    "tier": "atoms",
+    "domain": "visual-design",
+    "status": "active",
+    "endpoint": "https://rendr-mcp-app-dis5.vercel.app/mcp",
+    "tool_binding": "rendr_generate_image",
+    "agents": [
+      "Agent 4 (Creative Director)"
+    ],
+    "description": "Logo mark classification, proportion systems (Golden Ratio, Rule of Thirds), negative space, scalability."
+  },
+  {
+    "id": "social-carousel",
+    "title": "Social Carousel Designer",
+    "tier": "composites",
+    "domain": "visual-design",
+    "status": "active",
+    "endpoint": "https://rendr-mcp-app-dis5.vercel.app/mcp",
+    "tool_binding": "rendr_generate_carousel",
+    "agents": [
+      "Agent 4 (Creative Director)"
+    ],
+    "description": "Multi-slide carousel layout design with visual continuity across swipe cards."
+  },
+  {
+    "slug": "website-to-award-design",
+    "version": "1.0.0",
+    "tier": "composite",
+    "domain": "visual-design",
+    "status": "active",
+    "tags": [
+      "web-design",
+      "redesign",
+      "ui"
+    ],
+    "agents": [
+      "creative-director"
+    ],
+    "requires_skills": [],
+    "requires_tools": [
+      "generate_image"
+    ],
+    "requires_kbs": [
+      "KB-01"
+    ],
+    "prompt_library": null,
+    "created": "2026-07-07",
+    "updated": "2026-07-07"
+  },
+  {
+    "id": "vdos-design-studio",
+    "title": "VDOS v4 Visual Design Deconstruction Studio",
+    "tier": "composites",
+    "domain": "visual-design",
+    "status": "active",
+    "endpoint": "https://rendr-mcp-app-dis5.vercel.app/mcp",
+    "tool_binding": "rendr_edit_product_image",
+    "agents": [
+      "Agent 4 (Creative Director)"
+    ],
+    "description": "Deconstructs flyers and graphics into 6-engine layer stacks, typography extraction, and surgical edits."
+  },
+  {
+    "id": "brand-maturity-scorer",
+    "title": "Brand Maturity Scorer (BMS)",
+    "tier": "atoms",
+    "domain": "brand",
+    "status": "active",
+    "endpoint": "https://rendr-mcp-app-dis5.vercel.app/mcp",
+    "tool_binding": "rendr_save_brand_data",
+    "agents": [
+      "Agent 1 (Research Agent)"
+    ],
+    "description": "Calculates the 8-dimension Brand Maturity Score (0-100) and executes Donald Miller Grunt Test audit."
+  },
+  {
+    "id": "brand-voice-extractor",
+    "title": "Brand Voice Extractor",
+    "tier": "atoms",
+    "domain": "brand",
+    "status": "active",
+    "endpoint": "https://rendr-mcp-app-dis5.vercel.app/mcp",
+    "tool_binding": "rendr_extract_brand_signals",
+    "agents": [
+      "Agent 1 (Research Agent)",
+      "Agent 2 (Brand Strategist)"
+    ],
+    "description": "Extracts voice dimensions, tone adjectives, and linguistic patterns from scraped copy."
+  },
+  {
+    "id": "visual-brand-extractor",
+    "title": "Visual Brand Extractor",
+    "tier": "atoms",
+    "domain": "brand",
+    "status": "active",
+    "endpoint": "https://rendr-mcp-app-dis5.vercel.app/mcp",
+    "tool_binding": "rendr_extract_brand_signals",
+    "agents": [
+      "Agent 1 (Research Agent)"
+    ],
+    "description": "Extracts color palettes, typography, and aesthetic style cues from brand assets."
+  },
+  {
+    "id": "brand-axiom-generator",
+    "title": "Brand Axiom Generator",
+    "tier": "atoms",
+    "domain": "brand",
+    "status": "active",
+    "endpoint": "https://rendr-mcp-app-dis5.vercel.app/mcp",
+    "tool_binding": "rendr_save_brand_data",
+    "agents": [
+      "Agent 2 (Brand Strategist)"
+    ],
+    "description": "Generates 15-20 immutable brand axioms across 5 categories and formats for pgvector vectorization."
+  },
+  {
+    "id": "brand-book-intelligence",
+    "title": "Brand Book Intelligence (Rendr-Native)",
+    "tier": "composites",
+    "domain": "brand",
+    "status": "active",
+    "endpoint": "https://rendr-mcp-app-dis5.vercel.app/mcp",
+    "tool_binding": "rendr_save_brand_data",
+    "agents": [
+      "Agent 1 (Research Agent)",
+      "Agent 2 (Brand Strategist)"
+    ],
+    "description": "Executes the 7-stage interactive onboarding dialogue from minimal signals into a validated Brand Book."
+  },
+  {
+    "id": "brand-script-intelligence",
+    "title": "Brand Script Intelligence (StoryBrand SB7)",
+    "tier": "composites",
+    "domain": "brand",
+    "status": "active",
+    "endpoint": "https://rendr-mcp-app-dis5.vercel.app/mcp",
+    "tool_binding": "rendr_generate_brand_script",
+    "agents": [
+      "Agent 2 (Brand Strategist)"
+    ],
+    "description": "Synthesizes Brand Book into Donald Miller SB7 narrative arc, villain extraction, and onliness statement."
+  },
+  {
+    "id": "brand-positioning",
+    "title": "Brand Positioning (April Dunford + SB7)",
+    "tier": "composites",
+    "domain": "brand",
+    "status": "active",
+    "endpoint": "https://rendr-mcp-app-dis5.vercel.app/mcp",
+    "tool_binding": "rendr_generate_brand_script",
+    "agents": [
+      "Agent 2 (Brand Strategist)"
+    ],
+    "description": "Creates competitive positioning, category definition, and value differentiation."
+  },
+  {
+    "id": "brand-research",
+    "title": "Brand Kickoff Research",
+    "tier": "composites",
+    "domain": "brand",
+    "status": "active",
+    "endpoint": "https://rendr-mcp-app-dis5.vercel.app/mcp",
+    "tool_binding": "rendr_search_web_exa",
+    "agents": [
+      "Agent 1 (Research Agent)"
+    ],
+    "description": "Gathers live competitor intelligence and positioning signals using Exa and Apify."
+  },
+  {
+    "id": "brand-intelligence-pipeline",
+    "title": "Full Brand Intelligence Pipeline",
+    "tier": "pipelines",
+    "domain": "brand",
+    "status": "active",
+    "endpoint": "https://rendr-mcp-app-dis5.vercel.app/mcp",
+    "tool_binding": "rendr_save_brand_data",
+    "agents": [
+      "Pipeline Coordinator",
+      "Agent 1",
+      "Agent 2"
+    ],
+    "description": "End-to-end orchestration: Intake -> Background Scraping -> Identity Mirror -> PVP Audience -> SB7 -> Axioms -> Neon DB."
+  },
+  {
+    "id": "product-photography-intelligence",
+    "title": "Product Photography Intelligence (Aristotelian Laws)",
+    "tier": "atoms",
+    "domain": "product-photography",
+    "status": "active",
+    "endpoint": "https://rendr-mcp-app-dis5.vercel.app/mcp",
+    "tool_binding": "rendr_assemble_mcsla_prompt",
+    "agents": [
+      "Agent 4 (Creative Director)"
+    ],
+    "description": "Governs gaze direction, surface physics, 1/60s motion blur, and anti-stock friction."
+  },
+  {
+    "id": "product-photography-generator",
+    "title": "Product Photography Generator",
+    "tier": "atoms",
+    "domain": "product-photography",
+    "status": "active",
+    "endpoint": "https://rendr-mcp-app-dis5.vercel.app/mcp",
+    "tool_binding": "rendr_edit_product_image",
+    "agents": [
+      "Agent 5 (Visual Production)"
+    ],
+    "description": "Places bottles, packaging, and goods into photorealistic scenes via WaveSpeed image-to-image."
+  },
+  {
+    "id": "service-photography-intelligence",
+    "title": "Service Photography Intelligence",
+    "tier": "atoms",
+    "domain": "product-photography",
+    "status": "active",
+    "endpoint": "https://rendr-mcp-app-dis5.vercel.app/mcp",
+    "tool_binding": "rendr_assemble_mcsla_prompt",
+    "agents": [
+      "Agent 4 (Creative Director)"
+    ],
+    "description": "Directs photography for professional services, consultations, and craft."
+  },
+  {
+    "id": "product-reel-generator",
+    "title": "Product Reel Generator",
+    "tier": "composites",
+    "domain": "product-photography",
+    "status": "active",
+    "endpoint": "https://rendr-mcp-app-dis5.vercel.app/mcp",
+    "tool_binding": "rendr_generate_video",
+    "agents": [
+      "Agent 7 (Cinematic Director)"
+    ],
+    "description": "Creates Instagram and TikTok dynamic product showcase sequences."
+  },
+  {
+    "slug": "product-photography-generator",
+    "version": "1.0.0",
+    "tier": "composite",
+    "domain": "product-photography",
+    "status": "active",
+    "tags": [
+      "product",
+      "photography",
+      "generation"
+    ],
+    "agents": [
+      "creative-director"
+    ],
+    "requires_skills": [
+      "product-photography-intelligence",
+      "mcsla-assembler"
+    ],
+    "requires_tools": [
+      "generate_image",
+      "save_asset"
+    ],
+    "requires_kbs": [
+      "KB-01",
+      "KB-02"
+    ],
+    "prompt_library": null,
+    "created": "2026-07-07",
+    "updated": "2026-07-07"
+  },
+  {
+    "id": "marketplace-card-generator",
+    "title": "Marketplace Card Generator (Amazon/Shopify)",
+    "tier": "composites",
+    "domain": "product-photography",
+    "status": "active",
+    "endpoint": "https://rendr-mcp-app-dis5.vercel.app/mcp",
+    "tool_binding": "rendr_generate_image",
+    "agents": [
+      "Agent 5 (Visual Production)"
+    ],
+    "description": "Creates high-converting e-commerce marketplace product cards with feature callouts."
+  },
+  {
+    "id": "full-product-photography-session",
+    "title": "Full Product Photography Studio Session (10 Modes)",
+    "tier": "pipelines",
+    "domain": "product-photography",
+    "status": "active",
+    "endpoint": "https://rendr-mcp-app-dis5.vercel.app/mcp",
+    "tool_binding": "rendr_edit_product_image",
+    "agents": [
+      "Agent 4",
+      "Agent 5"
+    ],
+    "description": "Executes multi-angle commercial photoshoot across 10 studio setups (Hero, Macro, In-Context, Flat Lay, Splash)."
+  },
+  {
+    "id": "obviously-awesome",
+    "title": "Obviously Awesome Competitive Positioning",
+    "tier": "atoms",
+    "domain": "creative-strategy",
+    "status": "active",
+    "endpoint": "https://rendr-mcp-app-dis5.vercel.app/mcp",
+    "tool_binding": "rendr_generate_brand_script",
+    "agents": [
+      "Agent 2 (Brand Strategist)"
+    ],
+    "description": "Product positioning method: competitive alternatives, unique attributes, value, target market, category."
+  },
+  {
+    "id": "storybrand-messaging",
+    "title": "StoryBrand 7-Part Framework",
+    "tier": "atoms",
+    "domain": "creative-strategy",
+    "status": "active",
+    "endpoint": "https://rendr-mcp-app-dis5.vercel.app/mcp",
+    "tool_binding": "rendr_generate_brand_script",
+    "agents": [
+      "Agent 2 (Brand Strategist)"
+    ],
+    "description": "Core StoryBrand messaging formulas: Hero, Problem, Guide, Plan, CTA, Stakes, Success."
+  },
+  {
+    "id": "designing-brand-identity",
+    "title": "Designing Brand Identity (Wheeler Reference)",
+    "tier": "references",
+    "domain": "creative-strategy",
+    "status": "active",
+    "endpoint": "https://rendr-mcp-app-dis5.vercel.app/mcp",
+    "tool_binding": "rendr_save_brand_data",
+    "agents": [
+      "Agent 2 (Brand Strategist)"
+    ],
+    "description": "Comprehensive brand identity design process, brand architecture, and touchpoint design."
+  },
+  {
+    "id": "mckee-story",
+    "title": "Robert McKee Storynomics & Expectation Gaps",
+    "tier": "references",
+    "domain": "creative-strategy",
+    "status": "active",
+    "endpoint": "https://rendr-mcp-app-dis5.vercel.app/mcp",
+    "tool_binding": "rendr_generate_brand_script",
+    "agents": [
+      "Agent 2",
+      "Agent 3"
+    ],
+    "description": "Beat logic, expectation gaps, scene turning points, and narrative arcs."
+  },
+  {
+    "id": "one-page-marketing",
+    "title": "1-Page Marketing Plan Framework",
+    "tier": "references",
+    "domain": "creative-strategy",
+    "status": "active",
+    "endpoint": "https://rendr-mcp-app-dis5.vercel.app/mcp",
+    "tool_binding": "rendr_save_brand_data",
+    "agents": [
+      "Agent 2",
+      "Agent 3"
+    ],
+    "description": "9-square marketing canvas covering Before (Prospect), During (Lead), and After (Customer) phases."
+  },
+  {
+    "id": "audio-integration",
+    "title": "Audio & SFX Integration for Video",
+    "tier": "atoms",
+    "domain": "video-generation",
+    "status": "active",
+    "endpoint": "https://rendr-mcp-app-dis5.vercel.app/mcp",
+    "tool_binding": "rendr_generate_shotlist",
+    "agents": [
+      "Agent 7 (Cinematic Director)"
+    ],
+    "description": "Formats dialogue, atmospheric room tone, and Foley hit markers for video generation."
+  },
+  {
+    "id": "beat-sync-reel",
+    "title": "Beat Sync Reel Automation",
+    "tier": "atoms",
+    "domain": "video-generation",
+    "status": "active",
+    "endpoint": "https://rendr-mcp-app-dis5.vercel.app/mcp",
+    "tool_binding": "rendr_generate_video",
+    "agents": [
+      "Agent 9 (Video Editor)"
+    ],
+    "description": "Aligns cuts and visual transitions to music rhythm and BPM markers."
+  },
+  {
+    "id": "video-shortform",
+    "title": "Short-Form Video Clip Generator (5s - 15s)",
+    "tier": "atoms",
+    "domain": "video-generation",
+    "status": "active",
+    "endpoint": "https://rendr-mcp-app-dis5.vercel.app/mcp",
+    "tool_binding": "rendr_generate_video",
+    "agents": [
+      "Agent 7 (Cinematic Director)"
+    ],
+    "description": "Generates single 5-15s continuous motion clips using Kling 3.0 Pro and Seedance 2.0."
+  },
+  {
+    "id": "short-film-generator",
+    "title": "Short Film & Narrative Video Generator",
+    "tier": "composites",
+    "domain": "video-generation",
+    "status": "active",
+    "endpoint": "https://rendr-mcp-app-dis5.vercel.app/mcp",
+    "tool_binding": "rendr_generate_video",
+    "agents": [
+      "Agent 7 (Cinematic Director)"
+    ],
+    "description": "Chains consecutive 15-second scenes with character and lighting continuity hand-offs."
+  },
+  {
+    "id": "vibe-motion-graphics",
+    "title": "Vibe Motion Graphics & Kinetic Typography",
+    "tier": "composites",
+    "domain": "video-generation",
+    "status": "active",
+    "endpoint": "https://rendr-mcp-app-dis5.vercel.app/mcp",
+    "tool_binding": "rendr_generate_video",
+    "agents": [
+      "Agent 7 (Cinematic Director)"
+    ],
+    "description": "Directs typography motion, graphic transitions, and branded overlays."
+  },
+  {
+    "id": "video-scene-generator",
+    "title": "Seedance 2.0 Video Generator",
+    "tier": "composites",
+    "domain": "video-generation",
+    "status": "active",
+    "endpoint": "https://rendr-mcp-app-dis5.vercel.app/mcp",
+    "tool_binding": "rendr_generate_video",
+    "agents": [
+      "Agent 7 (Cinematic Director)"
+    ],
+    "description": "Direct generation call for 15-second Seedance clips via WaveSpeed API."
+  },
+  {
+    "id": "make-a-video",
+    "title": "Website to HyperFrames Video",
+    "tier": "composites",
+    "domain": "video-generation",
+    "status": "active",
+    "endpoint": "https://rendr-mcp-app-dis5.vercel.app/mcp",
+    "tool_binding": "rendr_generate_video",
+    "agents": [
+      "Agent 7 (Cinematic Director)"
+    ],
+    "description": "Converts landing pages and website screenshots into animated video ads."
+  },
+  {
+    "id": "video-analyst-recreator",
+    "title": "Commercial Video Reverse-Engineering & Recreation",
+    "tier": "composites",
+    "domain": "video-generation",
+    "status": "active",
+    "endpoint": "https://rendr-mcp-app-dis5.vercel.app/mcp",
+    "tool_binding": "rendr_analyze_video",
+    "agents": [
+      "Agent 7 (Cinematic Director)"
+    ],
+    "description": "Decodes existing video ads into 9-section recreation packages (script, 4-act structure, FRAME briefs, Kling prompts)."
+  },
+  {
+    "id": "cinematic-video-director",
+    "title": "Cinematic Video Director (Kling & Seedance)",
+    "tier": "composites",
+    "domain": "video-generation",
+    "status": "active",
+    "endpoint": "https://rendr-mcp-app-dis5.vercel.app/mcp",
+    "tool_binding": "rendr_generate_video",
+    "agents": [
+      "Agent 7 (Cinematic Director)"
+    ],
+    "description": "Directs camera motion, lens choice, lighting behavior, and multi-shot narrative pacing."
+  },
+  {
+    "id": "video-scene-director",
+    "title": "Seedance 2.0 Scene Director",
+    "tier": "composites",
+    "domain": "video-generation",
+    "status": "active",
+    "endpoint": "https://rendr-mcp-app-dis5.vercel.app/mcp",
+    "tool_binding": "rendr_generate_shotlist",
+    "agents": [
+      "Agent 7 (Cinematic Director)"
+    ],
+    "description": "Breaks down scripts into 15-second blocks with 4-act Qi/Cheng/Zhuan/He pacing and Hollywood micro-acting."
+  },
+  {
+    "id": "script-to-video",
+    "title": "Script to Video Production Pipeline",
+    "tier": "pipelines",
+    "domain": "video-generation",
+    "status": "active",
+    "endpoint": "https://rendr-mcp-app-dis5.vercel.app/mcp",
+    "tool_binding": "rendr_generate_video",
+    "agents": [
+      "Agent 6",
+      "Agent 7",
+      "Agent 9"
+    ],
+    "description": "Script -> Storyboard -> FRAME Image Briefs -> 15s Seedance/Kling Clips -> Final Assembly."
+  },
+  {
+    "id": "youtube-thumbnail",
+    "title": "YouTube High-CTR Thumbnail Designer",
+    "tier": "atoms",
+    "domain": "marketing-assets",
+    "status": "active",
+    "endpoint": "https://rendr-mcp-app-dis5.vercel.app/mcp",
+    "tool_binding": "rendr_generate_image",
+    "agents": [
+      "Agent 4 (Creative Director)"
+    ],
+    "description": "3-element rule (Face, Action, Focus Item) with high-contrast text overlays."
+  },
+  {
+    "id": "ad-creative",
+    "title": "Direct Response Ad Creative Engine",
+    "tier": "atoms",
+    "domain": "marketing-assets",
+    "status": "active",
+    "endpoint": "https://rendr-mcp-app-dis5.vercel.app/mcp",
+    "tool_binding": "rendr_generate_image",
+    "agents": [
+      "Agent 4 (Creative Director)"
+    ],
+    "description": "Designs scroll-stopping static and motion ad creatives optimized for Meta, TikTok, and YouTube."
+  },
+  {
+    "id": "directing-commercials",
+    "title": "Directing Commercials & TV Spots",
+    "tier": "composites",
+    "domain": "marketing-assets",
+    "status": "active",
+    "endpoint": "https://rendr-mcp-app-dis5.vercel.app/mcp",
+    "tool_binding": "rendr_generate_video",
+    "agents": [
+      "Agent 7 (Cinematic Director)"
+    ],
+    "description": "Directs 30s/60s broadcast and social commercials from treatment to final cut."
+  },
+  {
+    "id": "remix-graphic-ad-from-reference",
+    "title": "Remix Graphic Ad from Reference",
+    "tier": "composites",
+    "domain": "marketing-assets",
+    "status": "active",
+    "endpoint": "https://rendr-mcp-app-dis5.vercel.app/mcp",
+    "tool_binding": "rendr_edit_product_image",
+    "agents": [
+      "Agent 4 (Creative Director)"
+    ],
+    "description": "Deconstructs a competitor ad image and reconstructs it with brand-aligned assets and messaging."
+  },
+  {
+    "id": "marketing-visual-generator",
+    "title": "Marketing Studio Ad Generator (8 Modes)",
+    "tier": "composites",
+    "domain": "marketing-assets",
+    "status": "active",
+    "endpoint": "https://rendr-mcp-app-dis5.vercel.app/mcp",
+    "tool_binding": "rendr_generate_image",
+    "agents": [
+      "Agent 4",
+      "Agent 5"
+    ],
+    "description": "Generates UGC unboxing, tutorial, product review, and TV spot visuals with presenter avatar binding."
+  }
+]

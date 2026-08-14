@@ -1,0 +1,13 @@
+{
+  "id": "beat-sync-reel",
+  "title": "Beat Sync Reel Automation",
+  "tier": "atoms",
+  "domain": "video-generation",
+  "status": "active",
+  "endpoint": "https://rendr-mcp-app-dis5.vercel.app/mcp",
+  "tool_binding": "rendr_generate_video",
+  "agents": [
+    "Agent 9 (Video Editor)"
+  ],
+  "description": "Aligns cuts and visual transitions to music rhythm and BPM markers."
+}

@@ -1,0 +1,32 @@
+=== PAGE 057 ===
+
+[IMAGE_MARKER: page_057_img_01.jpg]
+
+Please	Note
+
+In	print,	colors	are	created	by	mixing	pigments	on	paper.	Mix	too	many
+pigments	and	you’ll	get	black.	In	motion,	light	is	used	to	mix	color.	If	you
+mix	too	many	colored	lights	you’ll	get	white.	As	a	result,	print	and	motion
+function	in	two	different	“color	systems.”	Motion	uses	the	additive	color
+system	called	RGB	(Red,	Green,	Blue).	Print	uses	the	subtractive	color
+system	known	as	CMYK	(Cyan,	Magenta,	Yellow,	Black).	Long	story	short,
+if	you	notice	a	weird	change	in	your	colors	when	transitioning	from	print	to
+motion,	your	files	may	have	changed	from	RGB	to	CMYK.	Most	programs
+will	compensate	for	this	shift,	but	if	things	look	odd,	you	may	want	to	go
+back	and	change	your	source	files	from	CMYK	to	RGB.
+
+Kim	Dulaney,	Airbnb.	Lead	art	direction	and	design.	Character	design	by	Lauren
+Indovina.	Directed	by	Marco	Spier	and	Marie	Hyon.	Produced	at	Psyop
+
+Tip	1:	Limit	Your	Palette
+
+In	still	artwork,	the	eye	has	time	to	explore	color	and	investigate	composition.	With
+animation	(and	all	film),	movement	and	the	passage	of	time	create	the	need	for	a
+continuous	and	clear	focal	point.	You	want	your	story	to	read	quickly	and	consistently
+from	scene	to	scene.	Distracting	the	viewer’s	eye	with	unimportant	objects	that	are
+colorful	is	the	first	way	to	lose	the	attention	of	an	audience.
+
+Simply	put,	in	choosing	color,	less	is	more.	Too	much	color	variety	in	a	shot	confuses	the
+eye,	just	as	too	many	flavors	on	a	plate	of	food	will	confuse	the	palate.	It’s	best	to	take	a
+minimalist	approach	to	color	and	start	with	as	few	colors	as	possible.	It	will	be	far	easier
+to	add	colors	later	in	the	process	than	to	take	them	away.	Limiting	your	palette	will	allow

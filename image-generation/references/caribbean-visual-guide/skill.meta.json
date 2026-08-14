@@ -1,0 +1,15 @@
+{
+  "slug": "caribbean-visual-guide",
+  "version": "1.0.0",
+  "tier": "reference",
+  "domain": "image-generation",
+  "status": "active",
+  "tags": ["caribbean", "style-index", "visual-identity"],
+  "agents": ["creative-director", "evaluation-agent"],
+  "requires_skills": [],
+  "requires_tools": [],
+  "requires_kbs": [],
+  "prompt_library": null,
+  "created": "2026-07-07",
+  "updated": "2026-07-07"
+}

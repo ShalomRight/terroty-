@@ -1,0 +1,829 @@
+=== GLOSSARY: Glossary (Pages 288–302) ===
+
+--- Page 288 ---
+Glossary  271
+Glossary
+Pushing Focus – Camera lenses that have manual controls for the focus will allow a 
+camera assistant or camera operator to move the plane of critical focus further away 
+from the camera, therefore shifting the distance of the zone that appears to be in 
+sharp focus within the depth of the frame. This is often done to shift focus from an 
+object near in the frame to one further away within the frame.
+Racking Focus – During the recording of a shot that has a shallow depth of field, the 
+camera assistant or camera operator may need to shift focus from one subject in the 
+frame to another. This shifting of planes of critical focus from one distance away from 
+the camera to another is called racking focus.
+Reaction Shot – A shot in a scene that comes after some action, event, or line of 
+dialogue. The first shot is the catalyst for the reaction depicted in the second shot. It 
+lets the viewer know how the other characters are reacting to the action, event, or 
+dialogue just shown.
+Reformat – Changing the shape, size, and sometimes frame rate of a motion picture 
+so that it will play on different-sized screens or in different countries with different 
+standards for motion picture display.
+Reveal – Any time that the filmmaker shows new, important, or startling visual infor­
+mation on the screen through camera movement, talent blocking, or edited shots in 
+post-production. The reveal of information is the pay-off after a suspenseful expecta­
+tion has been established within the story.
+Rim Light – Any light source whose rays rim or halo the edges of a subject or an object 
+on the film set, often placed somewhere behind the subject but directed at him or her.
+Room Tone – The sound of “silence” that is the underlying tone present in every room 
+or environment where filming takes place. Most sound recordists will capture at least 
+30 seconds of room tone at every location where filming has occurred. Editors use this 
+tone to fill in gaps of empty space on the audio tracks so it has a continuous level or 
+tone throughout.
+Rough Cut – An initial stage of program editing that usually comes just after the 
+assembly stage. The story is roughed out during this construction phase of the edit.
+Rule of Thirds – A commonly used guideline of film frame composition where an imag­
+inary grid of lines falls across the frame, both vertically and horizontally, at the mark 
+of thirds. Placing objects along these lines or at the cross points of two of these lines 
+is considered part of the tried and true composition of film images.
+
+
+--- Page 289 ---
+272  Glossary
+Running Time – The actual time that an entire edited program or film takes to play 
+through from start to finish.
+Safe Action Area – Related to the domestic cutoff phenomenon, the safe action area 
+is found on many camera viewfinders and is used to keep the important action com­
+posed more toward the inner region of the frame. This prevents important action from 
+being cut off.
+Scene – A segment of a motion picture that takes place at one location. A scene may 
+be composed of many shots from different camera angles or just one shot from one 
+camera set-up.
+Screen Direction – The direction in which a subject moves across or out of the frame. 
+Example: A person standing at the center of the frame suddenly walks out of frame 
+left. The movement to the left is the established screen direction. When the next shot 
+is cut together for the story, the same person should enter the frame from frame right, 
+continuing his or her journey in the same screen direction – from right to left.
+Sequence – A number of shots joined together that depict a particular action or event 
+in a longer program. Sometimes likened to a scene, but a longer scene may have 
+several key sequences play out within it.
+Shooting Ratio – The amount of material that you shoot for a project compared to the 
+amount of material that makes it into the final edit. Example: You shoot 14 takes of 
+one actor saying a line, but only use one of those takes in the final movie. You have a 
+14:1 shooting ratio for that one line of dialogue.
+Shot – One action or event that is recorded by one camera at one time. A shot is the 
+smallest building block used to construct a motion picture.
+Shot List – A list of shots, usually prepared by the director during pre-production, that 
+acts as a guide for what shots are required for best coverage of a scene in a motion 
+picture project. It should show the shot type and may follow a number and letter 
+naming scheme (e.g., Scene 4, Shot C, or simply 4C).
+Shot-Reverse-Shot – A term applied to an editing style where one shot of a par­
+ticular type (e.g., medium close-up) is used on one character and then the same 
+type of shot is edited next in the sequence to show the other character in the 
+scene. You see the shot, “reverse” the camera angle, and see a matching shot of 
+the other character.
+
+
+--- Page 290 ---
+Glossary  273
+Glossary
+Side Lighting – A method of applying light to a subject or film set where the lights 
+come from the side, not above or below.
+Sight Line – The imaginary line that traces the direction in which a subject is looking on 
+screen. The sight line also establishes the line of action and sets up the 180-degree 
+arc for shooting coverage of a scene. See also Line of Attention, 180-Degree Line.
+Silhouette – A special way of exposing a shot where the brighter background is correct 
+in its exposure but the subject (in the middle ground or foreground) is underexposed 
+significantly and appears as a black shape with no detail but the hard edge “cut out” 
+against the illuminated background.
+Simple Shot – Any shot that only contains minor talent movement but uses no zoom, 
+no tilt/pan, no camera dolly, and no booming actions. Locked-off framing.
+Slate (noun) – The clapboard used to identify the shot being recorded. Often, the name 
+of the production, director, and director of photography, the shooting scene, and the 
+date are written on the slate.
+Slate (verb) – Using the clapboard sticks to make a “clapping” sound, which serves as 
+a synchronization point of picture and sound tracks during the editing process.
+Slop Edit – An assembly edit done very early on in the editing process where speed of 
+creation overrides the precision of the actual cut points. The general structure of the 
+story is hastily assembled.
+Slow Motion – Any treatment in film or video where the actual time taken for an event 
+to occur is slowed down considerably so that it lasts longer in screen time and more 
+detail of the action can be analyzed by the viewer.
+Smash Cut – An abrupt and often jarring transition between two contrasting actions 
+or moods that happen at different times and/or places.
+Soft Light – Any light that has diffused, non-parallel rays. Strong shadows are very 
+rare when using soft light to illuminate the talent, resulting in more uniform light 
+levels and smooth, even features.
+Sound Bridge – An audio treatment given to a cut point where either the sound of the 
+outgoing shot continues underneath the new image of the incoming picture track or 
+the new audio of the incoming shot begins to play before the picture of the outgoing 
+shot leaves the screen.
+
+
+--- Page 291 ---
+274  Glossary
+Sound Design – The process of building audio tracks that act to augment and enhance 
+the physical actions seen on the screen and the sounds from the environments in 
+which the story’s action takes place. These sounds may be actual sounds or fabri­
+cated to generate a hyper-reality of the audio elements in a program.
+Sound on Tape (SOT) – Most often associated with the spoken word from news 
+reporters or documentary interviewees. SOTs are the sound bites.
+Sound Recordist/Sound Mixer – The person on a film crew responsible for recording 
+spoken dialogue, ambience, and room tone.
+Sound Track – An audio track. A place in the motion media sequence where audio 
+clips are edited.
+Soundtrack – (1) A music performance recorded during production; (2) the entire mix of 
+audio clips from a motion media sequence; (3) the collection of music and orchestral 
+score played throughout a motion media piece that is sold separately for listening 
+enjoyment.
+Splice (noun) – The cut point where two shots are joined together at an edit point. The 
+term originated when physical strips of film were actually taped or glued together.
+Splice (verb) – To cut two shots together.
+Splicer – In film, the footage is physically cut with a small machine called a splicer and 
+the pictures are spliced together with glue or special transparent tape.
+Split Edit – A transition between clips where the video tracks and audio tracks are 
+offset and not cut at the same frame in time. Either the video tracks will last longer 
+and play over the new incoming audio tracks or the new video tracks appear first and 
+play over the continuing audio tracks from the outgoing shot. See also J-Cut, L-Cut, 
+Lapping, Sound Bridge.
+Spot – Slang for a television commercial advertisement.
+Spreader – The three legs of a tripod are often attached to a spreader, a rubber, or 
+metal device to keep them from splaying too far apart while the heavy camera sits 
+atop the tripod head. This three-branched brace allows for greater stability, espe­
+cially as the tripod legs are spread further and further apart to get the camera lower 
+to the ground.
+Staging – The placement of set dressings and objects within the film set.
+
+
+--- Page 292 ---
+Glossary  275
+Glossary
+Standard Definition (SD) – A reference to the normal image quality and frame size of 
+most televisions around the world during the 20th century. Limitations in broadcast band­
+width, among other technological reasons, required a low-resolution image (525-line 
+NTSC or 576-line PAL) of the 4:3 aspect ratio for television reception in the home.
+Start Frame – Any time that the camera needs to move to follow action, the camera 
+should begin recording, stay stationary for a few moments while the action begins, 
+and then start to move to follow the action. The start frame can be useful to the editor 
+of the film so that the shot will have a static frame to start on at the beginning of the 
+cut. Static frames cut to moving frames can be a jarring visual experience and this 
+static start frame may help to prevent this visual glitch.
+Sticks – (1) An alternative name for a camera tripod; (2) the clapboard or slate used to 
+mark the synchronization point of picture and sound being recorded.
+Storyboards – Drawings often done during pre-production of a motion picture that rep­
+resent the best guess of what the ultimate framing, composition, and movement of 
+camera shots will be when the film goes into production. These comic book-like illus­
+trations act as a template for the creative team when principal photography begins.
+Straight Cut – An edit point where the picture track and the sound track(s) are cut and 
+joined at the same moment in time. See also Butt-Cut.
+Subjective Shooting – A style of filmmaking where the subjects directly address an 
+audience via the camera lens (as in news broadcasting) or when the camera records 
+exactly what a character is observing in a fictional narrative, as with the point-of-
+view shot.
+Suite – A small room in which editing machines are kept and used. The actual editing 
+of the program will often occur in this private, dark, quiet room so that the editor can 
+stay focused on the footage and the sound elements without outside disturbances.
+Superimposition – When an image of less than 100% opacity is placed on top of 
+another image. This is like a dissolve that lasts for a longer time on screen.
+Sync – Short for “synchronous” or “synchronized.” In film work, it refers to how the 
+audio tracks play in corresponding time with the picture track. When you see a char­
+acter’s mouth move, you hear the appropriate audio play at the exact same time.
+Tail – The common film term for the end of a shot, especially during the post-production 
+editing process.
+
+
+--- Page 293 ---
+276  Glossary
+Tail Slate – Often used while recording documentary footage, a tail slate is the process 
+of identifying the shot and “clapping” the slate after the action has been recorded but 
+before the camera stops rolling. The slate is physically held upside down to visually 
+indicate a tail slate.
+Take – Each action, event, or line of dialogue recorded in a shot may need to be repeated 
+until its technical and creative aspects are done to the satisfaction of the filmmakers. 
+Each time the camera rolls to record this repeated event is called a take. Takes are 
+traditionally numbered, starting at one.
+Taking Lens – The active lens on a motion picture or video camera that is actually 
+collecting, focusing, and controlling the light for the recording of the image. On certain 
+models of emulsion film motion picture cameras, there can be more than one lens 
+mounted to the camera body. Most video cameras have only one lens, which would 
+be the taking lens.
+Talking Head – Any medium close-up shot or closer that frames one person’s head 
+and shoulders. Usually associated with documentaries, news, and interview footage.
+Three-Point Lighting Method – A basic but widely used lighting method where a key 
+light is employed for main exposure on one side of the talent, a fill light for contrast 
+control on the opposite side, and a back light for subject/background separation.
+Tilt – The vertical movement of the camera, either down/up or up/down, while it is 
+recording action. If you are using a tripod for camera support, the tilt is achieved 
+by loosening the tilt lock on the tripod head and using the pan handle to swing 
+the camera lens up or down to follow the vertical action or reveal the recorded 
+environment.
+Timecode – A counting scheme based on hours, minutes, seconds, and frames that is 
+used to keep track of image and sound placement on videotapes, digital media files, 
+and editing software.
+Tracking In/Trucking In – Moving the camera into the set, usually atop a dolly on 
+tracks.
+Tracking Out/Trucking Out – Pulling the camera out of the set, usually atop a dolly 
+on tracks.
+Tracks/Rail – Much like railroad tracks, these small-scale metal rails are used to 
+smoothly roll a dolly across surfaces, either inside or outside, to get a moving shot.
+
+
+--- Page 294 ---
+Glossary  277
+Glossary
+Tripod – A three-legged device, often with telescoping legs, used to support and steady 
+the camera for motion picture shooting. The camera attaches to a device capable of 
+vertical and horizontal axis movement called the tripod head, which sits atop the 
+balancing legs.
+Tripod Head – The device, usually mounted on top of tripod legs, to which you attach 
+the camera. The head may have panning and tilting functionality.
+Tungsten Balance – Film and video cameras may be biased toward seeing the color 
+temperature of tungsten lamps (also known as film lights) as “white” or color neutral 
+light. When they are set this way, they have a tungsten balance at approximately 
+3,200 degrees Kelvin.
+Two-Shot/2-Shot – Any shot that contains the bodies (or body parts) of two people.
+Underexposed – A state of an image where the dark regions contain no discernible 
+visual data but appear as deep black areas. The overall tonality of this image may 
+also be lacking in true “white” values so that everything seems gray down to black 
+in luminance.
+Vanishing Point – A long-established technique in the visual arts where opposing diag­
+onal lines converge at the horizon line to indicate the inclusion of a great distance in the 
+image’s environment. It is an illusion used to help to represent 3D space on a 2D surface.
+Varifocal Lens – Another name for a zoom lens. A lens that has multiple glass ele­
+ments that allow it to catch light from various focal lengths or angles of view of a 
+scene.
+Video Format – A video combines recorded electronic voltage fluctuations or digital 
+bit data that represent picture and sound information. Video cameras are manufac­
+tured to record that data onto a tape or memory card in a particular way. The shape, 
+amount of data, frame rate, color information, etc., that get recorded are determined 
+by the technologies inside the video camera. Examples include NTSC-525 line, PAL, 
+HD-1080i, HD-720p, and UHD.
+Visible Spectrum – The zone in electromagnetic energy waves that appears to our 
+eyes and brains as colored light.
+Voice-Over Narration – An edited program may require the voice of an unseen narra­
+tor who provides important information or commentary about the story that is unfold­
+ing. The voice is heard “over” the pictures and the natural sounds.
+
+
+--- Page 295 ---
+278  Glossary
+Voice Slate – A practice used at the head of a shot after the camera is rolling and 
+before the director calls “Action.” Often, a camera assistant will verbally say the 
+scene and take number so as to identify the audio data that may be recorded sepa­
+rately from the picture.
+Whip Pan – An extremely quick panning action that will cause severe motion blur on 
+the recorded image. Often used to exit a scene and then quickly begin another at a 
+different time or place.
+Wipe – An editing transition where an incoming shot’s image literally wipes the exist­
+ing outgoing shot’s image from the screen.
+Workflow – A plan or methodology that maps the flow of picture and sound data from 
+production through numerous post-production phases and ultimately to a finished 
+product that is distributed for viewing. Managing a clear digital media file workflow 
+is very important to the efficient completion of any project.
+Zoom Lens – A camera lens with a multiple glass lens element construction and tele­
+scoping barrel design, allowing it to gather light from a wide range or field of view and 
+also from a very narrow (more magnified) field of view. The focal length of the lens is 
+altered by changing the distances of the optical elements contained within the lens 
+barrel itself. Most modern video cameras have built-in optical zoom lenses that can 
+be adjusted from wide to telephoto with the touch of a button or a twist of the focal 
+length ring on the lens barrel. DSLR-style video cameras have separately purchasable 
+zoom lens options typically covering various focal length ranges.
+
+
+--- Page 296 ---
+Note: Page references in italics denote figures, and in bold tables.
+2-shot/2S (two-shot) 39, 39, 47–48, 48, 144
+16:9 high definition (Full-HD/4K) 94
+30-degree rule 100, 100–101
+180-degree rule/axis of action 98, 99, 233; 
+observing 233–234
+acquisition stage, editing process 8, 10
+action edits 102, 170–173, 171; avoid cutting 
+144; background layers 171; continuous 
+motion 189–190; foreground layers 171; 
+middle ground layers 171
+action line, observing 233–235, 234
+alpha channel 206, 213
+ambience 64–65, 67–68, 141; pollution 106
+analog source materials 213
+anti-establishing shot 51
+anti-smoking campaign 175
+A-side of edit 152
+assembly edits 158, 209
+assembly stage, editing process 11
+assistant director (AD) 245; see also directors
+assistant editors 10, 239–240
+atmosphere 141
+audience manipulation 6–7, 239; sound and 74
+audio cross-fade 161
+audio quality 105, 105–107; over-the-shoulder 
+shot concerns 40; tricks to improve 107
+audio terminology 70–74; diegetic sound 73; 
+non-diegetic sound 73; sound design 74; 
+sound motifs 74; sync sound 70–72
+audio tracks 75–76, 76, 130; cross-fade 161; 
+J-cuts 210, 219–221; L-cuts 219–221; 
+using cleanly recorded dialogue 107; 
+wiping shot 166
+automated dialogue replacement (ADR) 67, 
+107
+axial edits 157
+axis of action/180-degree rule 98, 99, 233; 
+observing 233–234
+back timed music 85
+BCU (big close-up)/choker 31, 31
+beat 156
+big close-up (BCU)/choker 31, 31
+blurry images 92, 93
+books, recommended 243–244
+boom operators 65, 245
+breaking frame 34
+B-roll 65, 108; footage 51
+B-side of edit 152
+budget, project 5–6
+bust shot/medium close-up (MCU) 33, 33
+butt-cut 209
+camera angle 94, 135–136; and cutting of 
+subject 114–116, 115; and dissolve 161; 
+and making cut 157; matching angles 101, 
+101–102; and wipe 166
+camera assistants (AC) 245
+camera movement, and shot categories 41, 
+42, 43, 44, 45, 46
+camera operators 245
+choker/big close-up (BCU) 31, 31
+chromakey 205, 205–206
+chrominance (hue and saturation) 96, 211
+cinematographers 246
+classic screen-direction continuity action edit 
+146–148
+Index
+
+
+--- Page 297 ---
+280  Index
+close-up (CU) shots 32, 32, 49, 49–50, 128, 
+130, 146, 201; emotional effect 52, 52–53; 
+slower version of “normal” movement 
+53–54, 53
+color balance and exposure 96, 96–97
+color correction/color grading 12, 210–212, 
+221–223, 222
+color grading see color correction/color 
+grading
+combined edits 178–180, 180
+complex shots 44–45, 45
+composite editing 202, 202–203
+composition: and dissolve 160, 160; editing 
+shot 133–135, 134; and fade 168; and 
+framing 93–94, 95; and making cut 
+156–157; medium close-up concerns 33; 
+shot 133–135; very long shot concerns 37; 
+and wipe 166
+compressed files 207, 215
+concept edits 130, 176–178, 177
+continuity 136–140; of action 102–103, 
+103; of content 137–138; of dialogue 104, 
+104–105; and making cut 157–158; of 
+movement 139–140; of position 140; of 
+sound 140–141; two-shot concerns 39
+continuity edits 103, 171
+continuous motion action edits 189–190
+copyright 107
+creativity vs. technology 214–215
+crew members 57
+cross-cutting 199; see also parallel editing
+cross-fade 161
+crossing the line 98, 99; editing issues 234
+CU (close-up) shots see close-up (CU) shots
+cut 13, 84, 154–158; action edits 144, 170–173; 
+matched shots 111–113, 112; from moving 
+to stationary subjects 157; to reaction 
+shots during spoken phrases or sentences 
+143–144; right or wrong reason for 141–142
+cutaways 138; for continuity 138; and matching 
+eye-lines 102, 102; motivation for 143
+cut-ins 157
+cuts-to-black 181–182
+cut-to-full-picture 181–182
+data wranglers 245
+defining editing 3, 3–4
+depth of field (DOF) 30, 40
+developing shots 45–47, 46
+dialogue 64; and audio mix 82, 82–83; 
+continuity of 104, 104–105; delivery and 
+cut point placement 80, 80–81; editing 77; 
+editing shot composition 133–135, 134; 
+J-cuts 209, 219; keeping it clear and clean 
+229; looking for a cut point 158; matching 
+angles 101, 101–102; scenes, adding music 
+to 81; screen position edits 173–174; video 
+track dissolves 184–187, 185, 186
+diegetic sounds 66, 73
+digital format, converting material into 10
+digital imaging technicians 245
+digital workflow 213–214
+dip to black 168
+directional edits 173; see also screen position 
+edit
+directors 245
+directors of photography (DPs/DOPs) 246
+dirty single 40
+dissolve 13, 158–163; form edits and 160, 
+176; and handles 151–154; match 160; 
+mini-dissolve 187; video-editing software 
+162–163; video track 184–187, 185, 186; 
+video transitions 158–163
+documentaries: familiarity with all footage 
+108; talking-head interviews 43, 44, 92
+documentary programming: editing 78, 78–79
+dolly grips 246
+dolly-in shot (truck-in/push-in) 54–56, 55
+
+
+--- Page 298 ---
+Index  281
+Index
+dolly-out shot 56–57, 57
+dolly shot 182; crab 57–58, 58; pan 57–58, 
+58; static frame 58–59, 59
+dual-system recording 70–72
+dynamic edit 176; see also concept edit
+ECU/XCU (extreme close-up) 30, 29–30
+edit, factors that lead to strong 125–147; 
+camera angle 135–136; continuity 136–140; 
+information 127–128; motivation 128–132; 
+right or wrong choices 141–142; shot 
+composition 133–135; sound 140–141
+editing: composite 202, 202–203; creativity 
+of 240–241; creativity vs. technology 
+214–215; deciding shot length 233; 
+defining 3, 3–4; dialogue 77; documentary 
+programming 78, 78–79; good and bad 
+228; as manipulation 6–7, 239; multi-
+camera 200–202, 201; parallel 199, 200; 
+project type and genre affecting choices 
+5–6; reason for every edit 231–232; 
+reviewing edits 20; stages of process 
+7–13; taking break from 21; terms 
+196–207; titles and graphics 203–204; 
+topics 207–215; video tracks 83, 83–84
+editors 246
+edit types 170–180; action edits 170–173, 
+171; combined edits 178–180, 180; concept 
+edits 176–178, 177; form edits 174–176, 
+175, 176; screen position edits 173–174, 
+174; selecting appropriate 235–238, 
+236–238
+electrics 246
+elliptical transitions 132
+establishing shots 36, 50–51, 51
+EWS/XWS (extreme wide shot)/ELS/XLS 
+(extreme long shot) 38, 38
+exercises 23–24, 61–62, 87–88, 122–123, 
+149, 192, 225, 242
+exposure and color balance 96, 96–97
+extreme close-up (XCU/ECU) 30, 29–30
+extreme long shot (XLS/ELS)/extreme wide 
+shot (XWS/EWS) 38, 38
+eye-line: close-up concerns 32; matching 102, 
+102, 134
+eye trace 134
+fade 14, 167–170
+fade down 167
+fade-from-black (fade-in) 14
+fade-to-black (fade-out) 14
+fade up 167
+feedback, and editing 20–21
+fill color 203
+fine cut stage, editing process 12
+finishing stage, editing process 12
+flashbacks 128
+focus 30, 92, 93
+Foley effects 68–69
+form edits 157, 174–176, 175, 176
+frame rates 196–198
+frames: big close-up concerns 31; blow-up 
+or enlargement 133; breaking 34; and 
+composition 93–94, 95; extreme close-up 
+concerns 30, 29–30; freeze 154, 163; 
+medium long shot concerns 35, 35; 
+reformatting 94, 95; subjects cut off 110, 
+110–111
+freeze frames 154, 163
+gaffers 246
+graphic edits 157, 174; see also form edits
+green screen chromakey 205, 205–206
+grips 246
+group shots 39, 39
+handles 152; and dissolves 151–154
+HDTV resolution 206, 206–207
+
+
+--- Page 299 ---
+282  Index
+head frame 151
+head handle 152, 153
+headroom 94, 95, 117–118, 118
+heads, tails, and handles 151–154
+head shots see close-up (CU) shots
+highlights 211
+hiss 106
+history of film editing 2–3
+Hitchcock, Alfred 46
+horizon line 38, 94
+idea edit 176; see also concept edit
+imaginary line 98; observing 233
+imported digital photographs 218–219, 219
+importing still images 212–213
+incoming clip 152
+information 127–128; and dissolve 159; and 
+making cut 156; new shots should contain 
+new 230–231; presenting new 172; and 
+wipe 165
+inserts 102
+insert shots: covering continuity gaps with 
+144–146, 145–146; covering information 
+gaps with 144–146, 145–146; covering time 
+gaps with 144–146, 145–146
+intellectual edit 176; see also concept edit
+intellectual montage 176; see also concept 
+edit
+inter-title graphics 216–218, 217
+interviews: continuity of dialogue 104, 
+104–105; talking-head 43, 44, 92
+J-cuts 131, 158, 219–221, 220
+jump cuts 100, 135–137, 162, 187
+keyboard shortcuts 16–17, 17
+key grips 246
+kissing black 168
+Kuleshov effect 178
+lapping 209
+L-cuts 158, 219–221, 220
+length of a shot, deciding 232
+lens movement, shot categories and 41, 41,
+43, 44–45
+lighting technicians 246
+line of action 98
+long shot/wide shot (LS/WS) 36, 36, 
+50–51
+look room/looking room 94, 95
+looping 67, 107
+lower-third graphics 216–218, 217
+lower-third titles 216–218, 217
+luma-keys 206
+luminance (brightness and contrast) 96, 211
+make-up 31
+manipulation, audience 6–7, 239; sound 
+and 74
+master footage sequences 11
+mastering and delivery stage, editing process 
+12–13
+master scene technique 27, 101, 173
+match dissolve 160
+matched shots 111–113, 112
+matching angles 101, 101–102
+medium close-up (MCU)/bust shot 33, 33
+medium long shot (MLS)/medium wide shot 
+(MWS) 35, 35, 130–131
+medium shot (MS)/waist shot/mid-shot 
+34, 34
+mid-tones 211
+mixers 65
+monologues 64, 144, 231, 231–232; 
+and reaction shots
+montages 162, 198–199; quick edit
+montage sequences 198–199, 199
+MOS 71, 71
+motion media: sound as element of 63–64
+
+
+--- Page 300 ---
+Index  283
+Index
+motivation for edits 128–132; dissolve 159; 
+fade 168; making cut 156; picture 128–129; 
+and a reason for every edit 231–232; sound 
+129–131; time 131–132; wipe 166
+mount/support movement, shot categories 
+and 41–42, 42, 43, 44, 45, 46
+movement edits see action edits
+MS (medium shot)/mid-shot/waist shot 
+34, 34
+multi-camera editing 200–202, 201
+music: adding, to dialogue scenes 81; 
+manipulative power of 74, 239; rights 107; 
+scores 70; soundtracks 66, 69, 74; source 
+66; stings/stingers 69, 74
+MWS (medium wide shot)/MLS (medium long 
+naming conventions 214, 240
+narration 66–67, 73, 127
+natural sound (NATS) 64–65, 141, 229
+natural wipes 166, 182–184, 183
+non-diegetic sound 73
+object of interest 142–143
+objects: sound matching size of close-up of 
+160; unwanted 38
+offline editing 8–11
+online editing 8, 12–13
+organization: of projects and media 9, 15–16
+outgoing clip 152
+“out-of-sync” frames 72
+over-the-shoulder line delivery 79
+over-the-shoulder shot (OTS/OSS) 40, 40
+pacing: and choice of edit 227–228; purpose 
+of 232–233
+pan and scan 94
+pan shots 45, 45, 59–60; static frame 58–59, 
+59
+parallel editing 199, 200
+performance, editing 103–104
+picture, motivation to cut away from 
+128–129, 129
+picture-in-picture (PIP) 94, 202, 202
+picture leading sound 209
+picture lock stage, editing process 12
+picture motivations 128–129
+pixels 206
+placement edits 173; see also screen position 
+edit
+post-production stages 7–10, 9
+practice script 249–250
+producers 246
+production designers 246
+project type and genre 5–6
+pull-out shot 56–57, 57
+punch-in 157
+quizzes 24–25, 62, 88–89, 123–124, 149–150, 
+192–193, 225–226, 242
+reaction shots 52, 52–53; during sentences 
+143–144; during spoken phrases 143–144
+reformatting of video frames 94, 95
+rendering 204
+resources 243
+reveals 128
+review and selection stage, editing process 
+10–11, 20; see also shots, selecting best
+rights 107
+room tone 64–65, 106, 141
+rough cut stage, editing process 11, 19, 221
+sans serif typefaces/fonts 215
+scores, musical 70
+screen direction 97, 97–98, 119, 119–120, 139, 
+146–147, 234–235
+screen placement 116, 117
+shot) 35, 34, 35, 130–131
+
+
+--- Page 301 ---
+284  Index
+screen position edits 173–174, 174
+screenwriters 247
+script, practice 249–250
+script supervisors 247
+sequence 22
+shadows 211
+shot categories 41–47; and basic components 
+of shot creation 41–43; complex shots 
+44–45, 45; developing shots 45–47, 46; 
+simple shots 43, 44
+shot composition 133–135
+shot duration 196
+shots, selecting best 10–11, 91–124; 
+30-degree rule 100, 100–101; 180-degree 
+rule 98, 99; audio quality 105, 105–107; 
+blurry images 92; continuity of action 
+102–103, 103; continuity of dialogue 104, 
+104–105; distracting objects 109, 109–110; 
+exposure and color balance 96–97; 
+familiarity with all footage 107–108; focus 
+issues 92, 93; framing and composition 
+93–94, 95; matching angles 101, 101–102; 
+matching eye-line 102, 102; performance 
+103–104; screen direction 97, 97–98
+shot types 28–40; basic 28; big close-up 
+(BCU)/choker 31, 31; close-up (CU) 32, 32; 
+descriptions 28; extreme long shot (XLS/
+ELS)/extreme wide shot (XWS/EWS) 38, 
+38; long shot/wide shot (LS/WS) 36, 36; 
+medium close-up (MCU)/bust shot 33, 33; 
+medium long shot (MLS)/medium wide 
+shot (MWS) 35, 35; medium shot (MS)/
+waist shot/mid-shot 34, 34; over-the-
+shoulder shot (OTS/OSS) 40, 40; two-shot 
+(2-shot/2S) 39, 39, 47–48, 48; very long 
+shot (VLS)/very wide shot (VWS) 37, 
+37; XCU/ECU (extreme close-up) 30, 
+29–30
+sight line 98 see eye-line
+simile shots 187–189, 188
+simple shots 41, 44
+slates 70, 71, 72
+slop edits 158
+slow-motion imagery 162
+smash cuts 158
+soft cuts 162
+soft-focus shots 30, 92, 93
+sound 63–85, 140–141; acquired during 
+production 64–66; as a component of 
+storytelling 207; continuity 140–141; 
+creating more “reality” than vision 229; 
+design 74; designers 66, 74; diegetic 
+66; and dissolve 161; effects (SFX) 68; 
+as element of motion media 63–64; 
+and fade 168, 169; making cut 158; 
+manipulative power of music and 74, 239; 
+mixers 247; motifs 74; post-production 
+acqurired during 66–70; quality 105, 
+105–107; recordist (sound mixer) 
+65; terminology 70–74; as transition 
+motivator 130; and vision as partners 
+228–230; and wipe 166
+sound bridges 130
+sound editing 63, 207–210; cross-fade 161; 
+and dissolve 161; and fade 168; J-cuts 
+219–221; L-cuts 219–221; whistle 207; and 
+wipe 235
+sound leading picture 168
+sound motivations 129–131
+sound recordist/sound mixer 247
+soundtracks 74; musical 66
+source music 66; see also soundtracks
+split edit 209
+split-screen 94
+split-screen effects 202–203
+spot effects 68
+stages of editing process 7–13
+standard definition 94, 133, 196–197
+static frame: dolly shots 58–59, 59; tilt shots 
+58–59, 59
+
+
+--- Page 302 ---
+Index  285
+Index
+still images, importing 212–213
+stings/stingers 69, 74
+stock footage libraries 51
+storytelling: creativity vs. technology 
+214–215; familiarity with all footage 108; 
+sound as a component of 207
+straight cut 3, 149, 152, 159, 161; becoming a 
+split edit 209, 210
+subject movement, shot categories and 
+42–43, 43, 44, 45, 46
+superimposition 159, 162, 163, 202
+swoosh 166
+sync sound 70–72
+tail frame 151
+tail handle 152, 153
+talking-head interviews 43, 44, 80, 92
+technology vs. creativity 214–215
+tilt shots 45, 45, 59–60; static frame 58–59, 59
+time: deciding shot duration 196; dissolve and 
+collapsing of 161; dissolve duration 162; 
+fade duration 169–170; wipe and moving 
+around 167; wipe duration 167
+timecode 196–198; associations 72
+timeline tracks 17–18
+time motivations 131–132
+titles and graphics 203–204
+tonal tracks 67–68
+tools for editing 4–5
+track-out shot (truck-out/pull-out/dolly-out) 
+56–57, 57
+transitions 13–14
+truck-out shot 56–57, 57
+two-shot (2-shot/2S) 39, 39, 47–48, 48; 
+cutting out of 144
+type and genre of project 5–6
+typeface/font choices 215–216, 216
+ultra-high-definition television (UHDTV) 94, 
+95, 207
+“Vertigo shot” 46
+very long shot (VLS)/very wide shot (VWS) 
+37, 37
+video-editing software 4–5; color balance 
+96, 96–97; color correction tools in 211; 
+fades 167; heads, tails, and handles 151, 
+152; importing still images 212–213; 
+rendering 204; timecode 197–198; 
+titles and graphics 203; wide variety of 
+195–196, 215
+video formats: aspect ratio of 206; pixel 
+resolution of 206
+video resolution 206–207
+video scopes 212
+video track dissolves 184–187, 185, 186
+video transitions: cut 154–158; dissolve 
+158–163; fade 167–170; heads, tails, and 
+handles 151–154; wipe 163–167
+vision and sound as partners 228–230
+visual metaphor 130
+VLS (very long shot)/VWS (very wide shot) 
+37, 37
+voice-overs 66–67, 73, 127
+waist shot/medium shot (MS)/mid-shot 
+34, 34
+websites, recommended 243
+whip pan/flash pan 184
+wide shot/long shot (WS/LS) 36, 36, 49, 
+49–50
+wild sounds 65–66
+wipe 14, 163–167; duration time 167; taking 
+advantage of natural 166, 182–184, 183
+workflow 213; digital 213–214
+XCU/ECU (extreme close-up) 30, 29–30
+XLS/ELS (extreme long shot)/XWS/EWS 
+(extreme wide shot) 38, 38
+zoom shot 54–56, 55

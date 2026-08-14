@@ -1,0 +1,409 @@
+=== CH14: Storyboarding Essentials ===
+
+Storyboarding Essentials
+
+[IMAGE_MARKER: Rous_9780385345590_epub_219_r1.jpg]
+
+[IMAGE_MARKER: Rous_9780385345590_epub_220_r1.jpg]
+
+The Camera
+
+Ken Chaplin, DGA/DGC (see this page), often describes storyboards as road maps for the crew. But what if storyboards were more like mile markers and street signs? After all, both tell you where to turn, how fast to go, when to yield, when to stop, and whether to expect a detour. Both convey the “rules of the road” using a kind of visual shorthand that makes it easy to navigate.
+
+Storyboarding is all about the camera’s position relative to the framing of the action. Does the scene call for the camera to be perched on a crane high above the crowd? Or is it to be nestled between two sandbags on the ground? Is the camera positioned several blocks away from the action? Or is it barely inches from the actor’s nose?
+
+KEY COMPONENTS FOR DETERMINING THE APPROPRIATE SHOT
+
+1. Framing height or shot length
+
+2. Camera angle
+
+3. Movement
+
+A Short List of Framing Heights
+
+American: Also Cowboy Shot; sometimes Hollywood Shot. This is a Medium Full Shot of a group of characters arranged so that all are visible to the camera. Because it’s generally shot from the knee up, it is sometimes called a Knee Shot.
+
+Close: This is a direction for the camera to close in on an object or action for emphasis.
+
+CU: A Close-Up (CU) Shot is a direction for the camera to capture an actor’s expression, generally framing the head, neck, and maybe shoulders.
+
+EST: An establishing (EST) shot, also called an Extreme Wide Shot (EWS) or Extreme Long Shot (ELS), “establishes” the setting.
+
+ECU: An Extreme Close-Up (ECU) Shot is a more intense version of a CU, most often showing only the eyes, for example.
+
+Full: A Full Shot, or Long Shot (LS) is a direction for the camera to be placed some distance away from the action in order to capture the full height of the actor.
+
+MED: The Medium Shot is the most common shot used in western films, and it depicts half of the subject.
+
+MED CU: The Medium Close-Up (MED CU) Shot, as the name implies, is halfway between a Medium Shot and a Close-Up Shot. It generally captures the subject from the chest up.
+
+OTS: The Over-the-Shoulder (OTS) Shot calls for shooting over someone’s shoulder from behind.
+
+WS: The Wide Shot (WS) captures as much of the setting as possible and is often used as an establishing shot.
+
+Deep and Wide
+
+Terms used in film and television can be quite literal. To a cinematographer, the terms wide and long imply the type of lens used for any given shot; Extreme Long Shot implies the use of a telephoto or zoom lens.
+
+For the illustrator, Wide Shots (WSs), Long Shots (LSs), and Extreme Long Shots (ELSs) are used to introduce a setting and are therefore considered “establishing shots.” Because of this, there is understandable confusion as to whether a difference truly exists between the different framing heights.
+
+The storyboards to the left are broad generalizations intended to clarify the difference between the three framing heights typically used for establishing shots.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_221_r1.jpg]
+
+Long Shot (LS): Wider than a Full Shot, the subjects depicted take up maybe a third of the frame. By and large, Long Shots are used as transitional devices to set up a scene within an already-established location. In this example, the viewer has already been introduced to the western town.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_222_r1.jpg]
+
+Wide Shot (WS): Wide Shots may be used to establish a setting, or they may be used as transitional devices, which creates an opportunity to move the action to a different setting.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_223_r1.jpg]
+
+Extreme Long Shot (ELS): This is the framing height most folks think of when asked to identify an establishing shot. In an ELS, we see as much of the town as possible. Because the figures seem to blend in with the environment (therefore negating the need for principle and lead actors to be on set), Extreme Long Shots are typically picked up by the second unit director and his or her team.
+
+Terms
+
+Camera angle: Also camera height. This is the position of the camera relative to the ground plane and/or eye level, which determines framing. There are six basic camera angles: bird’s-eye view, or Extreme Down Shot (XDS); high angle, or crane; eye level, which is assumed; low angle, or high hat; worm’s-eye view, or Extreme Up Shot (XUS); and Dutch, or canted.
+
+Framing height: Also shot length. This is the amount of space occupied in the picture frame by the subject, often related to the proximity of the camera relative to the action. While there are numerous camera angles, there are really only seven framing heights: wide, or Extreme Long Shot (ELS); full, or Long Shot (LS); American, or cowboy; medium (MED); medium-close (MED-Close); close; extreme close-up (ECU). These directions help the cinematographer determine the appropriate lens (for example, anamorphic, zoom, or telephoto) for the shot.
+
+Shooting on Location
+
+When filming, each location presents particular challenges, so it is important to take a moment to understand the environment. Take note of any possible hindrances to shooting, such as trees, power lines, signage, buildings, or technologies that are clearly not appropriate for the setting. While the location scout has already discussed these impediments with the director and production designer, the storyboard artist, too, may need to note these in some way—or at least be aware of their existence.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_224_r1.jpg]
+
+A Plan View of City Hall on Bay Street in Savannah, Georgia: Note the placement of trees and buildings, as well as the width of the street. These are all factors used to determine and set shots.
+
+Term
+
+Plan view: A graphic representation or drawing of an object when seen from above.
+
+In this example, the story takes place during the Great Savannah Races in 1911, where rugged men of derring-do pushed their roadsters to the limit in a Grand Prix auto race that took them out along Savannah’s rural roads.
+
+The scene (from the spec script on this page) takes place in front of Savannah’s city hall, where a crowd gathers to greet the racers.
+
+The visual breakdown follows:
+
+EXT. CITY HALL—DAY
+The crowd gathers along BAY STREET as drivers and engineers tune up their racers.
+DAHLIA has just stepped out of her Buick and is talking with JACK. He is distracted and eager to get back to his roadster.
+
+As a storyboard artist, here is the moment when you need to start taking notes and asking questions:
+
+• What elements are needed for this scene?
+
+• What is the most logical way to depict each of these elements?
+
+• Which framing height and angles are most appropriate for setting the mood of the shot or scene?
+
+Just as in creating a script breakdown, make a list of the things you will need to illustrate. At a minimum, this scene calls for the following:
+
+• A specific location (Savannah’s city hall)
+
+• Extras (a large crowd gathering on the street)
+
+• Background performers (mechanics, drivers, passersby)
+
+• Props (various race cars)
+
+• Two specific vehicles (the 1911 Buick Touring, Jack’s roadster)
+
+• Two principal characters (Jack and Dahlia)
+
+By making this simple list, you can already imagine a variety of simple-but-effective shots. You may choose to use some of these shots:
+
+• Bird’s-Eye View Shot to show the crowd gathering
+
+• Wide Shot to introduce Jack and Dahlia and the racers
+
+• Full or American Shot to bring us closer to Jack and Dahlia
+
+• MED Two-Shot—perhaps with an OTS—to indicate a sense of intimacy
+
+• Close-Up (CU) to allow for a reaction
+
+A Short List of Camera Angles
+
+Aerial: Also Helicopter Shot. This shot is made from a great height, perhaps from a helicopter. The differences between this shot and Bird’s-Eye View Shot are that the Aerial Shot angle need not be looking straight down, and it allows for a range of movement.
+
+Bird’s-Eye View: Also Extreme Down Shot (XDS). As the name implies, this is an unnatural and extreme shot looking down from a considerable height.
+
+Canted: Also Dutch or Oblique. This is a shot with a tilted horizon, generally used to indicate instability, unease, or a moment of transition.
+
+Crane: This is similar to an Aerial Shot, but it is less extreme and closer to the action. It affords a greater range of movement.
+
+Eye level: This is the most natural looking shot. Because it is so common and so obvious, its use is almost always assumed.
+
+High Hat: A low camera angle shot a few inches above and parallel with the ground.
+
+Worm’s-Eye View: Also Extreme Up Shot (XUS). This is an unnatural and extreme shot looking up, generally from ground level.
+
+Framing Heights and Angles
+
+Let’s take a look at some of the framing heights and angles covered previously, starting with the Bird’s-Eye View Shot and ending with a Close-Up Shot. To enhance understanding of camera placement, diagrams have been included with most panels.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_225_r1.jpg]
+
+Bird’s-Eye View or Extreme Down Shot (XDS): Notice that this image was rendered digitally, using a vector-based program, which allowed for the rapid creation of a gathering crowd. It also allowed for accurate placement of buildings and trees, which gives a realistic understanding of street width.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_226_r1.jpg]
+
+[IMAGE_MARKER: Rous_9780385345590_epub_227_r1.jpg]
+
+Wide Shot, Crane: This shot calls for a number of elements: city hall, cars, background performers, and two principle characters. It’s a tough shot to get, so the decision was made to use a high angle.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_228_r1.jpg]
+
+Full Shot, eye level: Here, we finally see Jack and Dahlia. Notice in the diagram how at least one of the cars and two of the background performers have been “removed” from the set. In filmmaking, it is important to know what is not seen.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_229_r1.jpg]
+
+American Shot, eye level: There is a little more intimacy here. This shot gives enough room for the actors to move, but it still gives the DP an opportunity to capture subtleties of action and reaction.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_230_r1.jpg]
+
+MED Close: One of the beautiful things about storyboarding is that it enables people to analyze a shot before it’s shot. This Two-Shot loses something in translation, so we change the position and …
+
+[IMAGE_MARKER: Rous_9780385345590_epub_231_r1.jpg]
+
+[IMAGE_MARKER: Rous_9780385345590_epub_232_r1.jpg]
+
+MED Two, OTS: … this over-the-shoulder shot gives us a better sense of intimacy and allows the camera to capture the reaction of the actor. Note in the diagram how another car had to be moved out of the shot in order to allow for placement of the camera.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_233_r1.jpg]
+
+Close: This Close-Up Shot can be picked up by the same camera that covered the OTS Shot.
+
+Other Shots to Consider
+
+Of course, other shots may be considered. These should be used sparingly:
+
+• An Extreme Close-Up (ECU) Shot, perhaps used to indicate an interior monologue, or subtle reaction
+
+• A low angle, Worm’s-Eye View Shot to emphasize a dramatic or pivotal moment
+
+• A High Hat Shot, to dramatize the action
+
+[IMAGE_MARKER: Rous_9780385345590_epub_234_r1.jpg]
+
+Extreme Close-Up (ECU): Out of context, a viewer has no idea whether Jack is lost in deep thought, reacting to something said by Dahlia, or distracted by an action off screen. Whatever it is, it must be important.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_235_r1.jpg]
+
+Worm’s-Eye View (XUS), Canted: The canted, oblique, or Dutch angle usually indicates a sense of imbalance, but in this case, it could very well suggest a transitional moment for the main character because crossing the finish line is always a dramatic moment, win or lose.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_236_r1.jpg]
+
+High Hat: Placing a camera in a low position gives the subject a grand and heroic (or sometimes, intimidating) presence. Here, the hero crosses the finish line, blowing past the camera that had been placed low to the ground in order to get images that would emphasize the power and speed of his roadster.
+
+Cut to the Chase
+
+Oddly enough, the phrase “cut to the chase” has its roots in the silent movie era, when the audience and filmmaker alike were eager to get right to the action.
+
+Most directors will flat-out tell you that there is no need to storyboard a Two-Shot, as the camera placement is obvious. However, it is important to include these simple shots in the context of an action sequence, or a scene involving a crowd or an audience.
+
+In this section’s homage to the silent movie era, a lovable scamp struggles to rise in the world, carrying a hod (a three-sided box on a pole used to carry bricks and other supplies)—but he seems a little too attached to his favorite derby. Mayhem ensues when the wind blows his hat off and our rascal attempts to retrieve it with little regard for his own safety—or that of others. As you review the panels of the action sequence, see if you can identify the key components (framing, angle, movement) used to determine the appropriate shot.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_237_r1.jpg]
+
+In this establishing shot, we see construction of a new building taking place.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_238_r1.jpg]
+
+Then we reveal, with a Full Shot, our lovable Rascal precariously balancing a hod of bricks.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_239_r1.jpg]
+
+The wind picks up and throws him off balance in this Worm’s-Eye View Shot …
+
+[IMAGE_MARKER: Rous_9780385345590_epub_240_r1.jpg]
+
+… and as he regains his balance in this Knee Shot …
+
+[IMAGE_MARKER: Rous_9780385345590_epub_241_r1.jpg]
+
+… we pull out to a Wide Shot to see the hod tip over the edge of the roof.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_242_r1.jpg]
+
+Bricks crash down to the ground below in this Extreme Down Shot, which also motivates our next shot.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_243_r1.jpg]
+
+And that shot is a Medium of our Rascal looking down; we now understand that the previous shot served as his POV. But the wind picks up again …
+
+[IMAGE_MARKER: Rous_9780385345590_epub_244_r1.jpg]
+
+… and we crane up to see his beloved derby blowing away. Note how the arrow is used previously to show an object moving, but in this shot it indicates the camera moving.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_245_r1.jpg]
+
+With no regard for his own safety, he leaps out to retrieve his derby in this Wide Shot.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_246_r1.jpg]
+
+We cut away for another Wide Shot of a tired construction worker getting ready to sit down on a lift to enjoy his lunch break.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_247_r1.jpg]
+
+We go close on a hand grasping the rope on a pulley …
+
+[IMAGE_MARKER: Rous_9780385345590_epub_248_r1.jpg]
+
+… and we cut wide with an Extreme Up Shot to reveal that our Rascal has saved himself by grabbing hold of the pulley. Again note how an arrow indicates that his derby floats past the camera and off screen.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_249_r1.jpg]
+
+The camera goes wide but at eye level this time as our Rascal zips down the rope.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_250_r1.jpg]
+
+Then we cut back to our previous Wide Extreme Up Shot. Once again the arrows are used to indicate movement within the frame.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_251_r1.jpg]
+
+In a Full Shot we cut back to the tired construction worker. Just as he’s getting ready to sit, the lift takes off and he crashes to the ground.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_252_r1.jpg]
+
+In this low angle shot, the arrows have been numbered to indicate the order of the events. First we see the construction worker rise up very confused. Then we see our Rascal reach the ground. We now understand that he’s responsible for the lift going up.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_253_r1.jpg]
+
+A Medium Shot reveals our Rascal looking rather sheepish.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_254_r1.jpg]
+
+and as he lets the rope go. Once again the arrows are used to indicate motion in the frame.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_255_r1.jpg]
+
+The construction worker looks on confused in this Medium Close-Up.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_256_r1.jpg]
+
+We cut out wide to see our Rascal whistling as he walks out and exits frame. Meanwhile in the background the arrow still shows that the pulley ropes are still moving …
+
+[IMAGE_MARKER: Rous_9780385345590_epub_257_r1.jpg]
+
+… and as we cut back to our previous low angle shot, we see that the lift comes crashing back down upon the head of the confused construction worker.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_258_r1.jpg]
+
+With a final Close-Up we enjoy a comical moment of dazed confusion …
+
+[IMAGE_MARKER: Rous_9780385345590_epub_259_r1.jpg]
+
+… before we cut to a Full Shot to see him fall over backward, knocked out. An arrow emphasizes his motion.
+
+Behind the Scenes
+
+Sometimes, it’s hard to wrap your head around the concept of what the camera sees—especially from the perspective of the storyboard artist. Fortunately, thanks to photographer Grant Fitch, we are able to take you behind the scenes of the psychological thriller and ghost story The Firstling—with the blessings of the producers, of course!
+
+The Firstling is a contemporary ghost story about a pregnant woman who fears she will lose her baby unless she does the unthinkable to avenge a wrathful entity.
+
+In a pivotal scene, Bianca (played by Rebecca Da Costa) is going into labor—and something is terrifyingly wrong. She drifts in and out of consciousness as Dr. Ghozland (Andie MacDowell) and her medical team (Dr. Peter M. Britt and David Harland Rousseau) wheel her down the corridor and into the operating room. On screen, this scene might last a whopping 2 minutes, yet it involved no fewer than four cameras and took hours to shoot.
+
+Let’s take a moment to compare camera placement with camera views.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_260_r1.jpg]
+
+This diagram shows the placement of two of the cameras and the path taken by the cast and crew.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_261_r1.jpg]
+
+Here, the cast and crew race down the hallway in one of many takes.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_262_r1.jpg]
+
+In this Medium (MED) Shot, Dr. Ghozland and her medical team rush Bianca into the operating room.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_263_r1.jpg]
+
+To enhance the action, the shot was captured using a Steadicam. Here, David Knight, the camera operator, makes final adjustments to his Steadicam mount as he heads to the set.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_264_r1.jpg]
+
+This Close-Up (CU) on Bianca’s face captures her panicked expression …
+
+[IMAGE_MARKER: Rous_9780385345590_epub_265_r1.jpg]
+
+… and it was recorded with a camera secured to a gurney. Here, the camera crew adjusts focus for the intense shot.
+
+Term
+
+Holding: A designated location off set or near set reserved for cast members waiting to be called to the set.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_266_r1.jpg]
+
+Note how the camera crew (and not the cast) is pushing the gurney down the hallway. Because the camera does not see the other actors in this shot, the cast is released back to holding.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_267_r1.jpg]
+
+[IMAGE_MARKER: Rous_9780385345590_epub_268_r1.jpg]
+
+This Extreme Close-Up (ECU) on Bianca gives us a POV—possibly from the attending physician—and adds a discomforting dreamlike sensibility to the shot.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_269_r1.jpg]
+
+The SI-2K Mini Helmet Camera, developed by director of photography Steve Mason and manufactured by Silicon Imaging, is brand-new technology that allows crystal-clear imaging of Extreme Close-Ups with no fish-eye effects.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_270_r1.jpg]
+
+Sometimes, the actor needs to know what the camera sees so that she is aware of how much she can move and still stay in frame. To assist Da Costa with an understanding of how the camera has framed the shot, she is allowed to review the digital playback on a portable HD monitor.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_271_r1.jpg]
+
+The SI-2K can also be worn by the actor in order to capture shots from the character’s point of view (POV).
+
+[IMAGE_MARKER: Rous_9780385345590_epub_272_r1.jpg]
+
+Here the POV Shot creates tension and uncertainty. The audience sees the world through Bianca’s eyes as she is wheeled to the operating room.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_273_r1.jpg]
+
+[IMAGE_MARKER: Rous_9780385345590_epub_L02_r1.jpg]
+
+ Identifying Framing Heights and Camera Angles
+
+To help you better understand framing heights and camera angles, we asked sequential artist Jon Feria to give us his take on a handful of shots. Take a moment to look at the panels. See if you can properly identify framing heights, such as medium close-up, and camera angles, such as high hat, that were discussed in this chapter.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_274_r1.jpg]
+
+[IMAGE_MARKER: Rous_9780385345590_epub_275_r1.jpg]
+
+[IMAGE_MARKER: Rous_9780385345590_epub_276_r1.jpg]
+
+[IMAGE_MARKER: Rous_9780385345590_epub_277_r1.jpg]
+
+[IMAGE_MARKER: Rous_9780385345590_epub_278_r1.jpg]
+
+[IMAGE_MARKER: Rous_9780385345590_epub_279_r1.jpg]
+
+[IMAGE_MARKER: Rous_9780385345590_epub_280_r1.jpg]
+
+[IMAGE_MARKER: Rous_9780385345590_epub_281_r1.jpg]
+
+[IMAGE_MARKER: Rous_9780385345590_epub_282_r1.jpg]
+
+Answer Key: Correct Framing Heights and Camera Angles
+
+1. Framing height: Wide Shot. Camera angle: eye level.
+
+2. Framing height: Wide Over-the-Shoulder Shot. Camera angle: high.
+
+3. Framing height: Medium Shot. Camera angle: up (worm’s-eye view).
+
+4. Framing height: Full Over-the-Shoulder Shot. Camera angle: eye level.
+
+5. Framing height: Full Over-the-Shoulder Shot. Camera angle: extreme down (bird’s-eye view).
+
+6. Framing height: Medium Over-the-Shoulder Shot. Camera angle: extreme up (worm’s-eye view).
+
+7. Framing height: Full Over-the-Shoulder Shot. Camera angle: eye level, canted.
+
+8. Framing height: Close Shot. Camera angle: eye level.
+
+9. Framing height: Full Over-the-Shoulder Shot. Camera angle: eye level.

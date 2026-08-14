@@ -1,0 +1,14 @@
+{
+  "id": "ai-visual-prompt-cookbook",
+  "title": "AI Visual Prompt Cookbook",
+  "tier": "references",
+  "domain": "prompt-engineering",
+  "status": "active",
+  "endpoint": "https://rendr-mcp-app-dis5.vercel.app/mcp",
+  "tool_binding": "rendr_assemble_mcsla_prompt",
+  "agents": [
+    "Agent 4",
+    "Agent 5"
+  ],
+  "description": "Curated formulas for camera rigs, lens characteristics, lighting setups, and material rendering."
+}

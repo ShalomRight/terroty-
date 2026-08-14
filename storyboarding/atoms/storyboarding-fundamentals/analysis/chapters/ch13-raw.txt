@@ -1,0 +1,347 @@
+=== CH13: Storyboarding Essentials ===
+
+Storyboarding Essentials
+
+[IMAGE_MARKER: Rous_9780385345590_epub_155_r1.jpg]
+
+[IMAGE_MARKER: Rous_9780385345590_epub_156_r1.jpg]
+
+What Is Continuity?
+
+Continuity is defined as an uninterrupted sequence without significant change.
+
+Motion mediums, whether live action or animation, rely on the basic principle of continuity in order to engage the audience and retain the attention and interest of the viewers. As one might imagine, the successful storyboard artist will be able to establish an uninterrupted sequence that connects with the audience. A needless or careless shift in the succession of images breaks this connection.
+
+While animation and live action strive to maintain continuity, animation tends to be less susceptible to obvious mistakes. After all, animation is planned in great detail and reviewed every step of the way, from storyboards to the final cuts. With live action, the tight deadlines, compressed shooting schedules, and limitations set by shooting permits exert enormous pressure on the cast and crew. If the crew has to pick up a shot on the fly and has been “runnin’ and gunnin’ ” without the aid of a competent continuity director or (even better) a handy set of storyboard sides, they may find they have earned the enmity of both director and editor.
+
+Competent storyboard artists and cinematographers will have a strong understanding of the axis and the 180- and 30-degree rules. They will always have a couple of tricks up their sleeves to neutralize a transition. Above all, successful sequences will never “cross the line” or “break the action” unless it is an essential change required by the script or called for by the director for dramatic purposes.
+
+Terms
+
+180-degree rule: Rarely, rule of right. Characters in the same scene should have the same right/left relationship regardless of camera position. The camera should never “cross the axis”—an imaginary line determined by the position of the characters relative to the position of the cameras. Violating this rule is also called crossing the line and breaking the action.
+
+30-degree rule: The point of view must shift at least 30 degrees around the axis, while still abiding by the 180-degree rule, in order to avoid the inadvertent creation of a jump cut.
+
+Axis: Also 180-degree line. This imaginary line is established by the position of two subjects that determine camera angles for a given scene.
+
+Jump cut: Also shock cut or smash cut. This is a sudden and often jarring cut from one scene, shot, or sequence to another without benefit of intervening devices or transitions such as a fade, dissolve, or wipe.
+
+Sides: Commonly, sides are excerpts from scripts used by actors to audition for specific roles. With regards to production, sides are reduced, photocopied script pages that are distributed daily to key personnel by the staff of the assistant director (AD). Sides may also refer to reduced, photocopied storyboards that are also distributed to key personnel.
+
+Axis and Allies
+
+Picture this: David Harland Rousseau (DHR) finds himself standing in a doorway. He straightens his tie as a production assistant (PA) runs a tape measure from his nose to the lens of a camera positioned near the doorway, to Rousseau’s right.
+
+The PA ducks as she passes by Rousseau. She soon returns, escorting a stand-in for actress Jaime Ray Newman (JRN), one of the leads for the Touchstone pilot Hollis and Rae (2006), written and directed by Callie Khouri, who won the 1992 Academy Award for Best Screenplay Written Directly for the Screen for the film Thelma and Louise.
+
+What’s going on? The PA needs to provide the cinematographer and camera operators with focal length distances in order to set the focus before the lead actress takes her place on the mark. These measurements also allow for slight adjustments in focal length should the director or cinematographer call for a rack focus.
+
+Once the stand-in is in position, the PA runs the measuring tape from the nose of the stand-in to the lens of a second camera positioned just a few feet behind Rousseau’s right shoulder. The blocking of the actors draws an imaginary line in the proverbial sand, creating the axis—an imaginary line established by the position of two subjects that determines camera angles for a given scene.
+
+The image on the right illustrates the blocking of the actors and the positions of the cameras relative to the actors standing in the doorway. Both cameras are fixed in position but are free to pan or zoom as necessary.
+
+Term
+
+Rack focus: A shot where focus is changed while shooting in order to shift the emphasis from the subject in the foreground to the subject in the background, or vice versa.
+
+The hot set is locked. Barring any meaningful movement on the part of the actors during the scene, the director determines that the starlet will always be on the right side of the screen. Because this particular scene takes place during an ongoing wedding reception, no establishing shot is necessary. A simple Two-Shot determined this visual contract with the viewer.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_157_r1.jpg]
+
+The axis: Here the movement of the camera is limited to one side of this imaginary line, the axis, created by the blocking or positioning of subjects captured in the frame.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_158_r1.jpg]
+
+Blocking and camera position: Here you can see the blocking of the actors in the doorway. Rousseau (DHR) is on the left. Newman (JRN) is on the right. Note how both cameras are positioned on the same side of the actors, thus preserving the 180-degree rule.
+
+During the scene, Hollis Chandler (Newman) is stuck in a going-nowhere conversation with a rambling reception guest (Rousseau). Her friend, Rae Devereauz (Laura Harris), is trying to get the attention of Hollis. While the actions of Rae occur off screen (OS) and are shot separately, Newman must react to the off screen antics. Her reactions may call for a Close-Up (CU) or Medium Close-Up (MCU). For variety, the director may choose an Over-the-Shoulder (OTS) Shot, or he or she may simply cut back to the Two-Shot. Shots of the guest would most likely be picked up by Camera 1.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_159_r1.jpg]
+
+An example of a simple Two-Shot.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_160_r1.jpg]
+
+A Close-Up (CU).
+
+[IMAGE_MARKER: Rous_9780385345590_epub_161_r1.jpg]
+
+A Medium Close-Up (MCU).
+
+[IMAGE_MARKER: Rous_9780385345590_epub_162_r1.jpg]
+
+An Over-the-Shoulder (OTS).
+
+[IMAGE_MARKER: Rous_9780385345590_epub_163_r1.jpg]
+
+An OTS, Medium Close (MED) Shot on the guest.
+
+Breaking the Axis
+
+In every shot, the viewer can easily understand what’s happening—but take a look at what happens if someone drops the ball. Note the initial positions of the actors in the established Two-Shot.
+
+Let’s assume that Camera 2 was inadvertently positioned on the opposite side of the doorway.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_164_r1.jpg]
+
+Camera 2 breaks the axis.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_165_r1.jpg]
+
+[IMAGE_MARKER: Rous_9780385345590_epub_166_r1.jpg]
+
+Let’s look at a sequence featuring this camera position. Note how the constant shifting between points of view is jarring enough to unsettle the viewer, severing the visual connection established with the audience. It brings the viewer’s comprehension of the action or movement to a grinding halt as the brain pauses to process the visual incongruity. It is therefore called breaking the action.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_167_r1.jpg]
+
+[IMAGE_MARKER: Rous_9780385345590_epub_168_r1.jpg]
+
+[IMAGE_MARKER: Rous_9780385345590_epub_169_r1.jpg]
+
+Term
+
+Breaking the action: A violation of the 180-degree rule, when the point of view crosses the axis.
+
+30 Degrees of Separation
+
+Ahhh … who doesn’t love those slapdash sci-fi flicks so often lampooned on Mystery Science Theater 3000?
+
+After all, once the viewers get past the stiff performances, the trite storylines, and the lackluster writing, they get to wade through 90-something minutes of low-budget special effects and grainy film. Then, they are in for a real treat: they get to bear witness to a cardinal sin in cinematography: the jump cut.
+
+A jump cut usually occurs when the point of view shifts fewer than 30 degrees around the axis. Certain genres, such as horror or psychological thrillers, intentionally use this in order to create a jarring effect. For example, the audience sees that the villain is several feet away from his prey, but then—and without a discernible transition—he is suddenly upon the victim! Or in psychological thrillers, the protagonist may be under the influence of some mind-altering drug that distorts his view of reality. This technique is used sparingly, and its purpose and function are obvious to the viewer. Most of the time, however, the jump cut is, at best, a gimmick; its inadvertent use is a hallmark of inexperienced filmmakers.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_170_r1.jpg]
+
+The 30-degree rule: The point of view must shift in increments of at least 30 degrees around the axis, while still abiding by the 180-degree rule.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_171_r1.jpg]
+
+Note how 30 degrees of separation preserves the 180-degree rule.
+
+Neutralizing and Cutaway Shots
+
+The 30-degree rule is all but set in stone. But what happens if there is an unintended shift caused by, say, an unfortunate movement by one of the actors? A talented illustrator or cinematographer will have at the ready a trusty cutaway to neutralize the shot.
+
+Cutaways are usually something other than the current action depicted. Typical examples of cutaways include a close on a particular action performed by the subject—perhaps writing a note, drumming his or her fingers, or adding sugar to a cup of coffee. Other cutaways include different subjects entirely—perhaps a passing bicyclist or birds flying overhead. Just as an experienced director will always have a crew shoot copious amounts of B roll, an experienced camera operator will always look for cutaways.
+
+A neutralizing shot differs from the cutaway in that it is an anticipated continuation of the action in order to allow for a reverse angle that would not violate the 180-degree rule. The audience is still able to follow the movement by being given a steady (and usually wide) shot of the scene. This allows the viewer an opportunity to “settle in” as the action unfolds.
+
+Terms
+
+B roll: Generally used in television news, the purpose of the B roll is akin to the purpose of the cutaway. This secondary (sometimes stock) footage disguises the elimination of unwanted content, such as stammering, uncomfortable pauses, or unintentional movement by the principles or background performers (extras).
+
+Cutaway (CA): This type of pick-up shot is used as a buffer between shots in order to add interest or information or to help with the editing process. These shots are taken from significantly different angles from the original shoot and are then edited into the final cut.
+
+Key frame: The key frame captures the main actions of a movement—usually the beginning, middle, and end. Animation storyboards are always depicted as key frames.
+
+Pick-up: Also insert and, in television news, reax, which stands for reaction shot. These relatively minor shots are recorded after the fact to supplement previously shot footage.
+
+Reshoot: When an entire scene has been redone, the resulting footage is called a reshoot.
+
+Reverse shot: A transposition of a camera move, which provides a point of view that is 180 degrees apart from the original shot.
+
+Stock: Also archive, file, or library. Sometimes cheaper than shooting new material, stock footage consists of previously recorded and often archived shots of common events used to add interest or information or used to disguise the elimination of unwanted content. Popular examples of stock shots include pharmacists counting pills, traffic jams on busy turnpikes, commuter activity in subway stations, and presses printing currency or newspapers.
+
+’tweener: Slang for “in-betweener.” The ’tweener is the tireless animator who draws the transitional frames “in between” the key frames.
+
+Screen Direction and Visual Logic
+
+To best understand the anticipated continuation of movement, let’s take a moment to understand how we process the images flickering before us on the silver screen.
+
+In Western culture, reading occurs from left to right, top to bottom. From the moment readers acclimate themselves to this process, they inherit certain expectations; their eyes unconsciously scan the screen in a similar manner.
+
+Does this mean that viewers tend to be more comfortable and at ease if the action enters the screen from the left and exits on the right? Not necessarily. But understanding this phenomenon provides illustrators and cinematographers with the ability to create dynamic compositions, build tension, and avoid confusion.
+
+Certainly, adherence to the 180- and 30-degree rules goes a long way to avoiding confusion and maintaining the visual contract with the audience—but one should also consider movement. In short, if the action enters the frame from the left, the viewer half expects the action to continue and exit right. If the action exits right, the audience fully expects the action to reenter the frame from the left, unless the movement is impacted by an outside force.
+
+Avoiding Confusion
+
+A couple of buddies want to take the great American road trip. They pile into their overstuffed rattletrap and begin their long drive from Savannah to Los Angeles. On screen, does the jalopy travel left to right, or right to left?
+
+As long as the buddies keep heading toward LA from Savannah, their rust bucket will travel from right to left—but what if the scene calls for a reverse angle? How does the storyboard artist address this challenge?
+
+There are three basic ways of accomplishing this: rounding a corner (thus changing the direction of the action); using a cutaway (such as a shot of the speedometer, a rearview mirror, or a street sign); or using a neutralizing shot (such as a head-on follow shot of the truck). Note the simple frames depicted, illustrating the variations that reinforce the audience’s awareness of the journey from East Coast to West Coast, including neutralizing shots, transitions, and cutaways.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_172_r1.jpg]
+
+HIPPIE ROAD TRIP: Look at a map of the United States. Savannah rests on the East Coast, which is situated on the right of the map; LA sits on the West Coast, which is situated on the left of the map.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_173_r1.jpg]
+
+Since the road trip is running east to west, the director has the beat-up, old van enter the frame from the right, moving left in this Extreme Long Shot (ELS).
+
+[IMAGE_MARKER: Rous_9780385345590_epub_174_r1.jpg]
+
+Here is a cozy Two-Shot of our hapless heroes.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_175_r1.jpg]
+
+In this distorted panoramic (pan), the illustrator fantastically captures the movement of the van as it rounds a corner.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_176_r1.jpg]
+
+This steady Wide High Hat Shot serves as a neutralizing shot that helps the viewer transition from the pan in the previous shot and prepares the audience for …
+
+[IMAGE_MARKER: Rous_9780385345590_epub_177_r1.jpg]
+
+… the reverse angle, which is the setup for a gag.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_178_r1.jpg]
+
+This Two-Shot brings the audience back into the van with the overconfident compadres and prepares the viewers for the payoff …
+
+[IMAGE_MARKER: Rous_9780385345590_epub_179_r1.jpg]
+
+… which is a close on a fuel gauge reading empty..
+
+[IMAGE_MARKER: Rous_9780385345590_epub_180_r1.jpg]
+
+The Close-Up (CU) Shot shows that our dim-witted driver is not too happy.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_181_r1.jpg]
+
+And with this Long Shot, we can see why.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_182_r1.jpg]
+
+Thumbnail sketches for the road-trip storyboards. Note the concern for composition, camera position, and clarity. Secondary concerns such as lighting and rendering technique are not important at this stage and therefore not developed.
+
+Building Tension and Creating a Surprise
+
+You can also use screen direction to build tension by lulling the audience into a false sense of security that often mirrors the fleeting relief experienced by the on screen subject. The most common convention is the chase scene where the damsel in distress is pursued by some brutish thug. You know the scene: no matter how injured the assailant, how fast the victim, how many twists and turns the victim makes in her attempt to flee for her life, she always runs headlong into the madman just when she believes she has escaped. When executed properly, the audience will experience the shock and terror of the victim.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_183_r1.jpg]
+
+Here is a diagram of the chase sequence, which shows the blocking or movement of the action along with the relative position of the talent and cameras.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_184_r1.jpg]
+
+Camera 1 captures the action in a Wide Shot as the damsel breaks free from the masked menace.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_185_r1.jpg]
+
+Camera 2 picks up the action as she rounds the corner.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_186_r1.jpg]
+
+[IMAGE_MARKER: Rous_9780385345590_epub_187_r1.jpg]
+
+Camera 3 takes up the Long Shot as she sprints down the hallway to the double doors.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_188_r1.jpg]
+
+[IMAGE_MARKER: Rous_9780385345590_epub_189_r1.jpg]
+
+Camera 4 reverses the angle, showing her crash through the double doors in a Medium Full Shot, capturing her weary expression in a Medium Close shot.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_192a_r1.jpg]
+
+[IMAGE_MARKER: Rous_9780385345590_epub_193_r1.jpg]
+
+[IMAGE_MARKER: Rous_9780385345590_epub_194_r1.jpg]
+
+Camera 5 is a workhorse, taking up an American Shot, a Close-Up (CU) Shot, a Medium Two Shot, and an Extreme Close-Up (ECU) Shot.
+
+Don’t Turn Around!
+
+In this sequence, even though the damsel darts down an impossibly long hallway, rounds corners, and bursts through swinging doors, the action maintains its general movement from left to right. The constant and repetitive movement of the talent entering left and exiting right has conditioned the audience to expect more of the same.
+
+As the damsel pauses to catch her breath, the madman enters suddenly from the right, moving left. This sudden shift startles the viewer.
+
+Notice how the constantly changing movement is essential to keeping the audience in a controlled state of agitation by intentionally and momentarily disrupting the established visual connection—yet none of the exploits violate the 180- or 30-degree rules. The simple-yet-effective transitions from shot to shot within the scene preserve the overall sequence that has engaged and retained the attention of the viewers, making them hang on for the next sequence or scene.
+
+A Difference of Opinion
+
+Hyde from Jekyll—the Chase
+
+In this installment of “A Difference of Opinion,” up-and-coming sequential artists Nicky Soh and David Balan give their takes on a scene from Hyde from Jekyll.
+
+Nicky Soh’s Version
+
+[IMAGE_MARKER: Rous_9780385345590_epub_195_r1.jpg]
+
+In his establishing shot, Nicky Soh sets up the main location for the scene’s action and uses value to be sure to draw the audience’s attention to the two constables in the foreground.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_196_r1.jpg]
+
+By emphasizing those constables in the previous shot, Soh is able to focus the audience’s attention in order to react to an off screen scream. It is easy to follow the action.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_197_r1.jpg]
+
+Cutting to a reverse angle and going to a canted angle help to dramatize the action and allows the audience to turn with the characters.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_198_r1.jpg]
+
+The artist stays with the canted angle as Hyde bursts through the glass.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_199_r1.jpg]
+
+[IMAGE_MARKER: Rous_9780385345590_epub_200_r1.jpg]
+
+Here, Soh goes with a high angle shot framing the full action of Hyde’s landing on the cobblestones and bursting through the crowd.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_201_r1.jpg]
+
+While changing the shot to a flat shot from the side and framing it at the knees, the artist is careful to maintain his screen direction as left to right.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_202_r1.jpg]
+
+Even as Hyde moves through the previously established location into the next, the artist still keeps the action moving in the same direction. Note the use of a “ghost” image to indicate that Hyde enters through the archway and runs up to the rail.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_203_r1.jpg]
+
+A Close-Up reveals Hyde’s sinister grin; it also cues the audience to the ground below.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_204_r1.jpg]
+
+The artist has the camera cut back to its previous position as Hyde leaps over the railing.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_205_r1.jpg]
+
+[IMAGE_MARKER: Rous_9780385345590_epub_206_r1.jpg]
+
+Soh ends the sequence with a canted High Hat Shot as Hyde hits the ground and rolls.
+
+David Balan’s Version
+
+[IMAGE_MARKER: Rous_9780385345590_epub_207_r1.jpg]
+
+In his establishing shot, David Balan uses isolation within the composition to draw our eye to the two constables. It’s also worth noting that he establishes his screen direction as right to left.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_208_r1.jpg]
+
+As the scream from off screen catches the constables’ attention, the camera pans up with their reaction. Notice that they turn and reverse their screen direction. The camera then reinforces this new direction in the pan.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_209_r1.jpg]
+
+Balan also chooses to place the camera in the building behind Hyde as he bursts through the window. This maintains the new screen direction and introduces Hyde into the scene.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_210_r1.jpg]
+
+Employing a High Hat Shot, the artist shows Hyde’s landing and emphasizes his superhuman abilities.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_211_r1.jpg]
+
+With another High Hat Shot, Hyde shoves a child and mother out of his way. These dynamic shots and the strong screen direction in this series of shots give a lot of visual speed to Hyde’s mad dash.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_212_r1.jpg]
+
+[IMAGE_MARKER: Rous_9780385345590_epub_213_r1.jpg]
+
+[IMAGE_MARKER: Rous_9780385345590_epub_214_r1.jpg]
+
+Balan stages the shot with Hyde at the rail a bit differently than Nicky Soh. Here Balan employs a straight-on shot with Hyde in the foreground. The artist makes liberal use of arrows to indicate motion in the screen as opposed to ghost images.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_215_r1.jpg]
+
+[IMAGE_MARKER: Rous_9780385345590_epub_216_r1.jpg]
+
+A high angle shot reveals the impossible distance from which Hyde has jumped.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_217_r1.jpg]
+
+Again, Balan moves the camera in a pan to follow the action of the two constables.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_218_r1.jpg]
+
+Closing with a Wide Shot and using numbered arrows to indicate the order of the various actions, the artist is able to let the action play out in front of a static camera.

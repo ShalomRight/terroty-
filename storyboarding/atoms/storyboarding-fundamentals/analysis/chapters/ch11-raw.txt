@@ -1,0 +1,503 @@
+=== CH11: Storyboarding Essentials ===
+
+Storyboarding Essentials
+
+[IMAGE_MARKER: Rous_9780385345590_epub_053_r1.jpg]
+
+[IMAGE_MARKER: Rous_9780385345590_epub_054_r1.jpg]
+
+Rough or Polished Finish
+
+Storyboarding employs different facets of drawing, from rough sketches to polished illustrations. In order to determine the level of finish required for the job, the illustrator must understand the needs of the production, because certain drawing fundamentals greatly aid in visualizing various shots.
+
+Different areas of specialization require more experience in drawing and design. Animation and visual effects demand a strong understanding of movement and timing. Advertising promotes specific products, so an awareness of color is important here. Compare each area of specialization in the box below and note the concentrations within each category of storyboarding.
+
+Visualization Fundamentals
+
+ESSENTIAL
+
+• Understand composition.
+
+• Know perspective.
+
+• Eye level and camera height
+
+• Linear perspective and camera angle
+
+• Atmospheric perspective and focal length
+
+• Describe form with line.
+
+• Quickly communicate a figure’s action with simple gestures
+
+ANIMATION
+
+• Master anatomy and life drawing.
+
+• Know the principles of motion and exaggeration.
+
+• Understand how timing affects a character’s performance.
+
+ADVERTISING
+
+• Grasp color theory and rendering.
+
+• Understand graphic design and the relationship between text and images.
+
+VISUAL EFFECTS
+
+• Understand light, shadow, and the element of value.
+
+• Master composite shots (live action and effects elements combined).
+
+• Know the principles of motion and timing.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_055_r1.jpg]
+
+The level of finish or “polish” that a storyboard requires can vary from production to production, a loose storyboard may be all that’s required.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_056_r1.jpg]
+
+Other times a more fleshed-out illustration may be needed to establish a strong light source and to clarify details.
+
+Little Drawings, Big Ideas
+
+All storyboards start as small thumbnail sketches done in the correct aspect ratio. (For more on aspect ratios, see this page in the next chapter.) They should be handled loosely since composition and timing are primary concerns.
+
+A professional illustrator will produce multiple solutions for any shot before drawing larger, rendered storyboards. In some cases, it may not be necessary to move beyond the thumbnail stage. At this stage the selected thumbnail compositions are marked with their corresponding shot numbers. Some illustrators use a highlighter or a heavier outline frame sketched around their final choices in lieu of numbering them. Note the additional notations on the left-hand side of the thumbnails below; these are used to keep track of the shots that need to be finished that day.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_057_r1.jpg]
+
+Thumbnail sketches can be sufficient for the needs of the production; some extra care needs to be exercised to ensure legibility.
+
+Editorial Storyboards
+
+For editorial storyboards, after the completion of thumbnails, the illustrator will block out the layout. This involves creating perspective guides and drawing the forms of the major elements in order to replicate and improve upon the compositions created in the thumbnails. This stage is normally done with a light drawing tool (such as a 2H or non-photo blue pencil), which allows for the gradual building of a drawing.
+
+Once the layout is complete, details are added and clarified using a darker drawing tool (such as a 4B pencil). This stage is part cleanup, part polish. For most live action productions, this completed stage serves the storyboard’s primary purpose: visualizing what the camera sees. It is not necessary to work the drawing past a developed sketch.
+
+An indication of lighting can be useful. While not always necessary, value enhances the mood and can help to thoroughly visualize the shot. Editorial storyboards are typically presented in gray scale and are quickly toned using markers or digital applications.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_058_r1.jpg]
+
+Note the perspective lines of this quick layout.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_059_r1.jpg]
+
+Note what the illustrator chose to emphasize in this penciled storyboard.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_060_r1.jpg]
+
+A loosely rendered gray scale storyboard allows for a quick read by the crew, and it reproduces well.
+
+Animation Storyboards
+
+An animation storyboard proceeds in a similar fashion: thumbnail sketches, followed by the initial layout. Since animation focuses on issues of storytelling told through timing and character development, animation storyboard artists will use the same background throughout the sequence. As such, the first drawings will be of that background only. This involves roughing in the perspective guides and lightly sketching any foreground elements.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_061_r1.jpg]
+
+Here, the illustrator has drawn in background and foreground elements that will be used in successive panels. The original drawing is far lighter than depicted here and was darkened in order to show some of the delicate lines.
+
+The drawing of the background is completed with a quick cleanup pass with a darker drawing tool. This pass does not need to tighten the drawing so much as to clarify it.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_062_r1.jpg]
+
+Note how the contour lines separate the foreground from the background in this illustration.
+
+At this point, the illustrator roughly blocks in the basic shapes of the character. The main goal at this stage is to frame the figure and then create a believable performance. Below, the illustrator has created an active character that lives and moves comfortably within the panel.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_063_r1.jpg]
+
+The start point of the performance is drawn in.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_064_r1.jpg]
+
+The windup, or anticipation, occurs; this is when a character in animation moves first in the opposite direction of the intended action.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_065_r1.jpg]
+
+The character leaps into action; the windup emphasizes and exaggerates this movement.
+
+These drawings are clarified and combined with the background to create the final sequence. This compositing may be done using a practical cut and paste, or it may be accomplished using digital applications.
+
+An illustrator will always confirm the needs of the production before proceeding to a rendered finish, in order to maximize productivity.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_066_r1.jpg]
+
+Combining figure and scene creates key frames. Now the character’s performance and the background art can come together to finish the storyboard for this particular scene.
+
+Presentation Boards
+
+Comp, or presentation, boards for advertising are among the most illustrative storyboards produced. After all, the client anticipates accurate renderings of a specific product. With high expectations and short deadlines, illustrators often rely on stock photos in order to save time. The artist should consider leaving room in the illustration for graphic elements, such as logos.
+
+As always, the layout references the initial thumbnail sketch and is drawn lightly. Details are added as contour lines are darkened. The art is then scanned in and cleaned up digitally. Tones and photographic elements are introduced at this stage as well.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_067_r1.jpg]
+
+With a clear idea in mind, the artist quickly roughs out the composition in a thumbnail sketch.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_068_r1.jpg]
+
+Again the perspective lines are placed first in this lightly rendered illustration.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_069_r1.jpg]
+
+Here the illustrator tightens up the drawing and prepares it for rendering.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_070_r1.jpg]
+
+Notice the composite of drawing and photography in this illustration.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_071_r1.jpg]
+
+The provision and inclusion of a high-quality logo create a stronger visual impact, and it is common in comp boards.
+
+Previz Storyboards
+
+Previz storyboards combine elements of live action (framing height, camera angle, and focal length) with elements of animation (motion and timing).
+
+The example on these two pages shows a blasted landscape. Without warning, a mechanical monster bursts through the earth’s crust! To accomplish this visual effects sequence, the artist draws two separate sketches that are eventually combined into one action-packed illustration. Because so much of previz involves motion and timing, both images (the background and the final composited image) must be considered together as a sequence; it is the combination of action and reaction that tells the story.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_072_r1.jpg]
+
+[IMAGE_MARKER: Rous_9780385345590_epub_073_r1.jpg]
+
+The artist blocks out the background with expressive strokes of a pencil. The artist roughs in the mechanical beast and includes a strong directional arrow.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_074_r1.jpg]
+
+Using a Sharpie marker, the artist blocks in spot blacks for the background
+
+[IMAGE_MARKER: Rous_9780385345590_epub_075_r1.jpg]
+
+… and again for the mechanized monster. (Note how the arrow frames the machine.)
+
+[IMAGE_MARKER: Rous_9780385345590_epub_076_r1.jpg]
+
+Early planning of lighting is important in preparing special effects sequences. Here we see how mood and atmosphere are created by the artist with a few quick passes of a gray scale marker or two. In this final pairing, you can see live action and visual effects elements combined into one illustration.
+
+The Right Tool for the Job
+
+While this chapter does not offer instruction on the basics of drawing (there are many excellent texts out there for that purpose), it does provide an idea of acceptable levels of rendering for each of the four main categories of storyboarding.
+
+A good illustrator always renders each storyboard clearly and cleanly, with a mind on reproductive quality; storyboards should survive a trip or two through a photocopier or printer. With that in mind, mediums vary from job to job. Even though a growing number of storyboard artists rely on a variety of digital programs, most storyboards are created using pencils, pens, and markers.
+
+There are reasons for this. First and foremost is the need for speed. Storyboarding is collaborative in nature. In a matter of minutes—with little more than a stack of paper and a Sharpie—a talented drafter can crank out a handful of boards in the company of colleagues and investors. Mobility and portability are other considerations. Many storyboard artists work on set with the director or cinematographer. By the way, “on set” could be anywhere from a high-tech soundstage to a desolate desert; a stable power supply for digital media is not always assured. Affordability and convenience are also important considerations. Paper, pencils, and markers can all be purchased at a local drugstore for a few dollars—and you never have to upgrade!
+
+Three popular mediums—pencils, Sharpies, and gray scale markers—all have features of speed, portability, and affordability in common, yet they have different strong suits and limitations. In the end, it comes down to personal preferences based on the artist’s approach to technique and style.
+
+Some artists take great comfort in the versatility and value range of the unassuming pencil. They love the subtlety and control afforded by this centuries-old implement. Other artists find that the pencil provides too much flexibility and too many editing options; they fuss and obsess over making the drawing “perfect.” Artists with such a mindset will create beautifully polished and fully rendered works, but they will also find themselves struggling to make their deadlines.
+
+Artists who are confident and expressive tend to gravitate toward markers and pens. They love mark-making, and they rely on a keen compositional sensibility that allows them to make bold decisions. They also appreciate never having to break their stride by having to stop to sharpen their pencils.
+
+The strong suits and limitations of these popular drawing mediums—pencils and markers—will be reviewed on the following pages, along with step-by-step illustrations that will help the reader understand the process of building a drawing using a given medium.
+
+Tip
+
+The level of polish often depends on where the screenplay is in the pipeline. A producer seeking a green light on a spec script may need tightly rendered boards to help sell the concept to investors, while a director with a shooting script needs to crank out the boards as fast as possible in order to meet impossible deadlines.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_077_r1.jpg]
+
+The simplest of drawing tools are used to create the most dynamic storyboards.
+
+The Humble Pencil
+
+Pencils have been around for centuries. In their most basic form, a mixture of graphite and clay (the “lead” of the pencil) is rolled into slender rods and sandwiched between two half-cylinders of wood. The hardness rating, which uses a number (2, 3, 4, 5, 6, 7, 8) and letter (H, F, B) system, goes from 8H to HB to 8B, depending on the ratio of clay to graphite. Pencils with more clay than graphite are considered “soft” and start with a rating of HB. Many storyboard artists rely on the trusty 4B pencil for most of their toning needs. Pencils with more graphite than clay are considered “hard” and run from HB to 8H. Many artists use a 2H pencil for lightly blocking out perspective lines.
+
+Pencil Pros
+
+• Remarkably versatile
+
+• Incredibly affordable
+
+• Available in a wide range of values
+
+• Easily correctable with the help of an eraser
+
+Pencil Cons
+
+• Require the use of extra tools, such as sharpeners and erasers
+
+• Require constant sharpening
+
+• Produce lighter or darker values, depending on type
+
+• Smudge easily, reducing reproductive quality
+
+[IMAGE_MARKER: Rous_9780385345590_epub_078_r1.jpg]
+
+[IMAGE_MARKER: Rous_9780385345590_epub_079_r1.jpg]
+
+The artist begins by blocking out the scene with an H-series pencil, which allows the building of basic forms in perspective. Because the H-series pencil is extremely light, mistakes are easily erased and corrected.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_080_r1.jpg]
+
+With a B-series pencil, the artist builds value. This stage allows the creation of a sense of light and shadow play in the film shot. This is important, as value contrast can be used to guide the eye in a composition.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_081_r1.jpg]
+
+The artist cleans up the drawing by redefining lines with a soft pencil. This final step of cleanup is important, because the reproduction quality of the boards is very important. These final lines ensure that the art will photocopy clearly.
+
+The Simple Sharpie
+
+In 1964, just over a century after its founding, the Sanford Ink Company tapped into the growing popularity of the marker and introduced the Sharpie fine point—the first pen-style permanent marker. This quick-drying and nontoxic marker writes on just about anything. Twenty-five years later, Sanford introduced the Sharpie ultrafine point—the first marker to actually handle like a pen.
+
+Sharpies create rich, black lines and are perfect for blocking out spot blacks. A talented illustrator can instantly communicate bold ideas with a few simple strokes. And the marker’s durability makes it an excellent choice for work in the field.
+
+Sharpie Pros
+
+• Durable
+
+• Affordable
+
+• Incredibly fast to draw with
+
+• Versatile in terms of the line weights they produce, which is true even of the basic Sharpie fine-point pens
+
+• Able to produce outstandingly reproducible copy
+
+Sharpie Cons
+
+• Have limited value range
+
+• Can bleed through inferior papers
+
+• Are virtually impossible to correct
+
+• Have a strong odor, despite their nontoxic classification
+
+[IMAGE_MARKER: Rous_9780385345590_epub_082_r1.jpg]
+
+TWIN TIP
+
+[IMAGE_MARKER: Rous_9780385345590_epub_083_r1.jpg]
+
+RETRACTABLE FINE POINT
+
+[IMAGE_MARKER: Rous_9780385345590_epub_084_r1.jpg]
+
+ULTRAFINE POINT
+
+[IMAGE_MARKER: Rous_9780385345590_epub_085_r1.jpg]
+
+CHISEL TIP
+
+[IMAGE_MARKER: Rous_9780385345590_epub_086_r1.jpg]
+
+FINE POINT
+
+[IMAGE_MARKER: Rous_9780385345590_epub_087_r1.jpg]
+
+To begin blocking out the scene, the artist uses a Sharpie ultrafine point. The Sharpie is less forgiving than an H-series pencil, but it can speed up a confident artist because less refinement of the image is necessary.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_088_r1.jpg]
+
+At this point, finer details are added in with a Sharpie fine point, defining and redefining lines. The storyboard becomes easily read and communicates the basic information of the shot.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_089_r1.jpg]
+
+For strong contrast, the artist blocks out spot blacks, which allows the artist to use value contrast and the play of light to lead the eye in the composition.
+
+Going Gray
+
+A number of manufacturers produce high-quality gray scale markers. As far as brand selection, it’s really a matter of personal preference, since almost all markers come in sets of twelve. But here’s a dirty little secret: you don’t have to buy the twelve-pack to get outstanding results. First of all, most sets come with three—yes, three—black markers, plus other markers ranging in value from 10 to 90 percent gray. An experienced illustrator will tell you that you will never burn through that many black markers; others prefer the richness of the Sharpie anyway. As a result, some illustrators recommend buying “every other” marker in the set. For example, they may double up on the lighter 20 percent gray markers (as they tend to burn out faster) and then add 40, 60, and even 80 percent gray markers to boost value and push contrast.
+
+Gray scale markers come in different “temperatures,” so to speak, but they are generally considered “warm” or “cool.” Choosing one over the other is a matter of personal preference—with one caveat: once an illustrator chooses a particular tone of gray scale marker, that choice is more or less locked in.
+
+Browse the local art supply store and see which gray scale markers are kept in stock; decide whether you can quickly replace any given value in that gray scale temperature range. For example, if the shop carries rows of cool gray but only a few handfuls of warm gray, go with cool. No one likes to come up empty-handed when facing a looming deadline!
+
+Gray Scale Marker Pros
+
+• Are available in a full value range
+
+• Can produce copy with excellent reproducibility
+
+• Allow broad coverage, enabling the illustrator to quickly block out basic shapes
+
+Gray Scale Marker Cons
+
+• Are moderately expensive
+
+• Are sometimes limited in availability
+
+• Require frequent replacement, especially when using lighter-value markers (30 percent gray and below)
+
+• Work best (and last longer) on smooth surfaces, such as bristol board
+
+• Might necessitate intermediate drawing ability along with a strong understanding of value because of the need to constantly shift between different markers
+
+[IMAGE_MARKER: Rous_9780385345590_epub_090_r1.jpg]
+
+[IMAGE_MARKER: Rous_9780385345590_epub_091_r1.jpg]
+
+With the fine point of a 10 percent gray marker, the artist blocks out the scene. The 10 percent cool gray is so light that it won’t even photocopy, so the artist is free to make errors and draw quickly with confidence.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_092_r1.jpg]
+
+The artist then begins building value. The markers allow the artist to build several mid-tone and shadow values that will reproduce well on a photocopier.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_093_r1.jpg]
+
+Then with a black, fine point marker, the artist defines lines and contours. These lines hold the final art together and create clarity and legibility for the storyboard.
+
+Compositing
+
+When meeting tight deadlines, a good storyboard artist knows how to take shortcuts without cutting corners. In this example, the artist used value to emphasize mood and lighting and chose gray scale markers for speed.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_094_r1.jpg]
+
+The artist blocks out the double doors with a few quick passes of the marker. Drawing this image separately gives the artist freedom of movement when rendering the door.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_095_r1.jpg]
+
+Wanting to save even more time, the illustrator draws the imposing figure of the menacing thug on a separate plate, which will be combined with other elements.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_096_r1.jpg]
+
+Because the directional arrow is white, the illustrator saves even more time by drawing this image on another plate. It too will be combined with other elements.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_097_r1.jpg]
+
+The damsel is drawn on yet another plate. Having to carefully tone against the lighter edges of the figure bogs down the pace of the illustrator and could reduce the clarity of the image.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_098_r1.jpg]
+
+Here we see the damsel leaning against the door, believing she has escaped the madman. (Note the clean edges of the composited illustration.)
+
+[IMAGE_MARKER: Rous_9780385345590_epub_099_r1.jpg]
+
+In this intermediate step, we see the figure composited onto the shot—but the illustration does not tell the whole story to the director or cinematographer.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_100_r1.jpg]
+
+With the addition of the directional arrow, the cinematographer now understands that the thug quickly enters the frame. When considered along with the panel above, the crew understands that the damsel barely has a moment to breathe before her untimely demise.
+
+A Difference of Opinion
+
+Un-Deadwood
+
+In this installment of “A Difference of Opinion,” Sarah Kelly and Sam Reveley, both up-and-coming sequential artists, give their take on an excerpt from Un-Deadwood, aka “The Good, the Bad, and the Undead.”
+
+Sarah Kelly’s Version
+
+[IMAGE_MARKER: Rous_9780385345590_epub_101_r1.jpg]
+
+In her opening establishing shot, Sarah Kelly introduces the audience to the location as well as to a variety of hostile figures threatening a lone cowboy, while keeping the camera at a normal eye level.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_102_r1.jpg]
+
+The camera comes in for a Medium Close-Up.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_103_r1.jpg]
+
+This is followed by an Extreme Close-Up as our hero gunslinger raises his eyes.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_104_r1.jpg]
+
+This Extreme Up Shot sets up an ominous mood not only with its subject but with its canted angle.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_105_r1.jpg]
+
+A low angle reveals that the menacing figures are closing in on the gunslinger.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_106_r1.jpg]
+
+And then an Up Shot reveals that these are the undead, as our hero draws his sidearm in the foreground and begins to dispatch these monsters.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_107_r1.jpg]
+
+A canted High Hat Shot pushes the action on a strong diagonal and heightens the suspense.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_108_r1.jpg]
+
+Note the use of perspective and the foreground to literally point to the last fiend standing.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_109_r1.jpg]
+
+Screen direction is maintained despite the use of a reverse angle.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_110_r1.jpg]
+
+Returning to the Medium Close-Up that revealed our hero brings a nice sense of closure to the scene.
+
+Sam Reveley’s Version
+
+[IMAGE_MARKER: Rous_9780385345590_epub_111_r1.jpg]
+
+Sam Reveley employs a high-angle Wide Shot to establish the location and characters in her establishing shot. While this approach may not build as much suspense, it shows the audience more of the space these characters occupy.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_112_r1.jpg]
+
+The camera comes in for a Medium Close-Up.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_113_r1.jpg]
+
+This is followed by an Extreme Close-Up on our hero gunslinger. Note the subtle performance difference in Reveley’s boards.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_114_r1.jpg]
+
+[IMAGE_MARKER: Rous_9780385345590_epub_115_r1.jpg]
+
+[IMAGE_MARKER: Rous_9780385345590_epub_116_r1.jpg]
+
+A classic variation of the Over-the-Shoulder Shot is used. The “Hip Shot” has long been a staple of cowboy films.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_117_r1.jpg]
+
+A clearly staged Medium Shot shows the gunslinger open up with his six-shooter.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_118_r1.jpg]
+
+As a canted shot helps to reinforce the chaos, bullets fly through the pack of zombies.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_119_r1.jpg]
+
+With the hands in the foreground as the gunslinger takes aim at the last fiend standing, the artist is clearly indicating a POV Shot.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_120_r1.jpg]
+
+Reveley places the camera low and lets the action play out as a bullet hits the final zombie and she crashes back toward the camera’s position.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_121_r1.jpg]
+
+With the final Medium Close-Up, the artist chooses to play the character with more bravado as he blows the smoke from his pistol.
+
+Interview: Keith Ingham, Storyboard Artist and Animator
+
+[IMAGE_MARKER: Rous_9780385345590_epub_122_r1.jpg]
+
+Keith Ingham has worked as a credited storyboard artist for Don Bluth Entertainment, Teleproductions Gaumont, and Nitrogen Studios. He has also directed animated features for Bardel Animation, Sextant Entertainment, and Walt Disney Television Animation Canada. The award-winning animator has taught at Savannah College of Art and Design (SCAD) since 2009.
+
+David Harland Rousseau caught up with Ingham as he was prepping for courses he was teaching at SCAD Atlanta.
+
+DHR: Keith, you’ve been working in animation since the 1970s. You must have seen some dynamic changes.
+
+KI: Indeed. Technology has changed considerably. Paper and pencils have given way to Cintiqs and software. Delivery of a finished board has gone from FedExing pounds of paper to uploading digital files to an FTP site. But apart from new tools and procedures, the actual craft of first visualizing action and content as a drawing has changed little. The concepts of staging a sequence, framing a shot, posing, and composing remain the same.
+
+The artist must be able to not only communicate the script but also do it in a compelling, engaging, and entertaining way.
+
+DHR: I noticed from your filmography that you started as an animator, transitioned to storyboarding, and then became a director. Would you say this is a common path for those interested in storyboarding for animation?
+
+KI: More or less, yes. I can speak for only my own process and developmental path, but doing all those other jobs helped immensely in understanding how to be better at boarding. A board artist is, in a way, a director. A storyboard artist is the first to visualize the story. Getting feedback and revisions on your storyboard from a director can really help you as an artist to understand the overview of the storytelling process and what is needed to accurately depict character, mood, and style.
+
+DHR: Is there a place in animation for those who only want to storyboard? Or should artists and illustrators gain experience as animators?
+
+KI: Great question. Yes, there is a place in animation for those who only want to storyboard, but I would add that the wider the range of experiences one has in the animation process, whatever the medium, be it 2D or computer graphics (CG), will contribute directly to being a better board artist. For example, having been an animator helped me to know how to effectively pose characters. Doing layouts helped me understand how shots were to be executed in production, and this would be reflected in the way the shot was depicted in the storyboard. Being an effects animator gave me a much deeper understanding of the camera and photographic techniques.
+
+DHR: You’ve worked on challenging animated TV series, such as Beetlejuice (1989) and The Neverending Story (1995–1996). Share your thoughts on storyboarding for television.
+
+KI: I get very jazzed about the creation of a moment on the page, and subsequently the screen. Each process, be it for a TV series, an ad, or a feature film, has its own challenges, demands, rewards, and joys. Boarding for television is always very driven by schedule and a specific amount of time to get a show visualized and working. It is a very demanding process, and different productions have different delivery needs. The show you might be storyboarding is one of many and is scheduled to be in full production at a certain time, so it is imperative to respect the schedule. A well-posed-out, 22-minute board, depending on how much action is in the story, can be anywhere from 350 to 400 shots. Consider that there is more than one pose or panel for each shot, and you can appreciate how many drawings and panels are involved.
+
+DHR: Tell me about working with Don Bluth. [Don Bluth is a prominent figure in animation, having started his career with Walt Disney Studios in the 1950s. He began as an “in-betweener” and went on to be an animator, producer, director, and studio owner. Bluth has directed a number of highly successful animated features and is still active in the animation and gaming industries.]
+
+KI: Working with Don was very illuminating for me. His enthusiasm for the craft of animation and his ideas were infectious. Before Don allowed any storyboarding of action, he asked that the artist design the set in which the action was to take place. This was not as easy as it sounds. I had to come up with one that would service the story and provide opportunities for entertainment. Don knew that a better telling of the story would evolve from a better understanding of the world in which the story took place.
+
+Don also wanted the artist to be thoroughly engaged in the creative process. If you did not get his full attention in the first few moments of your storyboard pitch, then he was gone, much like the audience would be if such storytelling made it to the screen.
+
+DHR: Over time, you worked your way to becoming an associate director for Walt Disney Television Animation Canada. This was no small feat. Was this always a goal of yours?
+
+KI: No, not really. When I was a kid, I wanted to work for Disney because I liked their movies so much, but I really didn’t understand what was involved. I found myself working at Disney Canada because of the culmination of my experiences at other studios.
+
+DHR: If you had to break it down, what was the one thing you learned from your experience as a storyboard artist?
+
+KI: Hmm … more than one. Always think about what you are doing. Don’t distract yourself during the initial creative aspects of making the board. There is a great deal to think about. Getting started is hard, but waste no time because it’ll go by really fast. Listen carefully to what is being asked of you by an employer, a director, or a production manager. You will not be able to coast through any board relying on formulaic approaches. Know that your work will be revised and don’t take that personally. Don’t fall in love with your work because it is going to change and grow, and you have to be open to that. Above all, have fun and enjoy what you’re doing, and it’ll show in your work.

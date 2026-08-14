@@ -1,0 +1,13 @@
+{
+  "id": "kling-prompt-guide",
+  "title": "Kling 3.0 Complete Prompt Reference",
+  "tier": "references",
+  "domain": "prompt-engineering",
+  "status": "active",
+  "endpoint": "https://rendr-mcp-app-dis5.vercel.app/mcp",
+  "tool_binding": "rendr_generate_video",
+  "agents": [
+    "Agent 7 (Cinematic Director)"
+  ],
+  "description": "5-layer formula, camera movements, physical interactions, and Mode 1/2/3 parameters."
+}

@@ -1,0 +1,13 @@
+{
+  "id": "mcsla-assembler",
+  "title": "MCSLA Prompt Assembler",
+  "tier": "atoms",
+  "domain": "image-generation",
+  "status": "active",
+  "endpoint": "https://rendr-mcp-app-dis5.vercel.app/mcp",
+  "tool_binding": "rendr_assemble_mcsla_prompt",
+  "agents": [
+    "Agent 4 (Creative Director)"
+  ],
+  "description": "Assembles Model, Camera, Subject, Look, Action (MCSLA) 80+ word dense cinematic prompts."
+}

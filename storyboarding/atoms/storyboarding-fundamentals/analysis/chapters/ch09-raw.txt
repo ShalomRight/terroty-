@@ -1,0 +1,67 @@
+=== CH09: Storyboarding Essentials ===
+
+Storyboarding Essentials
+
+[IMAGE_MARKER: Rous_9780385345590_epub_005_r1.jpg]
+
+[IMAGE_MARKER: Rous_9780385345590_epub_006_r1.jpg]
+
+The Types of Storyboards
+
+Storyboards are powerful planning tools that can be used in a variety of disciplines, with the lion’s share of the work being dedicated to filmed visual narratives such as live action productions and animation. Storyboards are also used for advertising and visual effects, and their use has expanded into the fields of interactive design, game development, and even theme park attractions.
+
+Editorial, or Shooting (Live Action)
+
+Editorial storyboards, or shooting boards, for live action production are mainly concerned with the camera’s position, angle, and movement. They are typically used for complex sequences, action scenes, and stunt choreography. In this traditional sense, they are a cinematographer’s companion.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_007_r1.jpg]
+
+Editorial Storyboard: This aerial shot captures the magnitude of Confederate soldiers evacuating from the city of Savannah in December 1864.
+
+The Origins of Storyboarding
+
+Storyboarding’s origins are in animation. At the dawn of the industry, animators would create story sketches for their short films. Rather than draft a formal script, these sketches served as effective visual shorthand used to preplan the cartoons. By the mid-1930s, animation studios were employing a system of pinning drawings on boards in the studio during production meetings. The combination of their practical purpose (which was to tell a story) and the method of their presentation (which was to pin the drawings to display boards) gave us the term story board. Somewhere along the way, the two words became one.
+
+Animation
+
+Animation places great demands on the storyboard artist. Beyond the camera’s position and angle, animation storyboards are concerned with timing and layout relative to developing the story and performance. As a result, it is necessary to draw out multiple storyboards for a single shot, which greatly increases the required number of panels.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_008_r1.jpg]
+
+Animation Storyboards: This series of storyboards has been executed to visualize one shot, or scene as it is called in animation, of a small character trying to reach some dangling fruit.
+
+Comp, or Presentation (Advertising)
+
+Comp, or presentation, boards tend to be more colorful and illustrative, for advertising is concerned with the selling of a concept. The main purpose of these storyboards is to highlight the key moments of a televised commercial campaign in order to demonstrate how the features and benefits of a particular product or service will be pitched to the consumer. Graphics, logos, and text are often used in conjunction with the design of the commercial as part of the overall presentation. As a general rule, comp boards do not serve as blueprints for the filming of 30-second spots; instead, shooting boards are used for such purposes.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_009_r1.jpg]
+
+Comp, or Presentation, Board: This “beauty shot” of a fictitious hybrid roadster is an example of how drawing, photography, and graphic elements, such as logos, can be combined to help sell a product or idea.
+
+Previsualization (CGI)
+
+Previsualization storyboards, also known as previz boards—a hybrid of live action shooting boards and animation storyboards—have emerged in response to the continued development of increasingly complex computer-generated imagery (CGI). Previz boards concern themselves with camera placement as their primary focus while incorporating performance, motion, and timing elements. As with animation, this often requires multiple drawings for a single shot. Certain shots require a composite of live action and visual effects elements, which require a strong understanding of lighting. This adds to the complexity of these specialized boards.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_010_r1.jpg]
+
+Previsualization Storyboards: Since computer-generated imagery lives and operates in a world between shooting and animation, these two boards both show a single shot. The arrow in the board on the bottom is used to emphasize and show that the robot has risen up from the ground.
+
+A Visual Road Map
+
+Storyboards have become increasingly complex since the early story sketches created by the pioneers of animation, but their fundamental purpose has not changed. These formatted drawings are used for the planning of a visual narrative.
+
+Collaborative in nature, storyboards rely on the words of the screenwriter, the vision of the director, the world created by the production designer, and, of course, the images drawn by the illustrator. These images are then reproduced, organized, and distributed to members of the production crew who use them as a visual road map of sorts.
+
+When properly organized, storyboards become effective tools for assistant directors and producers. They provide clarity when setting the shooting schedule or planning a budget. Of course, storyboards can also be of great help to prop masters, wranglers, production designers, and script supervisors.
+
+Regardless of genre or discipline, storyboards share a language that reflects the jargon and terminology employed by industries born out of filmed visual narrative. They connect written word to final cut; they concern themselves with what the camera “sees” (framing height, camera angle, and movement); they use standard and recognized formats (aspect ratios); and they even employ similar organizational systems (numbering). While the cinematographer relies on instinct and experience, a good storyboard artist will develop a strong understanding of camera angles and framing heights to help the director achieve his or her vision.
+
+Sometimes, it’s just as important to remember what storyboarding is not. Even though graphic novels have made the leap to the silver screen, storyboards are not comic books; though they are illustrated, they are not meant to tell stories; though they frame an image, they can never replace the skilled eye of a cinematographer; though they are carefully conceived and composed, they can never be a substitute for the director’s vision; though they are polished and presented, they are only a beginning, not an end.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_011_r1.jpg]
+
+Student Storyboards: In these examples, students were asked to analyze a sequence from a film. The completed images were then posted on a board for critique and review.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_012_r1.jpg]
+
+Cast and Crew Shooting on Location for Abraham Lincoln vs. Zombies: The horror film, produced by Four Score Films, LLC, and distributed by the Asylum, was shot on location throughout Savannah in 2012. For dramatic effect, the cinematographer chose to capture from a high angle the movement of the returning heroes. (For more on framing heights and angles, please see this page.)

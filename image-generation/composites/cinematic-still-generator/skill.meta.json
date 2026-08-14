@@ -1,0 +1,13 @@
+{
+  "id": "cinematic-still-generator",
+  "title": "Cinematic Still Generator",
+  "tier": "composites",
+  "domain": "image-generation",
+  "status": "active",
+  "endpoint": "https://rendr-mcp-app-dis5.vercel.app/mcp",
+  "tool_binding": "rendr_generate_image",
+  "agents": [
+    "Agent 5 (Visual Production)"
+  ],
+  "description": "Produces film stills with 35mm anamorphic characteristics, motivated lighting, and color grading."
+}

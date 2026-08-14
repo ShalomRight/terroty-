@@ -1,0 +1,14 @@
+{
+  "id": "plot-and-structure",
+  "title": "Plot and Narrative Structure",
+  "tier": "references",
+  "domain": "storyboarding",
+  "status": "active",
+  "endpoint": "https://rendr-mcp-app-dis5.vercel.app/mcp",
+  "tool_binding": "rendr_generate_brand_script",
+  "agents": [
+    "Agent 2",
+    "Agent 6"
+  ],
+  "description": "Three-act dramatic structure, inciting incidents, midpoint turns, and resolutions."
+}

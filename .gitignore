@@ -1,0 +1,16 @@
+# OS & Temp
+.DS_Store
+Thumbs.db
+*.tmp
+*.temp
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+
+# Archives
+*.zip
+*.tar.gz

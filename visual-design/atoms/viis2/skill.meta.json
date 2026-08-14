@@ -1,0 +1,13 @@
+{
+  "id": "viis2",
+  "title": "Visual Identity Intelligence System v2 (VIIS2)",
+  "tier": "atoms",
+  "domain": "visual-design",
+  "status": "active",
+  "endpoint": "https://rendr-mcp-app-dis5.vercel.app/mcp",
+  "tool_binding": "rendr_save_brand_data",
+  "agents": [
+    "Agent 4 (Creative Director)"
+  ],
+  "description": "Audits brand visuals across 12 dimensions: palette ratios, typography scale, iconography, elevation."
+}

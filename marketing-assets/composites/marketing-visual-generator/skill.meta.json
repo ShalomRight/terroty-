@@ -1,0 +1,14 @@
+{
+  "id": "marketing-visual-generator",
+  "title": "Marketing Studio Ad Generator (8 Modes)",
+  "tier": "composites",
+  "domain": "marketing-assets",
+  "status": "active",
+  "endpoint": "https://rendr-mcp-app-dis5.vercel.app/mcp",
+  "tool_binding": "rendr_generate_image",
+  "agents": [
+    "Agent 4",
+    "Agent 5"
+  ],
+  "description": "Generates UGC unboxing, tutorial, product review, and TV spot visuals with presenter avatar binding."
+}

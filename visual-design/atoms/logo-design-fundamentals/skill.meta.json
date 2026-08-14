@@ -1,0 +1,13 @@
+{
+  "id": "logo-design-fundamentals",
+  "title": "Logo Design Fundamentals",
+  "tier": "atoms",
+  "domain": "visual-design",
+  "status": "active",
+  "endpoint": "https://rendr-mcp-app-dis5.vercel.app/mcp",
+  "tool_binding": "rendr_generate_image",
+  "agents": [
+    "Agent 4 (Creative Director)"
+  ],
+  "description": "Logo mark classification, proportion systems (Golden Ratio, Rule of Thirds), negative space, scalability."
+}

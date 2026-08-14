@@ -1,0 +1,1674 @@
+=== CH07: Editing Terms, Topics, and Techniques (Pages 210–256) ===
+
+--- Page 210 ---
+Chapter Six – Quiz Yourself
+Chapter Six  |  Video Transitions and Edit Categories  193
+3.	 What is the key component required of footage for you to create a “punch-in”/
+“cut-in”/“axial edit?”
+4.	 What are head and tail “handles” and when might you need to access them?
+5.	 The moving visual elements found onscreen during the tail of outgoing Shot A 
+result in something closer to camera blocking the entire image. This allows for a 
+cut or wipe to a new shot composition (moving or static) at the head of Shot B. 
+What two-word term does this scenario describe?
+6.	 What kind of edit unites two matching shapes or compositions from two differ­
+ent shots across the transition?
+7.	 What kind of edit places two unrelated images in sequence, but generates an 
+implied meaning or new thought in the mind of the viewer based on this shot 
+juxtaposition?
+8.	 In video-editing jargon, what is a “beat?”
+9.	 You have joined the head of Clip B to the tail of Clip A as part of a montage 
+sequence in your assembly edit timeline. As a straight cut, everything looks 
+great, but when you add a one-second dissolve centered on the cut, you 
+suddenly see a few blip frames of the camera slate on screen. Why might this 
+be happening and how might you be able to fix it?
+10.	 What is a “flashback” and how might you creatively transition into and out from 
+that show segment?
+
+
+--- Page 211 ---
+
+
+--- Page 212 ---
+DOI: 10.4324/9781003257349-7
+Chapter Seven
+Editing Terms, Topics, and Techniques
+•	 Timecode
+•	 Montage
+•	 Parallel Editing
+•	 Multi-Camera Editing
+•	 Composite Editing
+•	 Titles and Graphics
+•	 Rendering
+•	 Green Screen Chromakey
+•	 Video Resolution
+•	 Sound Editing
+•	 Color Correction/Color Grading
+•	 Importing Still Images
+•	 Digital Workflow
+•	 Technology versus Creativity
+These days, much is expected of a video editor. Depending on the job size, budget, and 
+purpose, many editors are tasked with performing more than just straight cuts. The 
+increased sophistication and capabilities of the editing software have, in some ways, 
+coerced the editor into expanding her or his skill set. Graphics creation, motion effects, 
+music selection, and audio mixing may all be part of the modern editor’s responsibilities. 
+This certainly holds true for the many solo-content-creators out in the world making 
+videos on their own for the mass audience found on social media and other streaming 
+web services like YouTube.
+Having covered many topics regarding shot type, shot quality, transition types, and edit 
+categories, you are in a good place to go out and start editing. No one source of infor­
+mation will be able to tell you everything about the art, craft, and job requirements of 
+video editing, but, by now, you should have a solid grasp of basic approaches to thinking 
+about how to handle general editorial decisions.
+We address a lot of the what, where, and why questions. Information on how to edit can 
+be found in many other sources. Each video-editing software application has its own 
+
+
+--- Page 213 ---
+196  Grammar of the Edit
+unique “engines,” media workflow, tool names and functions, etc. There are specific 
+classes you may take, online training and tutorials to work through, many books to read 
+with practice media, etc., to learn how to edit in those software titles. As this is an 
+introductory book on the core concepts, basic principles, and general practices behind 
+editorial decisions in motion media post-production, such precise technical information 
+is well beyond our scope.
+In this chapter, we will augment our list of topics by addressing some additional terms, 
+concepts, and techniques. Learning from a book is an excellent way to start wrapping 
+your brain around the editing process, but there is no replacement for on-the-job train­
+ing. The fun and satisfaction are to be found in the editing process itself, so get ready 
+to go to work.
+Editing Terms
+Timecode
+An emulsion film frame is a singular instance of a unique recorded image exposed 
+between the edge-long sprocket holes on the film strip. Emulsion film, being these long 
+strips of thin plastic coiled tightly on a reel, uses feet and frames to count lengths and/
+or durations and therefore time. The image frames are physical – and as traditionally 
+practiced, 24 of these little pictures will play on a projection screen in one second of 
+elapsed time. Even though emulsion film acquisition and exhibition has decreased dra­
+matically in recent years, we still refer to our video recordings as “footage.” Physical 
+videotape, having no perforations, uses a special track on the unbroken length of tape 
+inside the plastic cassette that counts time according to an electronic pulse that notes 
+the hours, minutes, seconds, and frames (appearing as HR:MN:SC:FR, where the exam­
+ple of the 1 hour and 37 second mark on a tape would read as 01:00:37:00). Digital 
+media files, recorded in modern cameras directly to a media drive or memory card, have 
+similar meta-data embedded inside the computer file that keeps track of a great deal 
+of information including the hours, minutes, seconds, and frames, but does so digitally 
+(Figure 7.1). This notation (HR:MN:SC:FR) is called timecode.
+The frame rate for a particular format is also involved in this counting scheme. Emulsion 
+film recording and projection has a standardized frame rate of 24 frames per second 
+(24fps). Old-school, 20th century standard-definition NTSC video in North America has 
+a frame rate of roughly 30fps (29.97) while European PAL video has a 25fps rate. So, for 
+archival PAL projects on your editing software, you would be able to watch 25 separate 
+
+
+--- Page 214 ---
+Editing Terms
+Chapter Seven  |  Editing Terms, Topics, and Techniques  197
+frames in one second, and for NTSC SD projects, you would be able to see 30. Of course, 
+these frames would go by your eye so quickly in one second that you really do not get to 
+distinguish one frame from another. You would have to step through one frame at a time 
+to see the 30 individual frames of that second of video.
+Standard-definition NTSC and PAL broadcasting is all but gone, and with the advent 
+of increasingly capable digital video cameras, additional frame rates are available for 
+video production (and playback). The old, interlaced fields of SD video frames were 
+briefly used in high definition as well with 1080i (or 30fps, 1080-line, interlaced) video. 
+Now, most cameras generate a progressively scanned stream of digital images, mean­
+ing that for each frame there is just one full image (just like emulsion film cameras 
+have done for more than 100 years). Without getting too technical, you may soon see 
+more commonly used progressively (p) scanned image frame rates such as 24p, 25p, 
+and 30p being phased out as newer high frame rates (HFR), such as 48p and 60p are 
+making headway in mainstream filmmaking. This means that editors will, increasingly, 
+need to pay extra attention to how their video source material was recorded/encoded 
+time-wise.
+Timecode (TC) is the counting scheme, or the clock, that video-editing software uses 
+to keep time for frame rate playback and for keeping sync. The picture information and 
+the audio information (when they come from the same associated media file or tape 
+source) will have the same matching TC – frame for frame. Depending on the recording 
+FIGURE 7.1  The counting scheme of video is known as timecode. Digital video source files, videotapes, and 
+edited sequences can each have unique time durations, but they share the same rate of time progression of 
+hours, minutes, seconds, and frames.
+
+
+[IMAGE_MARKER: images/fig_282_p214_79ab5cef.jpeg]
+
+
+--- Page 215 ---
+198  Grammar of the Edit
+camera and the medium (hard drive, memory card, or videotape), the TC data may be 
+set in different ways. Digital video recorders that generate media files typically begin 
+each unique file with 00:00:00:00 and count up to its individual duration. Digital audio 
+recorders, by default, do the same thing.
+Videotapes typically have a continuous TC across the entire tape (either pre-striped 
+or laid down as the camera records each frame). Unique shots start and stop along 
+the stream of continuous time. As such, you may encounter tape sources that have 
+unique tape names or numbering schemes (the first physical tape has 01-hour TC and 
+the second physical tape has 02-hour TC, or the first hour of shooting was assigned 
+01-hour TC by the production team and the second hour has 02-hour TC, etc). (Examples 
+– 01:00:00:00 and 02:00:00:00.)
+Video-editing software keeps track of all TC references and shows this data in the 
+bins and folders, in the playback windows, and in your sequence timeline. The project 
+settings often dictate the counting scheme for your TC on edited material and it is often 
+best if they match frame rates, although most software can now mix and play back 
+different frame rates in the same timeline; if not, they can certainly convert from one 
+frame rate to another.
+Montage
+The term “montage” has several meanings when used in relation to motion picture edit­
+ing. For the French, the word simply describes the act of assembling the film, which is 
+the job of the editor. For many involved in Soviet silent cinema of the 1920s, it emerged 
+as the montage theory of editing, which is a belief that two unrelated images can be 
+edited together to generate a new thought, idea, or emotion in the mind of the viewer. 
+An example of this concept edit was presented earlier in this book. A young couple 
+announcing their wedding engagement in Shot A is then followed by an image of a pris­
+oner with a ball and chain around his ankle in Shot B. A viewer might get the idea that 
+the filmmakers are equating marriage with a prison term.
+The more widely applied meaning of montage today refers to the montage sequence. 
+This involves a series of quick clips, usually accompanied by music, that show a con­
+densed version of actions, activities, or events over time. In a teen comedy, it could be 
+a series of shots showing the friends getting ready for the prom; in an action movie, it 
+could be a series of shots showing the elite fighting team going through tough training; 
+in a romance, it could be a series of quick clips showing a young couple going out on 
+multiple dates and falling more and more in love with one another. A montage sequence 
+
+
+--- Page 216 ---
+Editing Terms
+Chapter Seven  |  Editing Terms, Topics, and Techniques  199
+serves a very useful purpose by condensing important plot points and developments that 
+might otherwise unfold across a day, several weeks, or even years, into a shorter, more 
+manageable duration. The audience does not have to watch every aspect of these events 
+to understand their results. Think of it like a highlight reel of important plot events that, if 
+shown in their entirety, would take up way too much screen time (Figure 7.2).
+Parallel Editing
+Used primarily in fictional narrative filmmaking, parallel editing (also known as 
+cross-cutting) calls for a special construction where two plot lines of the story’s 
+action are intercut with one another. In other words, a portion of one plot line is shown, 
+then the sequence shifts over to showing the other plot line which, in the film world, is 
+supposed to be happening simultaneously. Then there would be a return to plot line one, 
+and then back to two, and so on.
+This technique proves especially effective during an action sequence – often a race 
+against time. The pace of the sequence may also get more “frantic” as the two sto­
+rylines unfold, building the suspense and getting closer to the dramatic climax. This can 
+be achieved by making the shots in the sequence increasingly shorter and shorter. The 
+frenetic energy of the cuts carries over to the audience, who are feeling the urgency of 
+this pacing as the two groups race against time and each other (Figure 7.3).
+ 
+ 
+FIGURE 7.2  Montage sequences typically show a series of quick shots that are related to a larger scene, 
+segment, or topic of a show or movie that condense time and provide a lot of visual information. They are often 
+accompanied by appropriate “mood” music. 
+
+
+[IMAGE_MARKER: images/fig_283_p216_88617a8f.jpeg]
+
+
+[IMAGE_MARKER: images/fig_284_p216_8d96b43b.jpeg]
+
+
+[IMAGE_MARKER: images/fig_285_p216_d9a14d44.jpeg]
+
+
+[IMAGE_MARKER: images/fig_286_p216_c862c9bf.jpeg]
+
+
+--- Page 217 ---
+200  Grammar of the Edit
+Multi-Camera Editing
+Most fictional narrative filmmaking is accomplished with just one camera. The shot 
+types described earlier in this book are typically composed, blocked, and lit for the one 
+camera that is used to record the coverage for that scene. It can take a significant time 
+to accomplish all of the shots needed to edit the scene for the movie. There is another 
+practice, however, where multiple cameras are used on set to shoot different angles 
+of the same action, getting differing shots of coverage while the actors perform the 
+ 
+ 
+ 
+FIGURE 7.3  We cross-cut back and forth between the actions of two separate characters as they progress 
+toward a common goal. This is an example of a type of parallel editing done within the same scene. (Photo 
+credits: Anthony Martel) 
+
+
+[IMAGE_MARKER: images/fig_287_p217_6658810a.jpeg]
+
+
+[IMAGE_MARKER: images/fig_288_p217_0aaab02a.jpeg]
+
+
+[IMAGE_MARKER: images/fig_289_p217_7f7139d9.jpeg]
+
+
+[IMAGE_MARKER: images/fig_290_p217_f6d1142e.jpeg]
+
+
+[IMAGE_MARKER: images/fig_291_p217_32d17d83.jpeg]
+
+
+[IMAGE_MARKER: images/fig_292_p217_11cc4872.jpeg]
+
+
+[IMAGE_MARKER: images/fig_293_p217_3b39f7df.jpeg]
+
+
+--- Page 218 ---
+Editing Terms
+Chapter Seven  |  Editing Terms, Topics, and Techniques  201
+action one time on one take. Camera 1 records one character’s close-up and Camera 2 
+records the other character’s close-up at the same time. Provided both performances 
+are good, the production may save time and money shooting coverage in this manner. 
+Using multiple cameras is very popular when recording studio-based situation comedies 
+for television, soap operas, reality programming, news, talk shows, sporting and com­
+petition programming, live theater, musical concerts and, with certain directors, very 
+“performance”-heavy scenes or stunt work in fictional narratives.
+The beauty of multi-camera editing is that all of your source footage for each take from 
+each camera matches. A cut at any point will have a corresponding matching frame 
+from another camera angle to cut to in perfect sync. Certainly, all action should be 
+seen from all coverage angles, but also the cameras may share identical timecode, so 
+at 00:24:17:00 (24 minutes, 17 seconds) a cut from one camera will have the next frame 
+of image and time match for all cameras recording the event. Most professional video-
+editing software has a built-in process for matching up camera source footage. As a 
+result, you have the option of cutting to any camera angle at any point in time, much 
+the same as a television studio director in the control room has the option of switch­
+ing from Camera 1 to Camera 3 to Camera 2, etc. (Figure 7.4). Because the audio was 
+FIGURE 7.4  Recording scenes with multiple cameras is common in TV studio production, but is also becoming 
+more prevalent in location shooting of other motion media genres. Wide shot and close-up shot coverage is 
+completed during a single performance.
+
+
+[IMAGE_MARKER: images/fig_294_p218_b9fe08a7.jpeg]
+
+
+--- Page 219 ---
+202  Grammar of the Edit
+also recorded as one unbroken track during the performance, all of the camera images 
+should match up perfectly while playing over the one sync source of audio.
+Composite Editing
+Think of composite editing as multi-layer editing where more than one image is seen on 
+screen at one time. This will necessitate the use of more than one video track in your 
+timeline and the use of visual effects or filters on the clips on the upper tracks. Your 
+video project, or sequence, will have a set frame size based on the image resolution of 
+the video format that you are editing (see later in this chapter for more details). Most 
+clips will have the same resolution or size, and if you stack one on top of the other, you 
+will only see the top video track because it will block your view of anything underneath 
+it. A visual effect or filter, such as a superimposition or a picture-in-picture (PIP), will be 
+needed to treat the upper track so that the lower track will at least be partially visible.
+Split-screen effects are created using this method. You could make two separate shots of 
+people talking over the telephone fit into one screen by compositing the two clips on Video 
+Track 1 (V1) and Video Track 2 (V2) of your timeline and applying some crop and reposition 
+effects to each. A PIP inset is done in a similar fashion, whereby you reduce and reposition 
+the video clip on V2 (Figure 7.5). This technique is used frequently on TV news broadcasts, 
+sports programming, game shows, and on many “how-to” YouTube videos.
+ 
+FIGURE 7.5  Composite edits are made out of multiple video layers. Examples show a split-screen phone con­
+versation, a picture-in-picture over a background video track, and a live-action/CGI composite. (Photo credit: 
+C – Stone Free, 2022, Rod Costner) 
+
+
+[IMAGE_MARKER: images/fig_295_p219_b2e7b476.jpeg]
+
+
+[IMAGE_MARKER: images/fig_296_p219_79ead2cd.jpeg]
+
+
+[IMAGE_MARKER: images/fig_297_p219_0fea1589.jpeg]
+
+
+--- Page 220 ---
+Editing Terms
+Chapter Seven  |  Editing Terms, Topics, and Techniques  203
+Each video track in use counts as another data stream that needs to be processed. 
+The more compositing of video tracks you do in your sequence, the more difficulty the 
+computer system will have playing back the multiple media files; this is especially true 
+for high-definition media. Most straightforward fictional narrative motion pictures will 
+not need very much composite editing, but any projects that could benefit from mul­
+tiple images or composited elements will need this approach. Music videos, YouTube 
+videos, commercials, and even corporate promotional and wedding videos may call on 
+split-screen effects, PIPs, or composited visual effects (VFX). A render (see later in 
+this chapter) may be required for the more complex stack of video clips to play back in 
+sync on your system. Otherwise, you may experience sluggish, stuttering playback or 
+dropped frames due to the number and complexity of video data bits to be processed 
+all at one time.
+Titles and Graphics
+Much like the composite editing of full-frame video clips mentioned above, titles and 
+graphics can be generated by your video-editing software and layered together with 
+video clips in your timeline. Typically, a title tool will allow you to type letter, number, 
+and certain symbol characters directly into the video playback monitor, open up a spe­
+cial title creation interface window within the project, or launch an entirely different 
+(and dedicated) title creation App. No matter how your particular software does it, you 
+will work within the title tool to make your video’s title, credits, inter-titles, lower-thirds, 
+or pop-up messages seen so often on YouTube videos.
+By default, most software will draw from the typefaces hosted by the computer’s oper­
+ating system. Activate the title tool, insert your cursor, and type the words, etc., where 
+you want them to appear within the video frame. By default, the tool will usually fill the 
+individual typeface letter and number characters with white pixels. This is called the fill 
+color and, typically, it can be changed to any color afterward. The tool will also allow 
+you to change the font (bold or italic, etc.), the size, the leading, the kerning, and 
+so forth. You may wish to add a border to the characters (sometimes called a stroke), 
+or a drop or cast shadow effect. The more basic your video-editing software is, the 
+more basic your controls over title creation will be. More elaborate options come with 
+more robust software versions – even including animations, 3D extrusions, and lighting 
+effects, etc.
+Graphics, in our case, refer to commonly generated visual shapes, like rectangles, cir­
+cles, ovals, triangles, and so forth. The graphics creation tool is most often embedded 
+
+
+--- Page 221 ---
+204  Grammar of the Edit
+within the titling tool interface. Many titles work better (or are more visible on the 
+screen) when they sit on top of a graphical element, which then all composite over a 
+background video clip in your sequence. For this reason, many editors generate titles 
+that also have layered graphical attributes. Again, fill colors, borders, shadows, and 
+opacity (transparency) levels may be altered to fit the “look” of your video project.
+Titles and graphics may be fully opaque, full-frame images, meaning you can see 
+nothing through them, or they may have their fill colors be opaque, but everything else 
+around them is transparent (keyed), which allows you to see the title on top of moving 
+video. For this option, you will have to place the title/graphic with transparency on 
+an upper video track while the active picture video clip sits on a lower track. Most 
+video-editing software allow titles/graphics to be trimmed, repositioned, effected, 
+and transitioned into and out from – just as though they were a regular video clip in 
+your timeline.
+Rendering
+Regardless of the video-editing software that you use, some video or audio elements 
+in the timeline will eventually need to be rendered during an editing session. Rendering 
+is the creation of new, simplified media files that are based on the merged result of 
+numerous affected clip references in your timeline. Rendering will allow the system 
+to play back complex effects or composites more easily. Typically, if you have created 
+a complicated visual effects composite of six 4K UHD media streams (V1 up to V6), 
+the system may have difficulty playing it in real time. The software is trying to heavily 
+manipulate each pixel of each frame of each layer in the composite all at the same time. 
+If you render the affected clips, the system creates a brand new, single, “merged” media 
+file that shows the result of all effects in the composite.
+These new and independent rendered media files do get referenced during playback 
+of your sequence, but they have not deleted or replaced the original clip references 
+that your system was struggling to play back. Those original clips still live in your bins. 
+Be aware that rendered clips are, in essence, “physical” data and they do fill up space 
+on your media drives. Also, if you make a change to any content in a rendered clip 
+or effect composite, it “unrenders” or reverts to the original complex media file refer­
+ences. Rendering times vary depending on the power of your computer system’s proces­
+sors and amount of RAM, the editing software’s rendering “engine,” the complexity of 
+manipulation by the effects, and the data complexity of the original source media. Don’t 
+be surprised if it takes a while.
+
+
+--- Page 222 ---
+Editing Terms
+Chapter Seven  |  Editing Terms, Topics, and Techniques  205
+Green Screen Chromakey
+When you watch a meteorologist deliver the weather report in front of a large radar 
+image showing swirling patterns of cloud movement, you are seeing the result of a 
+chromakey. You may be more familiar with the terms “green screen” or “blue screen.” 
+These names refer to the same process, whereby a certain color (chroma) is “keyed out” 
+or made invisible and removed from a video image. Post-production software is used 
+to select that color (most often green or blue) and turn it invisible while the remaining 
+pixel data in the image is untouched (Figure 7.6). This layer of “keyed” video becomes 
+the foreground element (the weather person clip on V2) or the top layer in a composite. 
+Then, some other video image (clouds on the radar clip on V1) is placed on the layer 
+below to become the visible background of the new composited video image.
+Although you could key out any color in your video clips, green and blue are most often 
+used because their range of hues are not normally present in the skin or hair of human 
+beings. Be advised that people with green or blue eyes will have their irises disappear 
+if a similar green or blue color of chroma-screen was used during production. Any 
+clothing of similar hue will also key out and disappear. Another type of key, known as 
+a luma-key, uses a low black video voltage (sometimes called “super black”) to make 
+this transparency. You may find this used on graphic elements where the super-black 
+pixels can be turned invisible by your editing software while “normal” video black 
+ 
+ 
+FIGURE 7.6  Most video-editing software applications have some form of chromakey effect. Here, a green 
+sheet was keyed out to create the composite of the puppet over the old photograph background layer. Chromakey 
+and alpha channel effects were used to place the man behind the wheel of this cartoon vehicle. 
+
+
+[IMAGE_MARKER: images/fig_298_p222_1427a619.jpeg]
+
+
+[IMAGE_MARKER: images/fig_299_p222_b5c9e256.jpeg]
+
+
+[IMAGE_MARKER: images/fig_300_p222_bc904d5d.jpeg]
+
+
+[IMAGE_MARKER: images/fig_301_p222_6e483739.jpeg]
+
+
+--- Page 223 ---
+206  Grammar of the Edit
+pixels remain unaffected. You could also create these still graphics with the use of an 
+alpha channel instead of creating super-black luma-keys. Chromakeys are a form of 
+multi-layer composite video effects, and, depending on the complexity, may require a 
+render also.
+Video Resolution
+A video image is made up of a grid of tiny boxes each filled with particular brightness 
+and color data. These tiny boxes are called pixels, which is shorthand for “picture 
+elements.” The more pixels of data you have in your image, the higher the resolution it 
+will have. A high resolution means a greater ability to show more precise detail. High-
+definition (HD) video, in today’s technology market, is a moderately high-resolution cap-
+ture and playback format for digital motion imaging on television and the web. The use 
+of 4K and 8K video are growing these numbers exponentially, and have become much 
+more common in both capture and playback devices.
+Video resolution is customarily represented by two numbers (#A × #B). The first number 
+describes the quantity of pixel units arranged horizontally in a single row across the 
+screen’s grid, left to right. The second number indicates the quantity of these rows 
+stacked up from the bottom of the screen to the top (i.e., pixels in a vertical column). 
+Full HDTV is represented by the resolution 1920 × 1080. This means that there are 1920 
+tiny pixel boxes arranged horizontally from the far left of the image to the far right of the 
+image in a single row and there are 1080 rows stacked up from the bottom of the frame 
+to the top (Table 7.1). Simple math tells us that a total of 2,073,600 pixels are used to 
+make up the entire image.
+In comparison, old-school standard-definition digital video has an image resolution 
+of 720 × 480 (North American NTSC-DV) and 720 × 576 (European PAL-DV), with an 
+overall pixel count that is just a small fraction of that for HDTV. As a quick technical 
+note, SD video uses rectangular, or non-square, pixels, while HD, graphics-editing 
+software, and computer monitors all use square pixels for the creation and display 
+of images.
+TABLE 7.1 The Aspect Ratio and Pixel Resolution of Video Formats
+Vertical HD
+HDTV
+Full HD
+UHD/4K
+4K Cinema
+ASPECT RATIO
+9:16
+16:9
+16:9
+16:9
+1.9:1
+PIXEL DIMENSIONS
+1080 × 1920
+1280 × 720
+1920 × 1080
+3840 × 2160
+4096 × 2160
+
+
+--- Page 224 ---
+Editing Topics
+Chapter Seven  |  Editing Terms, Topics, and Techniques  207
+Ultra-high-definition television (4K display) uses a screen resolution of 3840 × 2160 
+(approximately four times the amount of image data as Full HD). Today, 8K UHD-TVs are 
+readily available, and display significantly more pixel information. When will more ever 
+be enough?
+More pixels may mean more detail, but it also means more data per frame to be ana-
+lyzed, processed, and displayed by your video-editing computer system. Even a robust 
+system can handle only so much information in the processing pipeline (hard drives, 
+processor, RAM, graphics card), so editing with full-resolution video can slow things 
+down. Most editing software allows you the option to convert your original files to a 
+more compressed version. The pixel count will remain the same, but the amount of data 
+represented in each pixel “region” is filtered and averaged down so that the system 
+does not have to think as hard. For playback as streaming web videos, the compression 
+may also involve converting to a lower frame resolution, so that the final video media 
+file has a smaller overall size in megabytes. An accompanying loss of visual quality may 
+also be detected in the smaller video file.
+Editing Topics
+Sound Editing
+In Chapter Five, we discussed the teakettle whistle as a motivator for the edit. Beyond 
+being a source of motivation, the audio track is a powerful component within the story-
+telling architecture. It can help to underscore the surface reality of the scene. Consider 
+the following example from a headache relief medicine commercial. A woman is seen 
+sitting in a noisy business office in a wide shot. There is a cut to her in an medium 
+close-up (MCU). The audience would expect the noisy business office ambience to con-
+tinue to be heard under the new MCU of the woman. If they are not presented with that 
+continuity of audio, they could be pulled out of the viewing experience, wondering what 
+happened to the sounds. The cut would draw attention to itself in a negative way.
+What if the same scenario occurs, except that this time there is no office noise after the 
+cut, only dreamy, ethereal music is heard? This new audio information seems to match 
+the calm look on the woman’s face as the medicine takes effect. This peaceful music is 
+her internal soundtrack: It is representational. The audience is given new information 
+about the internal mental or emotional state of this woman. Within all of the office cra-
+ziness, the medicine is now helping her to stay calm and collected in a near-meditative 
+state. The editor has used sound to draw positive attention to the transition through 
+providing the audience, and the woman, with a break from the office noises (Figure 7.7).
+
+
+--- Page 225 ---
+208  Grammar of the Edit
+Sounds can also make statements that go against the visuals being presented to the 
+viewer. Consider the following example. You have an interior medium two-shot of a man 
+telling his friend that he is “going to hunt for a job.” The roar of a lion is heard on the 
+audio track and a picture transition takes us to a wide shot of a crowded, bustling city 
+street during commuter rush hour. Animal noises are mixed in the audio tracks along 
+with the busy street ambience. The character from the previous shot, the job hunter, is 
+now out in the wild on the hunt for a new job. If detected, the audience might normally 
+wonder about the animal sounds playing while watching a busy city street, but because 
+it follows the context of the job “hunt,” the otherwise out-of-context animal sounds 
+actually become story-enhancing sounds (Figure 7.8). They underscore the metaphorical 
+big-city “jungle” theme being explored in the story.
+ 
+FIGURE 7.7  The noisy office sounds that caused the woman’s headache drop away at the cut to the medium 
+close-up and mix into ethereal music. This changeover on the audio track reflects her inner peace after she’s 
+taken the medicine. 
+ 
+FIGURE 7.8  The lion’s roar bridges Shot A to Shot B, which continues the animal sound metaphor. The third 
+image shows what the clips of this sound bridge might look like in your sequence timeline. 
+
+
+[IMAGE_MARKER: images/fig_302_p225_30a4ca7b.jpeg]
+
+
+[IMAGE_MARKER: images/fig_303_p225_8c26dfab.jpeg]
+
+
+[IMAGE_MARKER: images/fig_304_p225_36975711.jpeg]
+
+
+[IMAGE_MARKER: images/fig_305_p225_581e8e23.jpeg]
+
+
+[IMAGE_MARKER: images/fig_306_p225_422d87f9.jpeg]
+
+
+--- Page 226 ---
+Editing Topics
+Chapter Seven  |  Editing Terms, Topics, and Techniques  209
+As with our train whistle example in Chapter Five, the lion’s roar from the sound metaphor 
+above presents another sound bridge. The roar takes us from one shot into another. In 
+these examples, the sound of the next shot is heard before the picture of the next shot. We 
+call this “sound leading picture.” The opposite holds true as well. You may have the sound 
+of Shot A carry on under the newly visible picture of Shot B. We call this picture leading 
+sound. Perhaps you have a wide shot of a man dropping a bowling ball on his foot. As he 
+yelps in surprise, you cut to an extreme long shot of treetops in the forest. As the sound of 
+his yelp continues under the new picture of treetops, flocks of birds fly up and away as if 
+startled into flight by the man’s cry carried so far across the countryside (Figure 7.9).
+The editing practice of having either picture or sound start early or end late is known as 
+creating a split edit, an L-cut, a J-cut, or lapping. Picture and sound tracks are really 
+separate media streams when they live inside your editing software. In most scenarios, 
+they will play in sync and be placed in the timeline together. It is easy to see how you 
+then might end and begin both picture and sound track(s) for two shots at the same 
+moment in time. This is called a straight cut or, less often, a butt-cut.
+Assembly edits, and maybe the rough cuts of your sequence, will most likely be all 
+straight cuts. As soon as you start to finesse the edits in the fine cut, you may find that 
+offsetting the cut point for the picture or the sound is advantageous, or sometimes 
+necessary, especially during dialogue editing. You are making split edits for creative 
+purposes. One track leads or follows the other (Figure 7.10). When done correctly, these 
+split edits can make your transitions either very engaging or very smooth for the audi­
+ence. When done incorrectly, they can put the brakes on pretty quickly.
+In dialogue scenes, a J-cut will also provide aural motivation for the picture track to cut 
+to the person speaking. Many believe that this practice emulates how we hear and see 
+in our real lives. Picture yourself having a conversation with a friend in a cafeteria. You 
+suddenly hear the voice of another friend who is coming to join you. You turn your head 
+ 
+FIGURE 7.9  The yelp of the man bridges across the edit and laps under the split picture track. 
+
+
+[IMAGE_MARKER: images/fig_307_p226_f7c2bb3d.jpeg]
+
+
+[IMAGE_MARKER: images/fig_308_p226_e7060e0c.jpeg]
+
+
+--- Page 227 ---
+210  Grammar of the Edit
+to see your other friend as she approaches the table where you are sitting. In this sce­
+nario, you hear your friend’s voice (she is “off screen”) before you see her approaching 
+(the “cut” to her medium long shot). Record these actions with a camera and edit them, 
+with the J-cut audio tracks, just like it happens in real life. Just prior to the cut we hear 
+new information, then after the cut we see new information.
+Color Correction/Color Grading
+A key component to the finishing phase of post-production, the color grading process 
+allows for an editor (or a special technician known as a colorist) to tweak the brightness, 
+contrast, and color of the final clips in the video sequence. The term “color correction” is 
+usually applied to making major changes in the exposure range, contrast levels, and/or 
+colors of an image that appear wrong on the screen or inappropriate for the story being 
+shown (brightening an underexposed clip, removing too much blue near the windows 
+on an interior shoot, or removing the green on a person’s face from the bounce light in 
+a midday, grassy exterior shoot). A color-neutral gray scale, good contrast, and scene-
+appropriate hues are the main goals. The term “color grading” (or “color timing”) is also 
+used during post-production and refers to making creative alterations to the contrast 
+and color values so that shots within a segment or scene stylistically match as needed. 
+Much like when adding filters to Instagram photos, grading practices can also generate 
+special visual “looks” (gritty, dark, and moody; desaturated color palette; bright and 
+super-saturated cartoon-like colors, etc.).
+Whether it is spot correction or overall project grading, the main goal of this process is 
+to get the video to have the desired look. Both technical and aesthetic reasons can drive 
+a post-production team to make these choices. It is much more complicated than this, 
+but video cameras basically capture and record light information as electronic voltages 
+based on the quantity of light energy obtained from the different wavelengths of the 
+visible spectrum. If the film set is dark, then there isn’t much energy (voltage or signal) 
+ 
+FIGURE 7.10  An example of a straight-cut becoming a split-edit L-cut. 
+
+
+[IMAGE_MARKER: images/fig_309_p227_02df65b9.jpeg]
+
+
+[IMAGE_MARKER: images/fig_310_p227_cae2632f.jpeg]
+
+
+--- Page 228 ---
+Editing Topics
+Chapter Seven  |  Editing Terms, Topics, and Techniques  211
+present to record the scene and it may appear dark with weak color data. If the film set 
+is very, very bright (there is a lot of energy and therefore voltage), the video image may 
+appear too bright and washed out. The signal is overdriven.
+As an editor, you would most often hope that the production team have recorded images 
+that represent the full spectrum of shadows, mid-tones, and highlights, and have 
+adequate color saturation. When you have an appropriate amount of energy to manip­
+ulate, the color correction tools in your video-editing software can do more with the 
+signal and yield the desired look of the project. When the original media file is either too 
+dark or too bright, there is often not much that can be done to really improve the overall 
+look of the image because the data that the correction tools need to manipulate was 
+never captured in the encoded video file in the first place. Some very high-end video 
+cameras can output sensor data at the equivalent of “camera RAW” (uncompressed 
+image format) and software will have a greater chance of manipulating the imagery’s 
+tonal range and color data. Manufacturer’s also use other encoded files by different 
+names, often using the term “Log” (short form logarithmic). These files look washed 
+out and within the grayscale until the color grading software unlocks the large cache of 
+visual pixel data hidden inside.
+There are two main parts to the video signal: Luminance and chrominance. The lumi­
+nance refers to the light levels or the overall brightness and contrast of an image. Gauged 
+along the gray scale, an image with good contrast should have areas that are represent­
+ative of dark shadows, mid-tones of gray, and bright highlights. A high-contrast image 
+will have both very strong dark areas and bright areas but will have very few mid-tone 
+gray elements between. A low-contrast image will have the reverse: Mostly mid-tone 
+gray with very few truly black or truly white areas in the frame. During color correction, 
+it is traditional to first establish the black level of the video signal (the “set-up”), then 
+the white level (the “gain”), and finally the gray mid-tones (the “gamma”). With your 
+contrast levels set, you would then move on to making color (or hue) adjustments.
+Keeping it simple, chrominance refers to color values, which are manipulated by differ­
+ent tools in the software. They allow you control over actual color or hue values from the 
+color spectrum. They also allow you control over the voltage of a color, or its saturation 
+level. Desaturating a video image (removing all color voltages) turns it black and white. 
+Saturating an image (driving up the voltages or boosting the color “energy” signals) 
+amplifies the color content and can make colors look unnaturally “thick” or “deep” like a 
+candy apple red. The voltages, for both luminance and chrominance values, should not 
+be over-driven or under-driven or they can compromise the quality of the video playback 
+
+
+--- Page 229 ---
+212  Grammar of the Edit
+on electronic displays such as television and computer screens. There are devices called 
+video scopes that help you to measure and analyze the video signal and to keep it 
+within the “legal” zone for broadcast and display.
+Color correction provides you the opportunity to make bad video look better and to cre­
+atively “paint” a contrast and color “look” for your overall video project. You can work 
+your way through your sequence doing shot-for-shot and scene-for-scene correction and 
+grading. The flesh tones of your subjects should look appropriate for who or what they 
+are, the color palette should look as you wish, and the shadows and bright areas should 
+be where you want them. These changes are best achieved through the use of properly 
+calibrated color monitors and digital, HD, or UHD luma and chroma scopes. These extra 
+devices are usually very expensive, so if you are working on your own projects, you may 
+have to make do with the built-in tools available in your video-editing or color-correcting 
+software. If your edited program is ever going to air on traditional broadcast television, 
+then you would absolutely want to color correct your sequence, but any video project, 
+even just for web distribution, can benefit from the tweaks of the color correction and 
+grading phase of post-production.
+Importing Still Images
+Common still photographic digital cameras are capable of recording very high-
+resolution still imagery. As an example, you may have a still photographic digital file 
+that is approximately 6000 × 4000 pixels. Even if you are editing in a full HD 1920 × 
+1080 video project, the video resolution (and frame size) is much smaller than the still 
+photo you want to add to your sequence. The still photo file, pixel for pixel, is larger 
+than the active picture area of the full HD video and would have to be scaled down 
+to fit. What if you have downloaded a JPEG image file from a website and you intend 
+to add that file to the sequence in your editing timeline? The web image is only 200 × 
+200 pixels – far smaller than the HD video frame (and square instead of horizontally 
+rectangular). Scaling the tiny image up to fit closer to the HD picture frame will make 
+it look terrible. Each video-editing application handles the import and still-photo-to-
+video conversion process differently.
+As a video editor, you may be asked to add such still photographic images to your project. 
+You can use a photo-editing application to make cropped copies of the original photos so 
+they take on the pixel dimension and frame size of your video project (i.e., a 1920 × 1080 
+cropped photo will import and fit into your full HD video sequence). Depending on your 
+video-editing software, the imported file may come into your project as a reference to 
+
+
+--- Page 230 ---
+Editing Topics
+Chapter Seven  |  Editing Terms, Topics, and Techniques  213
+your full-resolution original photo and you can use a filter/effect to scale and reposition 
+the larger photo so that it fits into your video frame area. Other applications can be set 
+to import converted versions of the original file and force it to resize to fit within the 
+video frame, either on the horizontal or vertical axis, depending on the dimensions of 
+the original photo file. Very small photos (like 200 × 200) will not scale well (because 
+expanding pixel data degrades image quality), and if you need to incorporate them, you 
+should know that they will remain very small or look very bad.
+Additionally, a still photo is only one frame, but it does not play as only one frame in the 
+video sequence. That would be a tiny blip of 1/30 of a second or so. The import process 
+may create new media of a longer duration where that one still frame is replicated to 
+play over and over and over again as multiple instances of the same frame. Five seconds 
+is a common duration for the newly generated still image reference in your project bin 
+or folder. So, if you need three seconds of that imported still image in your sequence, 
+you can mark a three-second section and edit that video clip segment of the repeating 
+still image into your sequence.
+Robust photo manipulation software will allow you to create multi-layered still images 
+or masked (cut-out) images with the alpha channel. Much as video has the red, 
+green, and blue color channels (RGB), still photographs may exist in that color space as 
+well. The fourth channel, alpha, is like a transparency switch that makes all color data 
+for that specific pixel turn off or go invisible. The chromakey that we explored earlier is 
+like this. Be aware that a true alpha channel can only be saved in certain kinds of image 
+files – TIFF being one of the most universally popular. Often, the video-editing applica­
+tion needs to be made aware that the alpha channel is present so that when a masked 
+image is imported, the background (or masked region with alpha) remains invisible, and 
+the video elements on the track below in the sequence will be seen.
+Digital Workflow
+The power, flexibility, and relative convenience that editing software has brought to the 
+world of visual media creation are undeniable. It is not all fun and games, however. There 
+is a responsibility, often placed upon the editor’s shoulders, to be organized and knowl­
+edgeable about file types, media assets, and the interoperability of various software 
+applications. This creation, storage, and sharing of video and audio materials is gener­
+ally referred to as workflow. It is increasingly rare for post-production workflows to 
+incorporate analog source materials (like physical strips of motion picture film prints 
+or analog videotape). Most independent software users and post-production facilities 
+
+
+--- Page 231 ---
+214  Grammar of the Edit
+are now deep into the digital workflow, where all video and audio elements needed for a 
+story are created, stored, used, and authored as digital files on computers.
+Today’s multiplicity of digital video cameras uses many different encoders and file types 
+to create their amazing high-resolution imagery. Not every version of digital video-
+editing software uses the same types of files and not everyone encodes, stores, or 
+accesses these files in the same way. A modern editor, in addition to being a great sto­
+ryteller, must also be knowledgeable about these file types, feel comfortable with gen­
+eral computer functions (on multiple operating systems), and understand media drives, 
+cloud networking, etc.
+A wise film production team will have plotted out and verified the file-type workflow 
+through the post-production process before they record their first take. The user-
+assigned details can also make a huge difference in how smooth the workflow becomes. 
+Naming conventions differ from place to place, but logic dictates that developing a sen­
+sible and concise method for naming projects, bins, sequences, clips, folders, graphics, 
+source tapes, etc., is essential. With clarity in your naming and organization of your raw, 
+digital materials, you are already well on your way to a more efficient digital workflow 
+for the life of your editing project.
+Technology Versus Creativity
+Film editing has been around for more than 100 years and videotape editing for about 
+50. Computer-aided or digital non-linear editing has its origins around 1990. So, whether 
+it was scissors and glue, videotape decks, or computers, the one thing that all of these 
+techniques/tools have in common is that they are all a means of assembling a visual 
+story of some kind. This story needs to be experienced by an audience that will be 
+informed, influenced, and entertained by the content and style of the assembled motion 
+media piece. The editors, over the years, have been the skilled craftspeople, techni­
+cians, and storytellers using these devices and techniques – to show those stories to 
+those audiences. The tools that they have used have simply been a means to an end.
+Today, in the digital age, the tools are different, but the skills of those who use them 
+remain the same, or at least they should. Unfortunately, many people get lost in the 
+nuances of the latest editing application and they separate the importance of their sto­
+rytelling abilities from their knowledge of the software’s functionality. Or worse, they 
+get so caught up in learning the latest bell or whistle in a specific editing application 
+that they forget their primary goal as visual storytellers. No one should confuse but­
+ton-clicking abilities with solid editing skills.
+
+
+--- Page 232 ---
+Chapter Seven – Final Thoughts: Old Techniques Done With New Technologies
+Chapter Seven  |  Editing Terms, Topics, and Techniques  215
+There is a wide variety of video-editing software available on the market today. Several 
+applications are of professional quality and are used by high-end, post-production 
+facilities, television networks, movie studios, and the like. Many are geared for more 
+in-home/mobile phone consumer use and have fewer capabilities. Still others are truly 
+rudimentary and barebones in functions offered. Knowing how to use several of these 
+applications will benefit the newbie editor. Knowing one is a great start, but knowing 
+more about using several editing applications from the high end will expand your job 
+prospects considerably. The important thing to remember is that no matter what tool 
+you end up using to perform the actual edit, at that point in the filmmaking process, you 
+are in control and you are the creative force behind the crafting of the story.
+Chapter Seven – Final Thoughts: Old 
+Techniques Done With New Technologies
+Montage, parallel editing, and even composite effects shots have been around for more 
+than a century; the new tools that make these things happen and the ease of use of 
+digital technologies have allowed so many different techniques to be used in so many 
+different types of motion media pieces. Live action movies, TV shows, and YouTube 
+videos are all “time-based” motion pictures – as are animated cartoons. Even though 
+we still have progressive (digital) frames, the use of timecode helps us to keep track of 
+durations and sync in the construction of these time-based media pieces. Editors need 
+to be knowledgeable on the oldest of motion picture editing techniques while always 
+staying on top of the latest technological advancements and digital workflow that will 
+help to show their stories to an audience of tomorrow.
+Chapter Seven – Principles in Practice
+☞  PIP #1 Make Appropriate Typeface/Font Choices for Your Titles
+Reason
+Whether you have access to typeface and font flavors just from your computer’s oper-
+ating system or you have downloaded a larger collection of typeface/font libraries, 
+you should choose sans serif typefaces/fonts for most titling purposes in your video- 
+editing software. Serifs are those little extra flourishes extending off the major 
+structures that form each letter in an alphabet and number sequence. A typeface 
+with serifs does not look very good at lower resolutions or when compressed into 
+
+
+--- Page 233 ---
+216  Grammar of the Edit
+media files for streaming or on small-screen playback. The thinness in the design of 
+some of those serif attributes gets lost (Figure 7.11).
+Solution
+Select from sans serif typeface options. You may even wish to make your chosen font 
+bold and of a point size appropriate to the purpose of the title. Too small and the titles 
+may not be legible on screen, especially if viewers will be watching your video on tablets 
+or smartphone screens. Spell-check your words and names also. Multiple colors, gradi­
+ents, drop shadows, or strokes may complicate things visually. White fill color over black 
+background may often be the simplest and best choice for full-screen, opaque titles.
+Exception
+You are free to use any typeface/fonts recognized by your video-editing software and 
+its titling tool, but the look should fit the show and be technically correct (sans serif 
+most often). If you are sharing projects with editing partners across computer systems, 
+you should guarantee that the typeface/fonts that you have selected for your titles 
+also live on the other editing systems. Most often, the typeface/font data of your titles 
+originates on your local host computer and does not travel with your project files.
+Reason
+Just as a recorded shot of a person can stay on screen for too long, so can a title 
+or other graphic element. The audience absorbs visual information from the shots as 
+a product of composition, lighting, character facial expressions, colors, etc., but they 
+absorb information from inter-titles and identifying lower-third titles by reading it. 
+If a title is not on screen long enough, it cannot be read and understood. If a title is left 
+ 
+FIGURE 7.11  The typeface in Title A has serifs and other thin attributes that may not play well on video 
+screens. The typeface in Title B is sans serif and may look better when used in titles – even when the data is 
+compressed for streaming. 
+☞  PIP #2 Be Aware of Proper On-Screen Durations 
+for Inter-Title and Lower-Third Graphics
+
+
+[IMAGE_MARKER: images/fig_311_p233_fe20dd8d.jpeg]
+
+
+[IMAGE_MARKER: images/fig_312_p233_9e4310ca.jpeg]
+
+
+--- Page 234 ---
+Chapter Seven – Principles in Practice
+Chapter Seven  |  Editing Terms, Topics, and Techniques  217
+on screen for too long, the audience may become vexed waiting for the next shot or the 
+next bit of information to appear.
+Solution
+An inter-title that says, “Later that same day …” (only four words) may be on screen 
+for as little as two seconds. An inter-title that consists of several short phrases may 
+require five, ten, or more seconds, depending on how many words there are and how 
+complex the visual presentation is. A general guideline for the editor is to leave a 
+title on the screen for as long as it takes to read through the words three times in 
+a row. This is dependent upon the length of the written words, of course, and may 
+have to be averaged down or up depending on the importance of the title information 
+within the motion media piece and the overall timing of the edited program. Inter-
+titles, which are traditionally white lettering over a solid black background, are often 
+preceded and followed by a dip-to-black transition effect.
+Lower thirds are superimposed identification titles, usually showing a person’s name, 
+occupation, or location in news, documentary, and non-fiction programming (Figure 7.12). 
+They appear in the bottom lower third of the screen shortly after a close shot of the per­
+son speaking is edited into the sequence. The title should stay on screen long enough 
+for the information to be read and digested by the average person, and then it should go 
+away. Often, lower-third identifying titles like this dissolve onto the screen, stay solid, 
+and then dissolve off – a bit less harsh than a straight cut on and off. You may also have 
+seen fancier lower-third treatments that slide onto, type onto, or otherwise animate 
+onto the screen. It is also customary to use the lower-third identifying title on the first 
+appearance of a person in a program. There often is little need to show the title again if 
+the same person is shown again later in your sequence, although this may happen if you 
+wish – especially if your program has many interviewed subjects or is broken down into 
+sections and the audience will need a reminder of who is speaking on screen.
+ 
+FIGURE 7.12  Titles and lower-third graphics require appropriate timing for each edited piece. Too short and 
+the audience may miss out on information; too long and they may become impatient waiting for the next visual 
+element to appear. 
+
+
+[IMAGE_MARKER: images/fig_313_p234_ef38683d.jpeg]
+
+
+--- Page 235 ---
+218  Grammar of the Edit
+Generally, a title can live on screen at full opacity for as long as needed. The actual 
+duration will be determined by watching the end of the preceding clip and seeing how 
+the title comes onto the screen and for how long before it cuts out to the next shot.
+Scrubbing through the title clip in your timeline will not give you the appropriate sense 
+of time. You must back up your playhead prior to the title’s entrance, and then play 
+through its duration in real time to feel how long is long enough. It would be advisable 
+for you to get feedback from several other people who know the project so that you 
+can gauge how they feel about the timing of the title elements and lower thirds. Often, 
+half of a second longer or shorter will make a big difference in helping it to feel “right.”
+Exception
+There are no real exceptions to this general practice. As the editor of these created 
+graphic elements, you have total control over how long you wish to leave them on 
+screen. After you know the information has been conveyed, it becomes a question of 
+beats to determine the appropriate duration. Of course, if the visual style of the video 
+calls for leaving the lower-third title on screen during the entire interview, then do 
+that – but do not have it animate or change in any way as that would become rather 
+distracting for the audience.
+During the construction of your sequence, you can become enamored of a particular 
+portion of a song that is playing on the audio track under the title or graphic. Timing 
+out a visual element (like the inter-title or lower third) to a musical phrase can be 
+a good way to engage an audience with multiple senses, but be aware that if the 
+sound element is too short or too long, the similarly-timed title will be adversely 
+affected also.
+Reason
+Digital images that have a pixel resolution smaller than that of the project settings 
+for the sequence being edited will need to be scaled larger to fit the full frame of 
+video and will, therefore, degrade in quality.
+Solution
+Acquire still digital image files that match or exceed your sequence’s dimensions 
+of pixel rows and columns. Example: An image that is 250 × 250 pixels will have 
+to be scaled up quite a bit to fit nearer the edges of a full HD video frame that is 
+☞  PIP #3 Use Imported Digital Photographs With 
+Appropriate Size and Resolution
+
+
+--- Page 236 ---
+Chapter Seven – Principles in Practice
+Chapter Seven  |  Editing Terms, Topics, and Techniques  219
+1920 × 1080 pixels in size. Scaling this small web image up to full HD pixel resolution 
+will cause it to look blocky, chunky, blurry, and all-around bad. Scaling it up to fit the 
+frame size of 4K or a larger format video will look much worse. Still photo images or 
+graphics that have much larger pixel dimensions will easily scale down, retain much 
+of their image data, and look good. Example: An image that is 3543 × 2365 pixels 
+will reduce nicely to fit within the full HD video frame size and inherently be very 
+close to matching 4K dimensions.
+Exception
+If a client must use a lower-resolution image, then design a layout that can highlight 
+the smaller image within the larger frame and do not attempt to scale it up. A common 
+and quick trick is to stretch the smaller image to fit into the larger sequence frame 
+and then soften it with a frame-wide blur effect. On top of this blurred and stretched 
+image, you can place the best version of the imported smaller picture at its original 
+size to maintain full quality (Figure 7.13). A similar trick is done when adding phone 
+App vertical still photos or video to a horizontally formatted HD/4K video sequence.
+Reason
+Straight cuts on all picture and audio track edits can feel rather staccato – especially 
+in dialogue scenes. It can really improve the flow of a scene if sometimes the incom­
+ing sound starts under the outgoing picture clip (a J-cut), or, conversely, the outgoing 
+sound carries on under the incoming picture clip (an L-cut).
+Solution
+Sound bridges are useful both within scenes and between scenes or segments of 
+a video. The idea behind the J-cut stems from real life where a person will hear a 
+ 
+FIGURE 7.13  Imported digital photographs that are too small for the HD or larger video format may need a 
+special visual treatment such as this to retain image quality. This same technique may be used on vertical video 
+elements appearing in a widescreen project. 
+☞ PIP #4 Use J-Cuts and L-Cuts to Smooth Over Transitions
+
+
+[IMAGE_MARKER: images/fig_314_p236_da0c02fc.jpeg]
+
+
+[IMAGE_MARKER: images/fig_315_p236_127319fe.jpeg]
+
+
+--- Page 237 ---
+220  Grammar of the Edit
+sound and then look to see what is making that sound – audio information leading 
+to new visual information. The L-cut allows the audience to acclimate to new visual 
+data while they are momentarily carried forward by the familiar audio that they have 
+already been experiencing in the preceding clip. Rather than an abrupt changeover 
+in both picture and sound information at the same moment in time, this staggered 
+approach can smooth over edit points and propel the audience forward with a little 
+more finesse (Figure 7.14).
+Exception
+Some moments of a video, depending on the genre, can actually benefit from the 
+hard, simultaneous cut between picture and sound clips in the timeline. Abrupt 
+changes in audio levels (usually from quiet to loud) can “wake up” the audience with 
+a sudden burst of sound energy. This is often accompanied by a changeover in the 
+FIGURE 7.14  Simply by trimming the audio track cut point for Clip A and Clip B, you can turn a straight cut into 
+an L-cut or a J-cut split edit or sound bridge. 
+
+
+[IMAGE_MARKER: images/fig_316_p237_df6d78c4.jpeg]
+
+
+[IMAGE_MARKER: images/fig_317_p237_a33833ee.jpeg]
+
+
+[IMAGE_MARKER: images/fig_318_p237_b8dd52cc.jpeg]
+
+
+--- Page 238 ---
+Chapter Seven – Principles in Practice
+Chapter Seven  |  Editing Terms, Topics, and Techniques  221
+brightness of the video clips or the amount of visual movement within the imagery 
+at the same time.
+Reason
+Not everyone understands that video sometimes has less than desirable color char­
+acteristics. Overall brightness, contrast, and color casts can be quickly corrected 
+with your software tools so that your sequence plays back and looks “normal” 
+enough to the untrained eyes of your client.
+Solution
+Although the complete color grading will not be done until the finishing phase of 
+post-production, there can be value in correcting any major luminance and chromi­
+nance video signal issues earlier, at the rough-cut stage. Individuals who are not 
+accustomed to how video editing and finishing work may have great difficulty seeing 
+beyond the compromised imagery and may be less able to provide proper feedback 
+on the actual edit in progress. With a quick pass on color correction, you are not 
+staring at unsightly video clips all day long and the client will not freak out. This holds 
+especially true for the muted look of video recorded as Log files.
+Exception
+Some clients trust in the process and will not need to see corrected video early on. 
+Time may not be on your side and even quick drag-and-drop auto-correction effects 
+may be too time consuming for your due date. If you are editing your own personal 
+projects, then follow the more traditional steps and save the real color grading for 
+the finishing stage.
+Reason
+Scenes are made up of individual shots and the entire motion media piece is made up 
+of scenes or segments. If you start small and build to larger chunks of the overall piece, 
+then you’ll get the color grading base levels set, match the adjoining scene clips, and be 
+able to tweak an overall look for the entire project – in that order (Figure 7.15).
+☞  PIP #5 If Working for a Client, Complete 
+Rudimentary Color Correction before Showing  
+a Rough Cut
+☞  PIP #6 When Color Grading, Work through 
+Shots, Then Scenes, Then Overall Look
+
+
+--- Page 239 ---
+222  Grammar of the Edit
+Solution
+A solid approach to color grading a sequence during the finishing phase of post-pro­
+duction is to start with the shots that need the least help first and move on from 
+there to the more difficult fixes. You should grade an individual shot and then apply 
+that fix to all other clips from the same master clip that also live in the timeline. Next, 
+grade the other shots in that scene so that shots that are supposed to be taking place 
+at the same location and at the same moment of film time have a uniform appear­
+ance. Lastly, once all of the video clips have been corrected and graded to look as 
+good as the project needs, then, if needed, create the final, overall look for the entire 
+show based on the already color-tweaked video layer.
+Exception
+There really should not be much deviation from this order, because video-editing 
+software applications process the video signal in certain orders. Ensure all of the 
+clips have good contrast, brightness, and color values (across the entire sequence) 
+before you attempt an overall, final look for the show or for segments of the show. 
+Also, even the silliest or shortest of video sequences can benefit from color correc­
+tion and grading, so it is best not to skip this phase of the editing process.
+FIGURE 7.15  Color grading should progress from individual shots to shots within scenes or segments of a show 
+and finally end with the creation of an overall look or color treatment for the entire program.
+
+
+[IMAGE_MARKER: images/fig_319_p239_ba91857d.jpeg]
+
+
+--- Page 240 ---
+Chapter Seven – Review
+Chapter Seven  |  Editing Terms, Topics, and Techniques  223
+Chapter Seven – Review
+1.	 Timecode from original sources allows you to more easily maintain sync 
+between your picture and sound tracks within your edited sequence.
+2.	 A montage sequence is a series of quick clips, usually accompanied by music, 
+that shows a condensed version of story-related actions and events that would 
+normally happen over a longer period of story time.
+3.	 Parallel editing inter-cuts the coverage of two simultaneous storylines or 
+physical “areas of action” so that concurrently occurring events can be seen by 
+the viewer. This is often done for action sequences in fiction films, but may be 
+effectively used within any video that depicts two or more things happening 
+simultaneously.
+4.	 Multi-camera editing allows you to edit footage of the same event captured by 
+several cameras all at the same time. It is useful for news & sports events, rock 
+concerts, competition shows, game & talk shows, and studio-based situation 
+comedy television programs.
+5.	 Composite editing refers to creating a stack of video sources in a sequence 
+where the application of filters or effects allows you to see portions of all of the 
+clips at once in a single, composited image.
+6.	 Titles and graphic elements can be generated within most video editing 
+software. Basic titles are stationary white characters over a fully opaque black 
+background. Keyed titles remove the colored opaque background element and 
+allow the letter, number, and symbol characters to be seen “on top of” the 
+moving video clips underneath.
+7.	 Depending on your video-editing software and hardware performance, you may 
+need to render more complex HD/4K video clips or composited visual effects 
+segments in your timeline. The software generates new, easier-to-play, sin­
+gle-stream media files.
+8.	 Chromakey effects remove a particular color value or shades of a hue (most 
+often green or blue) from a video image and allow the transparency of 
+that color region to show video elements on the lower video tracks of the 
+timeline.
+9.	 All video formats have a screen dimension referenced by its width in pixel units 
+by its height in lines or rows of pixels. For instance, Full HDTV has a 1920 × 
+1080 video resolution, but UHD/4K has a 3840 × 2160 resolution.
+
+
+--- Page 241 ---
+224  Grammar of the Edit
+10.	 Split edits, L-cuts, and J-cuts change the start time of the picture track or sync 
+sound tracks for a clip in the timeline. If picture leads sound, then the audience 
+sees a cut to the next video clip while still listening to the audio from the pre­
+vious outgoing clip. If sound leads picture (often referred to as a sound bridge), 
+then the audience hears the sounds of the next incoming shot underneath the 
+video that they are still watching in the current clip.
+11.	 Sound, whether matching the visual elements or contrary to them, is a great 
+tool to enhance meaning in the story and to engage your audience on a different 
+sensory level.
+12.	 The goal of the color correction process or color-grading phase of post-produc­
+tion is to allow the editor to make all shots in the sequence look as they should 
+for the needs of the program. Basic contrast and color balancing helps the 
+images to look better, both technically and aesthetically. Special color treat­
+ments or “looks” may be added (e.g., a cold environment can be given a steely 
+blue/gray color treatment; a hot desert may be made to look extra “warm” 
+orange/amber).
+13.	 Digital still images may be imported into your video-editing project, but be 
+aware of the dimensions of the image versus the dimensions of your video 
+project’s format. Images from the web may be smaller, and images from digital 
+still cameras may be larger, but few will exactly match the frame size of your 
+video. Cropping, resizing, and repositioning may all be required.
+14.	 Become familiar and comfortable with the workflow needed for managing digi­
+tal media assets and the creation of computer-based video edits. Thinking ahead 
+and knowing your end result can save you some big headaches.
+15.	 As an editor, do not let the complexity of video-editing software get in the way 
+of your good decision-making abilities and solid storytelling skills.
+16.	 Make appropriate typeface/font choices for your titles. Cool and fun can be 
+good, but legible and (quickly) understandable are paramount in importance.
+17.	 Be aware of proper on-screen durations for inter-titles and lower-third graphics. 
+Leave them on long enough for the general viewer to read, but not too long such 
+that they “get in the way” of the visual flow of information or ideas.
+18.	 Use imported digital photographs with appropriate size, shape, and resolution.
+19.	 If working for a client, complete rudimentary color correction on the video track 
+prior to showing a rough cut.
+20.	 When color grading, work through shots, then scenes, then an overall look for an 
+entire segment or the whole project.
+
+
+--- Page 242 ---
+Chapter Seven – Exercises
+Chapter Seven  |  Editing Terms, Topics, and Techniques  225
+Chapter Seven – Exercises
+1.	 Create a montage sequence. Record video of a school or family event or simply 
+the “happenings” in your town. Review the footage and pull your favorite clips. 
+Assemble a montage sequence and add a piece of music appropriate to the 
+mood and pacing of the visual elements.
+2.	 Practice parallel editing. Create a scenario where a person is inside a location 
+searching for something important and another person is outside, making his 
+or her way to that same location to pick up that very same important item. Cut 
+the coverage of each individual as separate mini-sequences and get a feel for 
+how they play back-to-back. Now create a new sequence using parallel-editing 
+(cross-cutting) techniques with straight cuts – nothing fancy. Watch this new 
+sequence for pacing. Does it generate tension and suspense? If not, how 
+could you tweak the shot selection and the timing of the shots to make it more 
+suspenseful? (HINT: It might also help if each environment has its own distinct 
+ambient sound, lighting, and color treatment.)
+3.	 Use a duplicate version of your final cross-cut sequence from Exercise 2 and see 
+where you can create effective split edits or L-cuts on the audio tracks. Then 
+color grade each clip in the sequence so that it has good contrast and a neutral 
+or balanced color spectrum.
+4.	 Either use the video clips you recorded for Exercise 1 or record some new 
+material. Edit a short sequence of composited video where at least two (and 
+possibly up to four) video tracks live atop one another at different sections of 
+the timeline. Beyond superimpositions, try to practice a variety of effects and 
+other ways of showing multiple video streams (composed in new ways) within 
+your 16:9 frame.
+Chapter Seven – Quiz Yourself
+1.	 What information is represented by the following timecode: 01:06:37:14?
+2.	 Do you think a dissolve could be considered composite editing even though it 
+may occur on a single video track? If so, why?
+3.	 This may depend on your editing software, but can rendering an effect clip in 
+your timeline generate new media on your media drive? If you change some­
+thing about that rendered video clip, will it “unrender?” Will it delete that 
+newly created rendered media file on your hard drive automatically?
+
+
+--- Page 243 ---
+226  Grammar of the Edit
+4.	 What are the two most common colors used for creating chromakey transparen­
+cies in video production?
+5.	 What does it mean that Full HDTV is 1920 × 1080?
+6.	 Should you first address the contrast (blacks, whites, and grays) of a video image 
+or the color values when grading the shots in your timeline?
+7.	 True or false: Most digital still images that you import will have the exact same 
+frame dimensions as the video format in your editing project.
+8.	 What is a PIP and when and why might you employ it in a video project?
+9.	 How might the technique of cross-cutting help to show a story more 
+dynamically?
+10.	 True or false: “Video scope” is just another term for an old TV set.
+
+
+--- Page 244 ---
+DOI: 10.4324/9781003257349-8
+Chapter Eight
+Concluding Thoughts: An Editor’s Mindset
+•	 The Better the Edit, the Less It Is Noticed
+•	 Sound and Vision Are Partners
+•	 A New Shot Should Contain New Information
+•	 There Should Be a Reason for Every Edit
+•	 Pacing Has a Purpose
+•	 Observe the Action Line
+•	 Select the Appropriate Form of Edit Transition
+•	 Editing Is Manipulation
+•	 The Role of an Assistant Editor
+•	 Editing Is Creating
+The material in this last chapter will brief you on some of the key guidelines for any edit 
+session. Regardless of the editing fashion of the day, these ways of thinking about the 
+editing process have been around for quite some time, and although they have changed 
+somewhat over the years, they have stayed true to their purposes. We are looking to 
+provide some basic ideas for you, as new editors, so that you may absorb these con­
+cepts, establish an editor’s mindset, and move forward with your editing careers. We 
+want you to think on your own and learn by doing. The common grammar presented 
+here gets everybody on the same page. Your editing skills will increase over time as you 
+creatively expand your craft through practice.
+The Better the Edit, the Less It Is Noticed
+This is the ideal situation for most motion media projects – especially those constructed 
+in the continuity editing style. A program that is well edited will result in the edits going, 
+mostly, unnoticed by the viewer. If the edits are not seen, or just feel like the natural 
+flow of events, then the narrative (whatever its content or purpose) progresses more 
+smoothly from beginning to end and keeps the audience engaged.
+Sometimes, the edits can be very powerful. This may be the result of the imagery within 
+the edited shots, the category or type of edit, the timing or pacing, or the information 
+conveyed. Because they keep the audience engrossed in the experience, they will still 
+
+
+--- Page 245 ---
+228  Grammar of the Edit
+not be “seen” and as such the well-crafted presentation of sound and vision will help 
+the narrative flow. This is the work of a creative editor.
+It is equally true that one bad edit can ruin an entire sequence of shots. No one from the 
+general public (excluding filmmakers and those familiar with the technical side of motion 
+picture creation) is likely to stand up, point at the screen, and shout, “Hey! That was a 
+terrible edit.” What is more likely to happen is much more subtle and also much more 
+problematic. The average viewer, when experiencing a bad edit, will acknowledge the 
+“glitch” – perhaps not consciously, but that visual or auditory blip will register in his or 
+her brain or gut as something “not quite right.” As the viewer watches the program after 
+the bad edit, his or her brain may still be trying to justify what it has earlier experienced 
+at the bad cut. The viewer’s ability to absorb the new information presented after the 
+bad edit will be compromised.
+This is not to say that creating edited imagery that draws attention to itself is going 
+to be bad. On the contrary, there are many types of programs whose style of editing 
+is meant to attract attention to itself – YouTube is full of such self-expression-styled 
+videos. The audience may or may not appreciate why it is being done, but the presence 
+of “self-aware” editing practices will not bother them. Of course, the audience may also 
+really enjoy this focus on the assembly of the video, seeing the editor value the cutting 
+as much as if not more than the actual content. You never know.
+Remember that it is your job, as the editor, to create a motion media project that will be 
+accepted by the audience. If what you do is not to their liking, or presents picture and 
+sound elements that go outside of or transgress the traditional film grammar that they 
+expect for your type of program, they have the right to reject it. If your editing style fits 
+the content of the story, then they are much more likely to accept it. As many people 
+are very familiar with this “invisible” technique of film editing (cutting that does not 
+purposefully draw attention to itself), you will not go wrong by working in this fashion. 
+Some of the best edits are the ones that no one notices but you, the editor.
+Sound and Vision Are Partners
+This seems somewhat obvious, but it is surprising how many new editors allow the 
+sound to “fight” the picture. Sound is a partner in the production and must be edited 
+with the same care and attention to detail as the visual elements. The ear and the eye 
+work in unison, supplementing each other’s information, so any conflict between the 
+two could cause confusion for the audience.
+
+
+--- Page 246 ---
+Sound and Vision Are Partners
+Chapter Eight  |  Concluding Thoughts  229
+Information on your audio tracks should reinforce and expand the visual content of the 
+story. On the most basic level, if you show horses galloping down the prairie, then we 
+should hear the sound of horse hooves galloping across matching terrain. We hear what 
+we see. As an example of a more complex editing style, say we see a character get into a 
+taxi, then we have a series of shots that show the taxi maneuvering through city streets 
+and making its way onto a highway. Underneath this exterior montage of the moving 
+taxi, we hear the sounds of the streets, and maybe some musical score for the movie, 
+but we also hear the sound of jet engines warming up, airport intercom announcements, 
+and a boarding call for a flight to New Delhi. This montage sequence may end with us 
+seeing that character either onboard the airplane or even already arrived at the new 
+location. The picture and audio tracks are giving us different moments of story progres­
+sion at the same time. You are delivering a multi-sensory experience to the audience. 
+There is corroboration between the visual and aural information being presented, yet 
+there is also a layering of space, time, and content. This combining of story data con­
+denses narrative time, and helps the audience to accept incongruous elements that 
+move their understanding forward.
+Sounds can quickly create more “reality” than vision. The eye tends to take what it sees 
+factually, whereas sounds stimulate the brain’s imagination centers. Objects off screen 
+may never be shown to the audience, but the sounds generated by these unseen things 
+can help to establish their presence in the film world. This concept can also hold true 
+for the audience viewing things on screen that they have never directly experienced or 
+that cannot happen in our reality. An object disintegrating as it is hit by the beam of an 
+alien ray gun isn’t real, but the sound you hear while it’s happening on screen makes you 
+believe it is real.
+This is why musical scoring and sound design (and the quality of the production record­
+ings of dialogue and natural sounds) can be so important to a motion picture experience. 
+Sounds are connected to emotional responses. We process them “viscerally.” As the 
+hero walks through the dark cave and we hear a deep bass sub-rumble, a sense of fore­
+boding can be felt in our chests. When the little girl is taken away to the orphanage and 
+we hear a single, mournful violin playing, we experience “true” sadness. Never under­
+estimate the manipulative power that sound and music can have over the audience’s 
+emotional engagement.
+Consequently, stimulating the ear to help the eye is one of the key tasks of the edi­
+tor. At its most basic, you keep the dialogue clear and clean so that the audience can 
+hear what people are saying. There is little more aggravating than watching a motion 
+
+
+--- Page 247 ---
+230  Grammar of the Edit
+media program that has dialogue that seems important to the story but the audio track 
+is so muddled or poorly mixed that you cannot hear the characters’ conversations. 
+Frustrating the audience like this is a sure-fire way to get them to “drop out” of the 
+viewing experience.
+In more complex manipulations, the audio tracks can provide significant narrative 
+details, augment the “reality” of the story’s events, or generate emotional reactions in 
+the viewer, and, if sound that directly contradicts the visuals is laid in, it can serve as 
+an aural simile, as a comment on themes, or make an ironic statement. An editor should 
+always remember that both sound and vision are critically important elements of motion 
+pictures, often combining their efforts to show and tell a better story.
+A New Shot Should Contain 
+New Information
+The success of a good motion media project is based on the audience’s expectation 
+that there will be a continuous supply of visual information. This supply, if it is correctly 
+delivered, will constantly increase and update the visual information of the onscreen 
+events received by the viewer.
+If you are editing an instructional video for your YouTube channel, such as how to bake a 
+cake, then you have a pretty good understanding of the flow of information. The recipe 
+for the cake batter and the process of mixing, baking, and icing the final product is the 
+pre-built “script” that you can follow. Each shot can show a new step in the process.
+Thirty-second television commercials are very exacting in their construction. Airtime 
+is expensive and 30 seconds is a very short window in which to clearly convey your 
+message. The script and storyboards will have been followed very closely during pro­
+duction because many people had to give approval on just those few details. The editor, 
+although having some freedom to play creatively, is initially bound to the script and 
+storyboards. New information must be present in each shot because you only have so 
+many shots that you can possibly fit, coherently, into a 30-second spot.
+This predetermined flow of information can become rather tricky, even with scripted 
+production footage from narrative films and outlined documentaries, etc. Time is pre­
+cious to both the presenter and the viewer of motion pictures. If you fail to deliver new 
+information with each shot, then you are not being very efficient with screen time, you 
+are failing to progress the story, and you may be losing the attention of your audience. 
+Keep in mind that information can come from the picture track or sound tracks, it can 
+
+
+--- Page 248 ---
+There Should Be a Reason for Every Edit
+Chapter Eight  |  Concluding Thoughts  231
+be directly involved with the characters, hosts, or story, or it can take the form of intel­
+lectual or emotional manipulations that you exercise on your audience. Even shots that 
+seem to contain no pertinent story information can exist to help to control pacing, set a 
+mood, or simply allow the audience time to pause and reflect on the presentation thus 
+far. No matter what, you are constructing an experience for the audience, who can 
+readily “tune out” if you do not keep them engaged and “tuned in.”
+There Should Be a Reason for Every Edit
+This convention is linked with motivation, one of the six elements of the cut discussed 
+in Chapter Five.
+If the shot is good and complete in itself, with a beginning, a middle, and an end, then it 
+may not serve much purpose to cut a section out and replace it – especially if the overall 
+result is not better or more interesting than the original, complete shot. In short, do your 
+best not to cut apart a shot that stands firmly on its own, intact. Sometimes, the best 
+choice for an editor to make is to not cut a shot at all, but simply time its entrance and 
+exit within the sequence. This happens on occasion but it is not the norm.
+Consider the following scenario. Two people are having a conversation until one of 
+the characters launches into a three-minute monologue. As she drones on, the other 
+character is listening and is likely to make some form of facial or body reaction to what 
+is being said. These reaction shots could be shown to break up the continual, verbal 
+performance of the one character and to provide new information about the listening 
+party’s perceived mental and emotional state as the seemingly endless monologue 
+continues (Figure 8.1).
+If, however, in a different story scenario, a character is totally alone and talking to him­
+self, and there are no reasons to add flashbacks or insert shots, then this uninterrupted 
+ 
+FIGURE 8.1  For long monologues, you may wish to cut in reaction shots to keep the viewer interested in the scene. 
+
+
+[IMAGE_MARKER: images/fig_320_p248_308c7b8a.jpeg]
+
+
+[IMAGE_MARKER: images/fig_321_p248_d7a34060.jpeg]
+
+
+--- Page 249 ---
+232  Grammar of the Edit
+monologue may stand unedited. Cutting up a shot such as this just so the audience can 
+have something else to look at is a poor motivation and may only serve to break the true 
+power of the actor’s monologue delivery and disturb the audience. If the shot is boring, 
+the fault may lie in the type of shot or the shot composition, the script, or the actor’s 
+performance. Most filmmakers will, however, record such monologues from several dif­
+ferent camera angles, so that at least continuity cutting may still be possible. In those 
+instances, it will be your task to find the motivations for editing from one shot to another 
+of the same performer throughout the scene.
+Pacing Has a Purpose
+Back in the days of silent cinema, especially with costume dramas, the pacing of scenes 
+could be excruciatingly slow. Sometimes, it felt like viewing live theater where the 
+camera coverage would not change very much – if at all. This even held true for slap­
+stick comedies where the pratfalls often played themselves out from one, wide cam­
+era angle. Tools, techniques, and storytelling practices quickly evolved and the pacing 
+of edits soon grew to reflect the genre of the story being shown. In recent history, a 
+very fast-paced editing style has become rather widespread. Some trace this back to 
+the “MTV effect,” named after the quick cutting of many of the 1980s music videos 
+once found on that cable network. Quickly cut sequences, however, especially of action 
+scenes, had been around for many years before that. This tendency toward very fast 
+pacing has developed alarmingly to the point where a shot lasting more than three sec­
+onds is viewed by some producers and directors as boringly long. Quick cuts can be very 
+effective, however, and the reason may have less to do with information and motivation 
+and more to do with the energy or anxiety that they can create in the viewing audience.
+Pacing obviously depends on the type of production, the picture content, and the view­
+ing habits of the expected audience. What is acceptable in an action sequence is not 
+acceptable in a love scene – typically. The reason to make the edit should be worthwhile 
+and visible to all. If you capitalize on the motivation and the reason for the edit, the edit 
+will then seem more natural and befitting of the mood of the motion picture.
+Finally, in deciding the length of a shot, it is essential to give the eyes enough time to 
+read and absorb the visual information. If you are questioning the “proper” duration for 
+a shot, then you could describe, in your mind, what you are seeing in the shot. When 
+viewing the example in Figure 8.2, you could say to yourself, “There is a woman stand­
+ing in a polka-dotted dress, there is a city skyline behind her, there is a gondola on the 
+
+
+--- Page 250 ---
+Observe the Action Line
+Chapter Eight  |  Concluding Thoughts  233
+water, and it appears to be daytime and maybe summer. Cut!” And that is the length 
+of the shot.
+Of course, if you are cutting a very rapid montage in which each shot is only on screen for 
+half of a second, then each image is really just a flash of shape, color, and light. The human 
+visual system can take in and process such rapidly flashing images, but not all data will be 
+absorbed. The eyes and brain will become selective in what they pick up from the pictures. 
+More often than not, what you end up creating is a type of concept edit or intellectual edit 
+where the audience is left to generate an idea or feeling based around the collection of 
+rapidly flashing images. These types of quickly edited montage can be very effective in 
+extreme sports programs, commercials, sci-fi, particular genres of YouTube videos, etc. 
+The speed can cause excitement, hyper-engagement, or even anxiety in the viewer. The 
+desired effect can hinge upon the intended purpose behind the overall video production 
+and the type of musical accompaniment chosen to go with the very quick montage.
+Observe the Action Line
+The action line (or axis of action) is a mental guide for both directors and editors when 
+using the master scene continuity style of motion media production. It is the imaginary 
+line that cuts through the area of action along talent sight lines or follows in the direc­
+tion of an object’s movement. With it, you establish the 180-degree arc around the sub­
+ject. It dictates from which side of that subject you are able to record imagery. Editors, 
+FIGURE 8.2  One method of deciding shot length is to talk out the basic description of the shot content. If your 
+eyes and brain require that much or that little time to digest the image, then most viewers will comprehend the 
+visuals at about the same rate.
+
+
+[IMAGE_MARKER: images/fig_322_p250_de010d4d.jpeg]
+
+
+--- Page 251 ---
+234  Grammar of the Edit
+practicing the continuity style, must make sure that the shots that they use in the final 
+edited version stay on the correct side of the line and therefore maintain the established 
+screen direction for the scene.
+Crossing the line results in a visual contradiction for the audience. They are confronted 
+with a different viewpoint of the action as screen direction is reversed and this will 
+change their perception of what is happening. It will, in essence, flip the orientation of 
+left and right within the film space.
+For example, if a car is traveling from right to left across the screen in Shot A, then the 
+action line becomes the direction of movement (Figure 8.3). If another shot is taken from 
+the other side of the line, and that shot is then cut next as Shot B, the car will appear to 
+be going from left to right as if it immediately reversed its screen direction. In the film’s 
+reality, of course, the car is actually going the same way all of the time. Cutting these 
+two shots together, the first from one side of the line and the second from the other, will 
+break the visual flow and the viewer may become momentarily confused and ask, “Why 
+is the car now going the opposite way?”
+Perhaps an insert shot of a police car chasing the hero’s car could be placed between 
+Shot A and Shot B to break up the screen direction mismatch. The production team may 
+have also recorded a “neutral” shot, such as the camera seeing the driver from the front 
+ 
+ 
+FIGURE 8.3  The camera placement from Shot A establishes the axis of action and the subsequent screen 
+direction for the moving vehicle. When the camera is mistakenly moved to the opposite side of the action line, 
+Shot B records the vehicle’s movement again, but will reverse screen direction when edited together with 
+Shot A. Edit shots that have respected the 180-degree rule when assembling coverage for a scene. 
+
+
+[IMAGE_MARKER: images/fig_323_p251_d8cbbd99.png]
+
+
+[IMAGE_MARKER: images/fig_324_p251_ea64890c.png]
+
+
+[IMAGE_MARKER: images/fig_325_p251_b4bfb84d.png]
+
+
+--- Page 252 ---
+Select the Appropriate Form of Edit Transition
+Chapter Eight  |  Concluding Thoughts  235
+of the car through the windshield, or maybe the camera was positioned in the backseat 
+looking over the driver’s shoulder out the front window. Jumping the line is neutralized. 
+Modern viewers of motion imagery are rather adept at assessing visual information, 
+so this type of screen direction shift may not stop them in their tracks. However, even 
+a brief brain “glitch,” such as that caused by having to account for the car’s change of 
+direction, can lift the viewer out of the immersive viewing experience. And that is some­
+thing that we, as editors, want to avoid.
+The editor should only select shots from one side of the action line unless the line is 
+seen to change – for example, if the car changes direction on screen during one of the 
+shots, if a driver’s point of view (POV) from inside the car is shown, or if the car exits a 
+shot and then a new, wider re-establishing shot is cut in.
+The line also exists for people. A two-shot will establish frame left and frame right, 
+therefore also establishing screen direction, look room, and lines of attention for the 
+two characters. In Figure 8.4, Character A is looking toward frame right and Character 
+B is looking toward frame left. Any coverage single shot, such as a medium shot or a 
+medium close-up, should keep the characters on the same sides of the screen and look­
+ing in their appropriate directions. The two shots would edit together well.
+However, if one of the shots – perhaps the single shot of Character B – was shot from 
+the opposite side of the established line, then that person would also appear to be 
+looking toward frame right (Figure 8.5). Clearly, with both characters looking right, they 
+would appear to be talking to some unseen third person just off screen. It would not 
+make sense to the audience, who would only be able to account for the two characters. 
+To follow the traditional guidelines of continuity editing, both shots (of Characters A and 
+B) should come from the established side of the action line, and within the 180-degree 
+arc – not one from each side. Shooting from anywhere around the talent and editing 
+from anywhere around the talent can and are being done all of the time, but it may only 
+work if it is appropriate for your motion picture’s style of editing.
+Select the Appropriate Form 
+of Edit Transition
+If a straight cut does not create a successful transition between two shots, then it is 
+very unlikely that a dissolve or a fade will make it look better. A bad dissolve is no better 
+than a bad cut. Depending on the type of motion media project being edited, it might be 
+possible to use a wipe to make an edit work at an otherwise “sticky” cut point. If a wipe 
+
+
+--- Page 253 ---
+236  Grammar of the Edit
+is not appropriate for the show, then you are back to square one. Of course, different 
+genres of visual media call for different treatments at transitions. You will find, at times, 
+that certain edits will just not work.
+If two shots will not go together as a straight cut, then they will almost certainly not go 
+together as a dissolve. This may be because:
+•	 The angles are too similar
+•	 The continuity is mismatched
+•	 There is no new information
+•	 There is no motivation
+•	 The shot compositions are conflicting
+•	 There is a combination of the above
+ 
+   
+   
+FIGURE 8.4  Shots that respect the action line for people will cut well together. Screen direction is maintained 
+for Character A and Character B. 
+
+
+[IMAGE_MARKER: images/fig_326_p253_a7a16b31.jpeg]
+
+
+[IMAGE_MARKER: images/fig_327_p253_d6604cd2.jpeg]
+
+
+[IMAGE_MARKER: images/fig_328_p253_e3647dee.jpeg]
+
+
+[IMAGE_MARKER: images/fig_329_p253_418b544d.jpeg]
+
+
+[IMAGE_MARKER: images/fig_330_p253_2d1f7e84.jpeg]
+
+
+[IMAGE_MARKER: images/fig_331_p253_3ad18e3e.jpeg]
+
+
+--- Page 254 ---
+Select the Appropriate Form of Edit Transition
+Chapter Eight  |  Concluding Thoughts  237
+There is very little an editor can do to improve this because most of the time the fault 
+lies within the production footage.
+For example, the action line has been mistakenly crossed in the shots in Figure 8.5. 
+Obviously, Character B is on the wrong side of the frame. As a cut from one shot to the 
+other, there will be a blatant jump. It will jar the audience visually. The technical dis­
+junction between the composition of the two images will cause a narrative interruption 
+for the viewer and it will not flow smoothly as intended or needed. Clearly, the edit as 
+a cut would be incorrect. If, however, you are condensing time during an event where 
+a straight cut would cause a jump cut, then the audience would be more accepting of 
+a dissolve on this occasion. For example, one camera angle covers a student taking a 
+difficult exam in a classroom. The video source clip lasts 12 minutes – way too long. 
+ 
+ 
+ 
+FIGURE 8.5  Shots that do not respect the action line for people will not cut well together. Screen direction is 
+reversed for Character B. 
+
+
+[IMAGE_MARKER: images/fig_332_p254_16708522.jpeg]
+
+
+[IMAGE_MARKER: images/fig_333_p254_41743cfd.jpeg]
+
+
+[IMAGE_MARKER: images/fig_334_p254_fa66f720.jpeg]
+
+
+[IMAGE_MARKER: images/fig_335_p254_e31f3b6f.jpeg]
+
+
+[IMAGE_MARKER: images/fig_336_p254_6a6f4048.jpeg]
+
+
+[IMAGE_MARKER: images/fig_337_p254_0dced427.jpeg]
+
+
+--- Page 255 ---
+238  Grammar of the Edit
+You must cut it down into shorter, digestible chunks, but rather than having jump cuts 
+at the transitions in this brief montage, you opt to add dissolves, making the otherwise 
+jumpy edits appear smooth and understandable to the audience. Of course, the jump 
+cut version can imply a sense of discomfort and agitation on the part of the exam taker, 
+while the dissolve version will underscore the extreme length of time necessary to com­
+plete this difficult task.
+A similar issue is found in the over-the-shoulder (OTS) shots in Figure 8.6. If the editor 
+were to treat this transition between these shots as a dissolve, the edit would be as 
+equally confusing for the viewer. First, the faces of the man and the woman would 
+superimpose over one another during the dissolve, which would make the viewer 
+wonder whether this visual treatment were somehow symbolic of the couple’s union, or 
+perhaps there is some supernatural activity at play, etc. Second, it would be extremely 
+rare for an editor to use a dissolve during any traditionally edited back-and-forth dia­
+logue scene. There is no reason for it – it just does not make sense; and that may be your 
+creative intention behind making such a visually confusing edit transition. Sometimes 
+turning convention on its head is the best way to express your creative vision – and 
+sometimes it is not.
+If an edit should be a straight cut and it fails as such, then the failure might be 
+compounded by the use of a dissolve – or other sorts of inappropriate transition 
+effects.
+ 
+FIGURE 8.6  The incorrect framing of coverage shots will not work as a straight cut and it is made more 
+complicated and questionable by the use of a dissolve. 
+
+
+[IMAGE_MARKER: images/fig_338_p255_74ad8af0.jpeg]
+
+
+[IMAGE_MARKER: images/fig_339_p255_5a2baeed.jpeg]
+
+
+[IMAGE_MARKER: images/fig_340_p255_8216782f.jpeg]
+
+
+--- Page 256 ---
+Editing Is Manipulation
+Chapter Eight  |  Concluding Thoughts  239
+Editing Is Manipulation
+The very nature of the process – constructing a story from separate and potentially 
+unrelated sources – is very manipulative. Top that with the goal of providing a particular 
+experience to the audience and it seems like all you are doing is manipulating something 
+or someone. But it’s all for a good cause.
+A core goal with fictional narrative motion pictures, as opposed to informational and 
+certain fact-based, educational, non-fiction programming, is to engage the audience, get 
+them to care about the lives of others, and have them willingly suspend their disbelief 
+in the actions and events that they experience on screen. The content of the shots that 
+you edit together, the pacing that you provide to those clips, and the sounds and music 
+that you lay underneath the imagery all lead to mental, emotional, and, often, physical 
+reactions in the viewer. It’s part of why people go to the movies and watch television: To 
+be transported somewhere else, to relate to or even care about other “people,” and to 
+have their emotions manipulated for a short time in a controlled, safe way. When all of 
+the sources of motion picture creation come together in the right way (story, shots, per­
+formance, editing, titles, music, etc.), they will combine to make something very special. 
+Edit for the emotional experience, and you will win over your audience.
+The Role of an Assistant Editor
+As with many trades over the centuries, knowledge is passed down from the more 
+experienced editor to the apprentice or assistant editor. One day, the assistant knows 
+enough and has proven himself or herself skilled enough to branch out on his or her own 
+and become a full-time editor. Many who start out in the field of video editing get their 
+first job as an assistant editor and work their way up from there.
+Responsibilities for assistants can vary widely depending on the type of show produced, 
+the size of the budget, the type of post-production facility, etc. Generally speaking, the 
+assistant is assigned to an editor or an edit suite (the physical room where the editing 
+process takes place). He or she may be responsible for acquiring the raw footage, set­
+ting up a project in the editing software, capturing the picture and sound files onto the 
+computer and media drives, organizing the bin or folder structure within the project, and 
+helping the editor to output any final versions of the edited program for approval copies 
+or eventual mastering of the completed product. The assistant may even get to take a 
+first pass at a pre-edit version of a scene or sequence for the full-time editor to polish – 
+but this is usually done during off hours such as overnights and weekends.

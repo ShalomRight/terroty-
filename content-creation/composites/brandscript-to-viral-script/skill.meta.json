@@ -1,0 +1,14 @@
+{
+  "id": "brandscript-to-viral-script",
+  "title": "BrandScript to Viral Script Studio",
+  "tier": "composites",
+  "domain": "content-creation",
+  "status": "active",
+  "endpoint": "https://rendr-mcp-app-dis5.vercel.app/mcp",
+  "tool_binding": "rendr_generate_brand_script",
+  "agents": [
+    "Agent 3",
+    "Agent 6"
+  ],
+  "description": "Transforms BrandScript into viral video scripts using Robert McKee Expectation Gaps and EOV engineering."
+}

@@ -1,0 +1,203 @@
+=== CH13: Chapter 4: Badge Design Process ===
+
+Chapter 4: Badge Design Process
+
+
+
+
+
+
+
+Chapter 4
+
+
+Badge Design Process
+
+
+Many modern design firms will steer you away from creating a badge design. They will tell you that a badge is too complicated and old-fashioned. They are wrong. A great brand system should be modular, including multiple versions of a logo for different media placements, A brand mark for avatars and small spaces. A horizontal logo for compact spaces like a mobile site. A vertical logo for large spaces like signage and T-shirts. That makes sense, right? Then why not a badge for large spaces like murals, packaging, and posters?
+
+
+A badge is more complex. That is not a bad thing. Telling a more elaborate story makes it more memorable. Badges are not only nostalgic, but can also be very modern depending on how you design them. They are a great tool to add to your brand identity toolbox, especially if you create them properly and intelligently.
+
+
+In this chapter, I will walk you through external shape creation, shape containers, balancing, and how to create a logo system that includes a badge (or badges). You are not going to find this section in any other logo design book, so buckle up and enjoy something that might open your mind.
+
+
+
+
+[IMAGE_MARKER: f0081-01.jpg | Alt: image | Caption: PDCo Badge Designs 2000–2023]
+
+
+
+
+
+
+
+Content Organization
+
+
+The first step in badge design is to figure out what content you have to work with and then organize it. Do not be afraid to make a badge with 15 or more words. An elaborate badge can be beautiful and highly effective.
+
+
+The three most obvious candidates for badge content are the name, the brand mark, and the tagline. If you do not have a tagline, a short descriptor can be helpful. You can research the company to write your own two- or three-word tagline. Many times when building a badge for a brand, I have written a memorable tagline that the company has decided to use in other media placements.
+
+
+Another item to explore is balance words. Balance words are words that are the same length visually, so they balance each other when placed on each side of a badge.
+
+
+Examples are:
+
+
++ Established dates ex: “ESTD” and “2023”
+
+
++ Trademark ex: “TRD” and “MRK”
+
+
++ Location ex: “MPLS” and “MINN”
+
+
++ Descriptor words ex: “QLTY” and “CRFT”
+
+
+Remember that this is your chance to help tell this brand’s story. This is an opportunity to infuse the brand with memorability. If you only insert the same balance words on every badge that you design it will defeat the purpose.
+
+
+Once you have all of the content established, it is time to create a balanced type lock-up. You can build your visual hierarchy at this point. The company name should be the most important element, followed by the brand mark, then the tagline, and lastly the balance words.
+
+
+
+
+[IMAGE_MARKER: f0083-01.jpg | Alt: image | Caption: PDCo Minneapolis Badgehunting Club 2014]
+
+
+
+
+
+
+
+External Badge Shape Containers
+
+
+The external badge shape can play either a huge role or a subtle role depending on how you play it. A circle or an oval is the default and expected solution. That does not mean that it is wrong. It is just more of a neutral solution and may work very well when you have a complex brand mark that needs room to breathe. That said, I always like to explore a shape that is inspired by the geometry of the brand mark.
+
+
+In the example on the left, the brand mark combines a “W” with a roof shape, creating a chevron pointing up. Each of the shape options here is inspired by the roof shape. Some are more unique than others. When I presented this set of six options to my client, they thought that options 1, 4, and 5 were too similar to the shape of a bottle cap. They wanted something more distinctive and felt that options 2 and 6 were too expected. They absolutely loved option 3. It was unique, but familiar to the brand. It integrated and accentuated the roofline while the curves on the sides matched the center shape, making it sing visually.
+
+
+Make sure that you take your time when designing a shape container, trying several options. The more you explore, the better chance you have of finding a brilliant solution.
+
+
+
+
+[IMAGE_MARKER: f0084-01.jpg | Alt: image | Caption: OPTION 1]
+
+
+
+
+
+
+
+[IMAGE_MARKER: f0084-02.jpg | Alt: image | Caption: OPTION 2]
+
+
+
+
+
+
+
+[IMAGE_MARKER: f0084-03.jpg | Alt: image | Caption: OPTION 3]
+
+
+
+
+
+
+
+[IMAGE_MARKER: f0084-04.jpg | Alt: image | Caption: OPTION 4]
+
+
+
+
+
+
+
+[IMAGE_MARKER: f0084-05.jpg | Alt: image | Caption: OPTION 5]
+
+
+
+
+
+
+
+[IMAGE_MARKER: f0084-06.jpg | Alt: image | Caption: OPTION 6
+Wits Logo Process 2016]
+
+
+
+
+
+
+
+How to Use Shape Containers
+
+
+When badge design is first explored, the most expected solution is to wrap typography in a circle around the outside of the shape. There is nothing wrong with this, but it is only one of many ways to organize your typography and your information hierarchy. A different way I love to sort typography and iconography is by using shape containers. You can create any shape you like, but I like to explore shapes that are inspired by the geometry of the brand mark. I prefer the shapes to be symmetrical and well balanced.
+
+
+When creating your shape containers, start by organizing all of your content by size and importance. Then figure out how to visually balance it. Now that you know the general shapes and sizes of the content, you can start to create the shape containers so that they hold the visual content in an aesthetically pleasing manner.
+
+
+In this example, I used an overlapping effect with my shapes to create another shape that was the perfect container for the word “club.”
+
+
+
+
+[IMAGE_MARKER: f0087-01.jpg | Alt: image | Caption: PDCo Portland Badgehunting Club 2014]
+
+
+
+
+
+
+
+Visual Balance
+
+
+The secret to creating a strong badge is visual balance. Ten words organized poorly can be a chore to read. You want to create something visually exciting that makes someone want to read every word in the order you prescribed. To do that you need to create visual balance.
+
+
+Just like you learned in algebra class, everything on the left side of the badge should be balanced with an element on the right side. If you do not have a word, balance the badge by using an icon. It is also important to give each element room to breathe. This is usually called padding or negative space. Not only should you balance the element, you should balance the negative space. You are creating a beautiful visual dance. It should have a lovely rhythm that causes joy at a glance.
+
+
+If you feel like you cannot create a visual balance with the elements you have, perhaps you should add a few more elements. Remember that you are making the rules. Make sure that the rules work in your favor.
+
+
+
+
+[IMAGE_MARKER: f0088-01.jpg | Alt: image | Caption: PDCo Seattle Badgehunting Club 2014]
+
+
+
+
+
+
+
+Logo Systems with Badges
+
+
+Not every logo system should incorporate a badge into its brand identity system. For example, for many tech companies a badge would feel out of place in their brand identity system. My advice is not to force a badge into a brand identity system. Instead, let it feel like a natural extension of the brand you are creating. Make sure that you only add a badge to your system if it feels like it strengthens the brand identity.
+
+
+If you are trying to sell a client on the idea of a badge design, there are two strategic reasons to include one, and knowing these will help you to make your sale. The first is that a badge offers an opportunity to tell a story through both words and visuals. A memorable logo is a successful logo.
+
+
+The second reason is that you can use the extra space to help explain the function of the brand. The City of Shoreview example shown here has both a version of the logo with “City of Shoreview” and a version with “Shoreview.” The shorter “Shoreview” version is preferred. However there are situations where the client will require a badge that provides clarity or an explanation of its function. In this example, the City of Shoreview badge is used to denote that a vehicle is a city vehicle or an employee is a city employee. In these cases, they used the “City of Shoreview” version of the badge.
+
+
+Having a diverse logo system will future-proof the brand, making it functional for years to come.
+
+
+
+
+[IMAGE_MARKER: f0091-01.jpg | Alt: image | Caption: City of Shoreview 2017]

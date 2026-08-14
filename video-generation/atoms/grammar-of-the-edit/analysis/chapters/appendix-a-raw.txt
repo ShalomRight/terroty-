@@ -1,0 +1,295 @@
+=== APPENDIX-A: Helpful Resources (Pages 280–287) ===
+
+--- Page 280 ---
+Glossary  263
+Glossary
+Golden Hour/Magic Hour – The moments just after actual sunset but before the 
+ambient light in the sky fades to night-time darkness. Filmmakers often appreciate the 
+visual quality that the soft top light of dusk creates on exterior scenes.
+Grip – A film crew member whose job is to move, place, and tweak any of the various 
+pieces of film equipment used for the support of camera and lighting units, or devices 
+used to block light, among other duties. A special dolly grip may be used to rig the 
+dolly tracks and push or pull the dolly or camera during the recording of a shot.
+Handheld – Operating the motion picture camera while it is supported in the hands or 
+propped upon the shoulder of the camera operator. The human body acts as the key 
+support device for the camera and is responsible for all movement achieved by the 
+camera during the recording process.
+Hard Light – A quality of light defined by the presence of strong, parallel rays being 
+emitted by the light source. Well-defined, dark shadows are created by hard light.
+Head – The common film term for the beginning of a shot, especially during the post-
+production editing process.
+Headroom – The free space at the top of the recorded frame above the head of the 
+subject. Any object may have headroom. Too much headroom will waste valuable 
+space in the frame, and not enough may cause your subject to appear cut off or trun­
+cated at the top.
+High-Angle Shot – Any shot where the camera records the action from a vertical posi­
+tion higher than most objects being recorded. Example: The camera, looking out of 
+the third-floor window of an apartment house, records a car pulling into the driveway 
+down below.
+High Definition (HD) – A reference to the increased image quality and wider frame 
+size (16:9) of the digital video format, compared to the standard-definition format 
+used for television in the 20th century. The increase in vertical line resolution per 
+frame (720, 1080, 2160) increases the sharpness and color intensity of the playback 
+image. All HD formats use square pixels.
+High-Key Lighting – A lighting style in which a low contrast ratio exists between the 
+brightly lit areas and the dark areas of the frame. Overall, even lighting gives proper 
+exposure to most of the set and characters within it. There are no real dark shadow 
+regions and no real overly bright regions.
+
+
+--- Page 281 ---
+264  Glossary
+HMI – A film lighting fixture in which the internal lamp burns in such a way as to emit 
+light that matches daylight/sunlight in color temperature (5,500–6,000 degrees Kelvin).
+Hood Mount – A device used to mount a tripod head and camera to the hood of a motor 
+vehicle such that the occupants of the vehicle may be recorded while the vehicle is 
+in motion. Often, a large suction cup is employed to help to secure the camera rig to 
+the hood.
+Horizon Line – The distant line that cuts across a film frame horizontally. It is used to 
+help to establish the scope of the film space and define the top and bottom of the film 
+world.
+Incoming Picture – At a cut point, there is one shot ending and another beginning. The 
+shot that is beginning after the cut point is the incoming picture.
+Insert Shot – Any shot inserted into a scene that is not part of the main coverage but 
+relates to the story unfolding.
+Interior – In film terms, any shot that has to take place inside.
+Inter-Title – A title card or opaque graphic that appears on the screen to convey writ­
+ten information.
+Iris – In motion picture equipment terms, the iris refers to the aperture or flexible open­
+ing of the camera lens that controls how much or how little light is used to expose the 
+image inside the camera. Some modern video cameras use an electronic iris that con­
+trols the amount of light automatically. Most high-end HD and emulsion film lenses 
+use an iris of sliding metal blades that overlap to make the aperture smaller or wider. 
+A marked ring on the lens barrel can manually control the size of the opening.
+J-Cut – A particular kind of split edit where the outgoing and incoming video and audio 
+tracks are offset in their actual cut points. The audio tracks cut first and the video tracks 
+cut a few moments later. Also referred to as sound leading picture. The clip segments 
+around this edit will take on a “J” shape. See also Split Edit, Lapping, Sound Bridge.
+Jib Arm – A piece of motion picture camera support equipment that allows the cam­
+era to move around a central fulcrum point, left/right/up/down/diagonally. It may be 
+mounted onto tripod legs or on a dolly.
+Jump Cut – An anomaly of the edited film when two very similar shots of the same sub­
+ject are cut together and played. A “jump” in space or time appears to have occurred, 
+which often interrupts the viewer’s appreciation of the story.
+
+
+--- Page 282 ---
+Glossary  265
+Glossary
+Jump the Line/Cross the Line – Based on the concept inherent to the action line 
+or 180-degree rule, this expression refers to moving the camera across the line and 
+recording coverage for a scene that will not match the established screen direction 
+when edited together.
+Key Light – The main light source around which the remaining lighting plan is built. 
+Traditionally, on film sets, it is the brightest light that helps to illuminate and expose 
+the face of the main subject of the shot.
+Kicker Light – Any light that hits the talent from a 3/4 backside placement. It often 
+rims just one side of the hair, shoulder, or jawline.
+Lapping (picture and sound) – The practice of editing where corresponding outgoing 
+picture and sound tracks are not cut straight, but are staggered so that one is longer 
+and the other is shorter. The same treatment must therefore be given to the incoming 
+picture and sound tracks. See Split Edit, L-Cut.
+L-Cut – A particular kind of split edit where the outgoing and incoming video and audio 
+tracks are offset in their actual cut points. The video tracks cut first and the audio tracks 
+cut a few moments later. Also referred to as picture leading sound. The clip segments 
+around this edit will take on an “L” shape. See also Split Edit, Lapping, Sound Bridge.
+Legs – An alternative name for a camera tripod.
+Lens Axis – In motion picture camera terms, the central path cutting through the mid­
+dle of the circular glass found in the camera’s lens. Light traveling parallel to the 
+lens axis is collected by the lens and brought into the camera that is exposing the 
+recording medium. You can trace an imaginary straight line out of the camera’s lens 
+(like a laser pointer) and have it fall on the subject being recorded. That subject is now 
+placed along the axis of the lens.
+Light Meter – A device designed to read and measure the quantity of light falling on a 
+scene or being emitted from it. Often used to help to set the level of exposure on the 
+film set and, consequently, the setting on the camera’s iris.
+Line of Attention – The imaginary line that connects a subject’s gaze to the object 
+of interest viewed by that subject. Example: A man, standing in the entryway of an 
+apartment building, looks at the nameplate on the door buzzer. The “line” would be 
+traced from the man’s eyes to the nameplate on the wall. The next shot may be 
+a close-up of the nameplate itself, giving the audience an answer to the question, 
+“What is he looking at?” See also Sight Line.
+
+
+--- Page 283 ---
+266  Glossary
+Locked Off – The description of a shot where the tripod head pan and tilt controls are 
+locked tight so that there will be no movement of the camera. If there were a need 
+to make adjustments to the frame during shooting, the pan and tilt locks would be 
+loosened slightly for smooth movement.
+Log – Generally, all shots are written down while shooting. This list is called a shoot­
+ing log. During the creation of an editing project, shots that are going to be used 
+from original sources are also logged. After the entire sequence is completed, an edit 
+decision list (an edit log) can also be created to keep track of the shots used and the 
+timecodes associated with their clip segments.
+Long Shot/Wide Shot – When photographing a standing human subject, his or her 
+entire body is visible within the frame and a large amount of the surrounding environ­
+ment is also visible around him or her.
+Look Room/Looking Room/Nose Room – When photographing a person, it is the 
+space between his or her face and the furthest edge of the film frame. If a person 
+is positioned frame left and is looking across empty space at frame right, then that 
+empty space is considered the look room or nose room.
+Looping (audio recording) – An audio post-production process in which actors 
+re-record better-quality dialogue performance in a controlled studio. This new, clean 
+audio track is then edited into the motion picture and appears in sync with the orig­
+inal picture.
+Low-Angle Shot – Any shot where the camera records the action from a vertical posi­
+tion lower than most objects being recorded. Example: The camera, on a city side­
+walk, points up to the tenth floor of an office building to record two men suspended 
+with rigging cleaning the windows.
+Lower Third – A title or graphic that appears as a superimposed visual element across 
+the bottom lower third of the screen. Usually used to identify a person or place in a 
+factual news piece or a documentary interview.
+Low-Key Lighting – A lighting style in which a large contrast ratio exists between the 
+brightly lit areas and the dark areas of the frame. Example: Film noir used low-key 
+lighting to create deep, dark shadows and single-source key lighting for exposure of 
+the principal subjects of importance.
+Mastering – The process of creating the final version of an edited program or film that 
+looks and sounds the best and will be used to create other copies for distribution.
+
+
+--- Page 284 ---
+Glossary  267
+Glossary
+Match Dissolve – A dissolve between two shots whose visual elements are compo­
+sitionally similar. Shape, color, mass, or brightness of the outgoing shot will dissolve 
+into visually similar shape, color, mass, or brightness of the incoming shot.
+Matching Shots/Reciprocating Imagery/Answering Shots – When shooting cov­
+erage for a scene, each camera set-up favoring each character being covered should 
+be very similar if not identical. You should match the framing, camera height, focal 
+length, lighting, etc. When edited together, the matching shots will balance one 
+another and keep the information presented about each character consistent.
+Medium Shot – When photographing a standing human subject, the bottom of the 
+frame will cut off the person around the waist.
+Middle Ground – The zone within the depth of a filmed frame where, typically, the 
+majority of the important visual action will take place. Objects in the middle ground 
+may be obscured by other objects in the foreground, but middle-ground objects may 
+then also obscure objects far away from the camera in the background.
+Monocular Vision (camera lens) – A visual system in which only one lens takes in 
+and records all data. The 3D aspect of human binocular vision is not present in the 
+monocular vision of the film or video camera.
+Montage – (1) The French word for editing; (2) a series of edits that show an event or 
+events that happen over time but are condensed into a brief episode of screen time 
+and usually edited to music; (3) a sequence of edited film clips that generates a new 
+meaning for the viewer based on the juxtaposition of the individual shots’ contents.
+MOS – A term applied to shots purposefully recorded without sound. It should be noted 
+on the clap slate and on the camera report and camera log. Although originating in 
+the early days of sync sound emulsion film production, it may be used on any project 
+where a camera records the visual images and a separate device records the audio 
+signal. The post-production team know not to search for a sync sound clip that corre­
+sponds to that MOS picture clip.
+Motivated Light – Light, seen on a film set, that appears to be coming from a light 
+source within the film’s pretend world.
+Natural Light – Any light that is made by a non-manmade sources such as the sun or fire.
+Natural Sound (NATS) – Audio ambience or background sounds recorded on the film 
+set at the time of the picture being recorded.
+
+
+--- Page 285 ---
+268  Glossary
+Natural Wipe – Any large visual element that can move across and obscure the frame 
+while recording a shot on a film set or location. This object naturally wipes the frame 
+and blocks the view of the main subject or object of interest.
+Negative Space – An artistic concept wherein unoccupied or empty space within a 
+composition or arrangement of objects also has mass, weight, and importance, and is 
+worth attention. Used to help to balance actual objects within the frame.
+Neutral-Density (ND) Filter – A device that reduces the amount of light entering a 
+camera (density), but does not alter the color temperature of that light (neutral). It is 
+either a glass filter that you can apply to the front of the camera lens or, with many 
+video cameras, a setting within the camera’s electronics that replicates the reduced 
+light effect of neutral-density glass lens filters.
+Noddy – Any reaction shot of a person used as a cutaway. Most often associated with 
+news interviews and some documentary pieces, these shots of heads nodding are 
+usually recorded after the main interview and are edited in to cover up audio edits.
+Normal Lens – A camera lens whose focal length closely replicates what the field of 
+view and perspective might be on certain objects if those same objects were seen 
+with human eyes.
+Objective Shooting – A style of filmmaking where the subjects never address the exist­
+ence of the camera. The camera is a neutral observer, not actively participating in the 
+recorded event but simply acting as the “seeing eyes” for the benefit of the audience.
+Outgoing Picture – At a cut point, there is one shot ending and another beginning. The 
+shot that is ending prior to the cut point is the outgoing picture.
+Overexposed – A state of an image where the bright regions contain no discernable 
+visual data but appear as glowing white areas. The overall tonality of this image 
+may also be lacking in true “black” values so that everything seems gray to white in 
+luminance.
+Overheads – Drawings or diagrams of the film set, as seen from above like a bird’s-eye 
+view, that show the placement of the camera, lighting equipment, talent, and any set 
+furnishings, etc. These overheads will act as a map for each department to place the 
+necessary equipment in those roughed-out regions of the set.
+Overlapping Action – While shooting coverage for a particular scene, certain 
+actions made by the talent will have to be repeated from different camera angles 
+
+
+--- Page 286 ---
+Glossary  269
+Glossary
+and framings. When cutting the film together, the editor will benefit from having the 
+talent making these repeated movements, or overlapping actions, in multiple shots 
+so that when the cut is made, it can be made on the matching movement of the 
+action across the two shots.
+Over-the-Shoulder (OTS) Shot – A shot used in filmmaking where the back of a char­
+acter’s head and one of his or her shoulders create an “L” shape in the left/bottom or 
+right/bottom foreground and act as a “frame” for the full face of another character 
+standing or seated in the middle ground opposite to the first character. This shot is 
+often used when recording a dialogue scene between two people.
+Overwrite – Mostly associated with video editing, this is an edit command that actu­
+ally writes new frames of picture and/or sound over the top of, and replacing, existing 
+video.
+Pan – Short for “panoramic,” this is horizontal movement of the camera, from left to 
+right or right to left, while it is recording action. If you are using a tripod for camera 
+support, the pan is achieved by loosening the pan lock on the tripod head and using 
+the pan handle to swivel the camera around the central pivot point of the tripod to 
+follow the action or reveal the recorded environment.
+Pan and Scan – A process used in standard-definition television broadcasting where 
+an original widescreen motion picture image is cropped down to fit into a 4:3 aspect 
+ratio window (the screen size of SDTV) and slid or panned left and right to help to 
+maintain some degree of picture composition. If a widescreen image did not have the 
+pan-and-scan treatment, it would have to have the letterbox treatment (black bars 
+at the top and bottom) to show the entire widescreen aspect ratio inside the squarer 
+4:3 TV screen.
+Pan Handle – A tripod head with a horizontal pivot axis allows for the panning action 
+of the camera, either left or right. The pan handle is a stick or length of metal tubing 
+that extends off the tripod head and allows the camera operator to control the rate 
+of movement of the camera pan by physically pushing or pulling it around the central 
+axis of the tripod.
+Pedestal – A camera support device that has vertical boom and 360-degree freewheel 
+capabilities. Most often used on the floor of a television studio.
+Picture Lock – The phase of editing a motion picture where there will be no more 
+additions to or subtractions from the picture track(s). The duration of the movie will 
+
+
+--- Page 287 ---
+270  Glossary
+no longer change. From this point forward, the remaining audio track construction and 
+tweaking may take place.
+Point of View (POV) – In filmmaking terms, any shot that takes on a subjective vantage 
+point. The camera records exactly what one of the characters is seeing. The camera 
+sits in place of the talent, and what it shows to the viewing audience is supposed to 
+represent what the character is actually seeing in the story. It can help the audience 
+to relate to that character because they are placed in that character’s position.
+Point Source – A light source derived from a specific, localized instance of light 
+generation/emission. A non-diffused light source.
+Post-Production – The period of work on a motion picture project that occurs after all 
+of the action is recorded with a camera (also known as production). Post-production 
+can include picture and sound editing, title and graphics creation, motion effects ren­
+dering, color correction, musical scoring and mixing, etc.
+Practical – A functional, on-set lighting fixture visible in the recorded shot’s frame that may 
+actually help to illuminate the set for exposure. Example: A shot of a man sitting down 
+at a desk at night. Upon the desk is a lamp whose light illuminates the face of the man.
+Pre-Production – The period of work on a motion picture project that occurs prior to 
+the start of principal photography (also known as production). Story development, 
+script writing, storyboards, casting, etc. all happen during this phase.
+Production – The period of work on a motion picture project that occurs while the 
+scenes are being recorded on film or video. This could be as short as a single day for 
+a commercial or music video or last several months for a feature film.
+Proscenium Style – In theater as well as motion pictures, a way to stage the action 
+such that it is seen from only one direction. The audience or, for the film, the camera 
+view and record the action from only one angle.
+Pulling Focus – Camera lenses that have manual controls for the focus will allow a 
+camera assistant or camera operator to move the plane of critical focus closer to the 
+camera, therefore shifting the distance of the zone that appears to be in sharp focus 
+within the depth of the frame. This is often done to shift focus from an object further 
+in the frame to one closer within the frame.
+Punch-In – When two or more separate shots of differing frame sizes cover the same 
+subject along the same camera axis. See also Axial Edit, Cut-In.

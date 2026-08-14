@@ -1,0 +1,1179 @@
+=== CH04: Assessing Footage: Selecting Shots for the Edit (Pages 114–145) ===
+
+--- Page 114 ---
+Criteria for Shot Assessment
+Chapter Four  |  Assessing Footage  97
+rationalize the extremes of dark and light imagery – supposedly originating in the same 
+place and time. For everyone’s sake, either correct the exposure and color issues or do 
+not use the footage in the final project, if at all possible.
+Screen Direction
+This is mostly an issue with scripted fictional narrative media, but it comes up in other 
+genres as well. Subject movement out of the frame of one shot and into the frame of the 
+next shot should maintain consistent screen direction. To clarify, frame left is screen left 
+and frame right is screen right when watching the images. The diegetic film space itself, 
+the world in which the characters live and move, must be considered as real space; 
+therefore, it should comply to the same rules of left, right, up, down, near, far, etc.
+If Shot A shows a character exiting frame left, then, when you cut to Shot B, the same 
+character should be entering from frame right. The character’s direction of movement 
+within the film space should be consistent: Right to left and right to left again (Figure 4.4). 
+Done incorrectly, this could cause a momentary confusion in the viewer. As an example, 
+if you show a character exiting frame left in Shot A, then show the same character 
+entering from frame left in Shot B, it will appear as though the character has simply 
+turned around and is magically re-entering a different location. This can also appear 
+as a jump cut. Some schools of thought say “anything goes” in today’s motion media 
+ 
+ 
+FIGURE 4.4  Maintaining screen direction of subject movement between shots helps to orient the action and 
+reinforces the viewer’s understanding of the film space. 
+
+
+[IMAGE_MARKER: images/fig_099_p114_7a191ccd.jpeg]
+
+
+[IMAGE_MARKER: images/fig_100_p114_fad7a85b.jpeg]
+
+
+[IMAGE_MARKER: images/fig_101_p114_8eee9c7f.jpeg]
+
+
+[IMAGE_MARKER: images/fig_102_p114_98c0911a.jpeg]
+
+
+--- Page 115 ---
+98  Grammar of the Edit
+world of movies, streaming shows, and web videos. They are counting on the viewing 
+public’s sophistication in understanding cinematic language. This may be, but you can 
+never go wrong with maintaining proper screen direction – allowing for deviations if the 
+genre calls for it.
+The 180-Degree Rule/Axis of Action
+Continuing the logic of our screen direction discussion, you must also analyze the 
+footage to make sure that the production team respected the axis of action or the 
+imaginary line while they were recording coverage for the various scenes – especially 
+in fictional narrative programming. As you may know, the 180-degree rule is estab­
+lished from the first camera set-up covering the action of a scene. This framing is usually 
+a wide shot showing the subjects and their environment. An imaginary line, following 
+the direction of the subject’s sight line, cuts across the set or location and defines 
+what is frame left and what is frame right. Each successive medium or close-up shot 
+of the talent within the scene should be set up with the camera on the same side of 
+this line of action. If this axis of action has not been respected, then, to the viewing 
+audience, the spatial relationships of the talent will be flipped left to right or right to 
+left. Traditionally, screen direction is maintained by shooting all of the coverage from the 
+one, initially established, side of this line.
+If you consider one of the alternative names for this practice, the 180-degree rule, it 
+might help to clarify what is going on. When the camera crew record the wide shot for 
+a two-person dialogue scene, they have established the physical locations of each sub­
+ject and the direction of their lines of attention or sight lines. The imaginary line, estab­
+lished by talent sight lines, bisects an imaginary circle around the talent and makes a 
+180-degree arc within which the camera should move for recording more set-ups. If the 
+camera were to move across this line to shoot an individual’s close-up, that character, 
+once edited into the scene, will appear to be turning and facing the opposite direction. 
+This will look incorrect to the audience because the shot will break from the established 
+screen direction for this scene. As a result, you really should be careful if you are looking 
+to edit in a shot that has crossed the line (Figure 4.5).
+Many filmmakers today are rather relaxed with this “rule.” A free-form approach to 
+talent and camera movement, plus the sophistication of the viewing audience, allow for 
+some switches within the scene coverage. Although you can never go wrong in using 
+the traditional action line guide, use the shots that fit the editing style of the scene or 
+program and go for the strongest performances.
+
+
+--- Page 116 ---
+Criteria for Shot Assessment
+Chapter Four  |  Assessing Footage  99
+ 
+ 
+ 
+ 
+ 
+FIGURE 4.5  Coverage shots that cross the line may not be usable because they break the established screen 
+direction for the scene. The two characters end up looking off screen in the same direction rather than looking 
+back and forth at one another across the open film space between them. 
+
+
+[IMAGE_MARKER: images/fig_103_p116_126aef20.jpeg]
+
+
+[IMAGE_MARKER: images/fig_104_p116_5d9136ed.jpeg]
+
+
+[IMAGE_MARKER: images/fig_105_p116_e58434f7.jpeg]
+
+
+[IMAGE_MARKER: images/fig_106_p116_4f257c86.jpeg]
+
+
+[IMAGE_MARKER: images/fig_107_p116_35791585.jpeg]
+
+
+[IMAGE_MARKER: images/fig_108_p116_bd6d7577.jpeg]
+
+
+[IMAGE_MARKER: images/fig_109_p116_bb8bb0e1.jpeg]
+
+
+[IMAGE_MARKER: images/fig_110_p116_f082e2d1.jpeg]
+
+
+[IMAGE_MARKER: images/fig_111_p116_0e6d3e8e.jpeg]
+
+
+[IMAGE_MARKER: images/fig_112_p116_409a4029.jpeg]
+
+
+--- Page 117 ---
+100  Grammar of the Edit
+The 30-Degree Rule
+Based on the concept of the 180-degree rule, the 30-degree rule calls for the camera 
+crew to move the camera around the 180-degree arc by at least 30 degrees before they 
+set up for a new coverage shot of the talent. The reason is simple. If two images of 
+one person (a medium long shot and a medium shot [MS]) are shot from two locations 
+around the 180-degree arc and the physical distance between camera set-ups is less 
+than 30 degrees apart, then the two shots, when cut together by the editor, will look too 
+similar on the screen and cause a “jump” in the mind of the viewer (Figure 4.6).
+This is one example of how a jump cut can occur. Without sufficient movement around 
+the shooting arc, the viewpoint that the camera offers is too similar to the previous one 
+and the subject will occupy nearly the same frame space. If you have to edit these two 
+similar shots together, the imagery will appear to suffer an immediate jump in space and 
+possibly in time. The angles of coverage and the shot type must be different enough to 
+allow a believable alteration in viewpoints across the cut.
+As the editor, you cannot control where the camera was placed for the close-up cover­
+age, but you do have control over what two shots you juxtapose together at a cut point 
+(provided there are more than two angles of coverage). Make sure that the two shots 
+ 
+ 
+FIGURE 4.6  It is best to edit coverage shots whose individual angles on action are greater than 30 degrees 
+apart along the 180-degree arc. If the camera angles covering the action are too similar, as in this example, the 
+audience will perceive the edit as a type of jump cut. Images also containing very different subject sizes on 
+screen would work best at the edit point. 
+
+
+[IMAGE_MARKER: images/fig_113_p117_11fa697b.jpeg]
+
+
+[IMAGE_MARKER: images/fig_114_p117_97f2a14d.jpeg]
+
+
+[IMAGE_MARKER: images/fig_115_p117_7b7dca5d.jpeg]
+
+
+--- Page 118 ---
+Criteria for Shot Assessment
+Chapter Four  |  Assessing Footage  101
+are sufficiently different in their horizontal angle on action so they do not appear to 
+jump while viewing them across the edit. It would be best if the two shots at the cut 
+point also had different focal lengths or obviously different subject sizes within their 
+frames – further reducing the likelihood of a jump cut.
+Matching Angles
+When shooting dialogue scenes, the production team will most often shoot what are 
+called matching angles: Coverage of each character in each shot type where the angle 
+on the person, her or his size in the frame, the lighting scheme, and the focus on the 
+faces are all consistent with one another. One person’s close-up will look very similar to 
+the other person’s close-up, but they will be on opposite sides of the frame. The compo­
+sitions of the matching shots mirror one another (Figure 4.7).
+The traditional master scene filmmaking technique has historically called for an “out­
+side-in” construction of a scene’s progression from beginning to end. Although not adhered 
+to as much these days, it is a tried-and-true technique that will work for almost any motion 
+picture. As an editor, you might assemble a traditional scene something like this:
+•	 Establishing shot – A very wide shot showing the location where the scene is to 
+take place; may be an exterior even if the scene takes place on an interior set
+•	 Wide shot – Showing the characters and their placement in the film space
+•	 Closer two-shot – Bringing the two characters together in a tighter framing
+•	 Over-the-shoulder (OTS) shot of the first character
+•	 Answering OTS shot of the other character
+•	 Medium close-up (MCU) of the first character
+•	 Answering medium close-up of the second character
+ 
+FIGURE 4.7  Use matching angles of shot types when editing coverage for a scene involving more than one 
+person. When cutting back and forth between these close-ups, the audience senses the balance and the equality 
+within the scene. 
+
+
+[IMAGE_MARKER: images/fig_116_p118_e3a3675c.jpeg]
+
+
+[IMAGE_MARKER: images/fig_117_p118_bfc24d71.jpeg]
+
+
+--- Page 119 ---
+102  Grammar of the Edit
+Cutting back and forth between matching coverage shots (OTS, MS, CU, etc.) will be 
+easily accepted by the viewing audience because the images, although of two different 
+people on opposite sides of the screen, “answer” one another and look like they belong 
+together – mirroring one another. In other words, the visual aspects of these images 
+match, but in reverse.
+Matching Eye-Line
+Eye-line (sight line) is an imaginary line that connects a subject’s eyes to whatever 
+object holds his or her attention within the film world. If two people are speaking with 
+one another, the other person’s face or eyes are often the object of interest, so the 
+eye-line would trace from Character A’s eyes to Character B’s face/eyes. It could be a 
+person looking at a clock, or a dog, or a work of art, etc. Getting the audience to trace 
+the eye-line from a character in a close framing to an object of interest not in the same 
+frame can be tricky.
+When you cut away from the shot of the person looking off screen to the shot of his or 
+her object of interest, the eye-line must match (Figure 4.8). The audience must be able 
+to trace the imaginary line from the subject’s eyes, across the cut point, and to the object 
+contained within the new shot. If this line does not flow correctly, then the audience will 
+feel like something is just not right. As an editor, you cannot really fix eye-line mistakes; 
+you will just have to find some other way to cut around the issue (see the sections on 
+the use of inserts and cutaway shots later in the book).
+Continuity of Action
+We discuss this in detail throughout the book, but it is a topic that frustrates many 
+editors. The action performed by or around the talent in one shot should match, 
+relatively exactly, the same performed action as seen in a different framing, angle 
+and/or focal length within the same scene’s coverage. This is called an action edit 
+ 
+FIGURE 4.8  The eye-line or imaginary lines of attention should match across the cut point between two shots. 
+
+
+[IMAGE_MARKER: images/fig_118_p119_afaaf2f1.jpeg]
+
+
+[IMAGE_MARKER: images/fig_119_p119_6c46bea5.jpeg]
+
+
+--- Page 120 ---
+Criteria for Shot Assessment
+Chapter Four  |  Assessing Footage  103
+or continuity edit. Humans are very good at determining fluidity of motion. When 
+things do not flow – when supposedly continuous actions do not match across a cut 
+point – it is easily noticed (Figure 4.9).
+Your job will be to finesse these action cuts as best as possible. Unless there is an 
+obvious glitch clearly observable in a shot, you may not be able to tell that actions will 
+not match until after the footage review stage. Save all of the good takes and see which 
+ones eventually cut best with one another. Trimming just a frame or two from the tail 
+of one shot or from the head of the next might be enough to smooth over minor errors 
+in continuity of action, but anything major will need to be addressed by other, more 
+creative editing options – perhaps a simple cutaway or a customized effect – that fit the 
+style of the project.
+Performance
+The performance that an actor delivers on the film set is certainly an issue that the 
+editor has absolutely no control over; it is decided between the actor and the direc­
+tor during production. You cannot fix bad acting or bad direction of good actors during 
+post-production. You can, however, hide it or mask it through creative editing. As the 
+editor, you set the pacing of the scene and the order and timing of line delivery, and, 
+through the juxtaposition of clips of varying performances, you can alter the tone, mood, 
+or perceived behavior of a character. You decide which performance works best in the 
+edited story.
+Sometimes, there simply is nothing else to cut to and there are no “better” takes to use. 
+Cut in what you think works best for the overall scene, grin and bear it, and move on. 
+If the talent’s performance is actually very strong but their ability to match their business 
+(holding a bottle or mobile phone, brushing of the hair, etc.) is what makes a certain take 
+less appealing, be ready to cut in the best performance and let the discontinuity of the 
+ 
+FIGURE 4.9  Watch out for continuity of action issues within the shots you are considering for the edit. Here, 
+the water bottle jumps hands across the cut point. 
+
+
+[IMAGE_MARKER: images/fig_120_p120_7cd97cf0.jpeg]
+
+
+[IMAGE_MARKER: images/fig_121_p120_4e94a574.jpeg]
+
+
+--- Page 121 ---
+104  Grammar of the Edit
+little business stand as it is. You will find that strong performances do what they are 
+supposed to do: Engross the audience and involve them more deeply in the story. A minor 
+continuity glitch will most likely not even be noticed when actors are delivering a great 
+performance to the engaged audience.
+Continuity of Dialogue/Spoken Words
+Be aware of talent line delivery when reviewing the footage. Does the performer say 
+different words from take to take and shot to shot? Is there a different timbre in the 
+voice or a modified rate of delivery? Directors will often encourage actors to try differ­
+ent emotions, tactics, and approaches to how the character is speaking and behaving. 
+These variations can be a goldmine if they all work together in the scene. If they cannot 
+be joined together, then the editor will be faced with some challenges. Laying in dif­
+ferent audio from alternative takes may alleviate some of these issues, but sometimes 
+things just will not match. As with most audio issues, there may be a way around them 
+for a fix (think automated dialogue replacement, or ADR), so keep the footage for later 
+use. Ultimately, you may decide that going with the best performance is better than 
+sticking with action or dialogue continuity within a scene (Figure 4.10).
+Be aware that similar issues may be uncovered while editing documentary or other 
+non-fiction motion media products. A person being interviewed may alter his or her 
+speaking style in pace, volume, or intonation, etc., while answering just one question or 
+addressing one aspect of the topic being discussed. An editor often has to condense an 
+individual’s response for time or clarity of message, and if the pace, volume, or tone do 
+not match between and among words, then the audio portion of the edit will be com­
+promised or unable to be achieved as desired. Similar issues may be found in the mono­
+logue or narration of vlog hosts, recording themselves, who do a lot of direct-to-camera 
+ 
+       “You see, it’s like this…”                               “Well, this is how it is…”
+FIGURE 4.10  Lines of dialogue that stray from the script may come from inspired performances and even 
+create a better story. Inconsistencies in speech from an interviewee may cause an editorial headache on a 
+documentary show. 
+
+
+[IMAGE_MARKER: images/fig_122_p121_dfd7ceda.jpeg]
+
+
+[IMAGE_MARKER: images/fig_123_p121_e2705875.jpeg]
+
+
+--- Page 122 ---
+Criteria for Shot Assessment
+Chapter Four  |  Assessing Footage  105
+addressing in their performances. The solo content creator may try out a variety of ways 
+of intoning a certain phrase or conveying a particular point on their video’s topic. One 
+will often find such “takes” with stand-up news journalists out in the field recording the 
+“pre-taped” segment for a mobile story.
+Audio Quality
+Any sound sources, whether from a digital recorder, computer media files, or even older 
+HD videotape, must be of good quality to be used in the final audio mix. This holds espe­
+cially true for any of the synchronous sound recordings from the production footage.
+Some obvious issues to listen for:
+•	 Levels – The volume should be adequate: Not too quiet and not too loud 
+(over-modulated) (Figure 4.11). Although the industry has a suggested range 
+(mixing between −10 db and −20 db), each project will call for individual treat­
+ments based on what is loud and what is soft for that particular content, the 
+purpose of the video, and the intended means of exhibition.
+Pretty much all software has a means for increasing or lowering the audio 
+levels of master clips, clip segments, and overall sequences. These are some­
+times referred to as “gain control.” Keep in mind that if you are given very quiet 
+FIGURE 4.11  Choose material with the best audio first. Example 1 shows an audio clip that was recorded with 
+very low levels. The sound energy waveform is a thin strip and the playback is quiet. Example 2 shows an audio 
+clip with very high energy levels. The overall sound levels are loud. There may be ways to do simple fixes with 
+audio-“sweetening” software to even out these two clips to proper levels.
+
+
+[IMAGE_MARKER: images/fig_124_p122_f6065744.jpeg]
+
+
+--- Page 123 ---
+106  Grammar of the Edit
+production/sync audio files, boosting their levels will not only raise the volume of 
+the important spoken words you want to hear, but all other background sounds, 
+including “white noise,” that you do not want to hear.
+•	 Presence – Does the audio recording match the image size? If it is a CU of a 
+human subject talking, do the words sound like they are up close to the camera 
+or far away? If it is a long shot with the talent further away from the camera, 
+does the audio represent the correct distance perspective? Ideal microphone 
+placement during a scene may or may not have been done for the images 
+recorded. Equalization effects might be able to help in situations like this.
+•	 Hiss – Is there any background (electronic) “hiss” or buzzing, etc., in the audio 
+signal? Audio filters or effects in your software may be able to “phase out” this 
+offending frequency range.
+•	 Overlap – Do the performers speak over each other’s lines of dialogue? You 
+cannot isolate an individual’s line delivery if many subjects are speaking all at 
+once – especially if only one microphone was used. In the ideal scenario, each 
+take of dialogue recorded during production was done clean with no overlap 
+so you, as the editor, may purposefully construct an overlapping moment of 
+dialogue in post-production.
+•	 Ambience pollution – This is unwanted sounds from the recording environ­
+ment such as jet engines, air conditioner compressors, traffic, radios or music, 
+footsteps, nearby conversations, etc. If the audio pollution is too problematic, 
+ADR and a carefully constructed ambience and sound effects (SFX) tracks may 
+need to be created.
+•	 Room tone – Did the production sound recordist provide the editor with at least 
+60 seconds of room tone for each location/set that appears in the project? As 
+you should recall, room tone is a special “ambience” or “wild” recording (typi­
+cally meaning that no usable image was captured at the same time as the sound 
+was recorded) that simply documents the sound of the physical space where 
+the action for that scene took place. Editors use it to smooth out the audio bed, 
+especially around dialogue cutting or ADR use.
+•	 Does audio exist? Some technical issues (batteries, cabling, switches not 
+switched, etc.) can result in no audio being recorded while the picture is recorded. 
+You may find that the corresponding audio for a picture track you have was simply 
+never recorded. If the production team were particularly lax with performing 
+proper head slates at the beginnings of each shot, then you might have a pur­
+poseful MOS shot or it might be a technical glitch. Have fun figuring it out!
+
+
+--- Page 124 ---
+Be Familiar with All of the Footage
+Chapter Four  |  Assessing Footage  107
+•	 Rights – It is easy to grab a portion of your favorite pop song and lay it in under 
+your picture tracks, but if you do not own the rights (which is doubtful) or you do 
+not acquire the right of use (which can be rather difficult and expensive), then 
+you most likely cannot use that piece of music in your video if you ever intend 
+to post it publicly. Use of copyrighted music may be okay in your own private, 
+practice videos or for school projects, but sourcing other rights-acquired music 
+would always be best.
+Creative artists, producers, music publishing companies, etc., are very strict 
+about rights of use, so be careful what you select and edit into your sequence. 
+Fair use for educational or artistic repurposing rights walk a blurry line, so it 
+might be best to seek out friends with bands or local groups who may be open to 
+granting you the rights of use of their songs. Explaining this to clients might be 
+challenging, but they will thank you for it in the end. “Rights-free” music tracks 
+are also available for download from many sources on the Internet. The adven­
+turous among you might actually try to compose your own – which is doable 
+with many free Apps and relatively inexpensive music creation software.
+Unlike bad focus, there are some tricks that can be done to improve the sound quality of 
+the audio. Video- and audio-editing software applications usually have simple controls 
+for managing the easy stuff like volume levels and panning (moving between left and 
+right stereo channels). Special audio filters or effects also exist to handle the more chal­
+lenging audio signal manipulations (e.g., pitch shifting, time compression, reverb, equali­
+zation, hum removal, etc.). If the audio is really bad and cannot be salvaged by tweaking 
+with the audio software, then you still have the option of replacing it entirely with new, 
+cleanly recorded dialogue audio files that will match the picture exactly. Some refer to 
+this process as looping or ADR. An audio engineer is more likely to do this re-recording 
+work with the acting talent, but the editor would most likely edit the ADR audio tracks 
+into the timeline. Of course, on small projects you would have to do all of this yourself. So, 
+if the pictures are good, but the audio is bad, the media may still be usable – depending 
+on the project, time, and availability of the talent – for post-production dubbing.
+Be Familiar with All of the Footage
+Reviewing and assessing the footage for quality issues and gauging usability at the very 
+beginning of the editing process serve a two-fold purpose. Obviously, this will help you to 
+“pull the selects” or set aside the best shots for use in your assembly edit. It also forces 
+you to become familiar with all of the footage shot for the project. This is exceedingly 
+
+
+--- Page 125 ---
+108  Grammar of the Edit
+important because it will be your job to know what options you have during the cutting 
+process. Although not as popular today, capturing from a tape source into your computer 
+allows you to experience the tapes in real time and to get your first familiarity with the 
+material. If you are working with digital media files copied from a camera’s hard drive or 
+memory card, you will still have to watch all of the footage to assess quality and usability 
+once it is available on your editing system. Plan for this extra time. Some editors choose 
+to review the quality of all the video/audio clips on the operating system level prior to 
+importing into an editing software project. This may be especially helpful if your video 
+editing media drive does not have much available storage space remaining.
+For scripted fictional narrative films, the script initially guides your approach, and the 
+footage may match up for the most part. Use the best material you have when you 
+follow the script’s framework. As the editor, though, you are often given the ability 
+to rework scene order and restructure the story a bit differently than what the script 
+called for originally. You are paid for your storytelling abilities, not just to be an assem­
+bly robot. If you are working with documentary, news, or even reality TV footage, you 
+will have to be rather familiar with everything that is shown (the coverage of events or 
+the B-roll) and with everything that is said (interviews, narration tracks, etc.). Adding 
+comments to your clips, embedding markers with script lines, or having a timecode 
+transcript of interviews can all be helpful. The extreme importance of solid project 
+and media file organization cannot be emphasized enough here. You never know which 
+piece of footage will turn a good edit into a great edit. As you begin to frame the story 
+during the edit, the footage itself helps to give it form, direction, influence, etc. An 
+editor familiar with all of his or her building blocks can construct a better project.
+Chapter Four – Final Thoughts: 
+Judge, Jury, and Editor
+The job of the editor goes well beyond just slapping together a few pictures and sounds 
+with a song and a title or two. The editor is the person at the end of the creativity chain 
+who takes all of the available material (all of the production footage, graphics, music, 
+etc.) and puts it together in such a way that it makes sense, tells a story, gives informa­
+tion, and/or entertains a particular audience. An editor is a storyteller who also must 
+possess technical knowledge, not just of the editing tools he or she uses to conduct the 
+edit, but also of film language: The grammar of the shots and the quality of the sounds.
+This chapter has presented you with a review of the simple criteria upon which you can 
+base your judgments of “good” or “no good” where the footage is concerned. Knowing 
+
+
+--- Page 126 ---
+Chapter Four – Principles in Practice
+Chapter Four  |  Assessing Footage  109
+what not to use in your edited piece is almost as important as knowing what to put in it. 
+Understanding film language and having the ability to scan picture and sound clips for 
+compromising quality issues are important first steps in becoming a good editor.
+Chapter Four – Principles in Practice
+Reason
+This is a question of shot composition that has failed at the shooting stage. As an 
+editor, you will not be able to change this questionably composed image. The pres­
+ence of unwanted lines, shapes, objects, signs, etc., in the shot’s background can 
+be rather confusing or distracting to the viewer. It may also result in a humorous 
+reaction not wanted by the filmmakers at that time. If offered such a shot, it is best 
+not to use it if at all possible (Figure 4.12).
+Solution
+There really is no solution to this problem short of using some special effects like a pic­
+ture-in-picture, a split screen, or some kind of mask, clone, or blur effect that either crops 
+or obscures the offending background object. Of course, if the filmmakers made such 
+a composition intentionally for comedic reasons, then it would be appropriate for use.
+ 
+ 
+FIGURE 4.12  Poor shot composition is not the fault of the editor, but the choice to use any of these shots in 
+the final edit does fall under her or his domain. Omit, use effects, or just go for it, but be aware of the possible 
+consequences when the audience observe these oddly placed background objects. 
+☞  PIP #1 Avoid Shots Where Distracting Objects 
+Are Too Near the Subject’s Head
+
+
+[IMAGE_MARKER: images/fig_125_p126_e9ce0d15.jpeg]
+
+
+[IMAGE_MARKER: images/fig_126_p126_df8438b4.jpeg]
+
+
+[IMAGE_MARKER: images/fig_127_p126_2a2bfca8.jpeg]
+
+
+[IMAGE_MARKER: images/fig_128_p126_e3b17ccd.jpeg]
+
+
+--- Page 127 ---
+110  Grammar of the Edit
+Exception
+You may be able to use this shot if it has a very shallow depth of field and the 
+background (containing the offending object) is almost completely out of focus. The 
+only other possible use is in a fast montage, where the shot is seen only for a very 
+brief moment.
+Reason
+This type of framing may be considered aesthetically unpleasing by many viewers, 
+but that would not be your fault for you did not shoot the footage. Attempting to use 
+closer shots (MSs, medium close-ups) that have such framing will cause complica­
+tions for the edit. When the partial face of a character is in one shot and then that 
+same face needs to be cut to for the next shot, it will cause a jump cut or potentially 
+a continuity problem with action, line delivery, performance, or screen direction 
+(Figure 4.13).
+Solution
+Sometimes the shot can be used, but it depends on what comes before and what 
+comes after. It also depends on the duration of the shot and the type of motion media 
+project being edited.
+ 
+FIGURE 4.13  Compositions like these can make a smooth edit tricky. Try to avoid using footage that contains 
+missing heads or where portions of faces are only partially visible. 
+☞  PIP #2 Avoid Shots Where the Subject Gets 
+Awkwardly Cut Off at the Edge of the Frame
+
+
+[IMAGE_MARKER: images/fig_129_p127_688ff8ea.jpeg]
+
+
+[IMAGE_MARKER: images/fig_130_p127_a896dd69.jpeg]
+
+
+[IMAGE_MARKER: images/fig_131_p127_121af747.jpeg]
+
+
+--- Page 128 ---
+Chapter Four – Principles in Practice
+Chapter Four  |  Assessing Footage  111
+Exception
+These shots could be used in music videos, commercials, experimental films, and maybe 
+in quick-cut action scenes, or where clips before and after do not cause a jump cut.
+Reason
+As you edit coverage from a traditional dialogue scene between two characters, 
+you will most likely move in from a wide two-shot to tighter singles or OTS shots. 
+This allows the audience to get more familiar with the characters and their actions/
+reactions during the scene.
+Established film grammar would suggest that the production team shot matching 
+coverage of each character for this scene (this is not always the case, but let us 
+assume that we have these assets within the footage that you are editing). It is pos­
+sible that you may have been given a variety of shot types for each character (MS, 
+medium close-up, close-up, OTS shot, etc.). Matching shots, when recorded with 
+similar focal lengths, at similar distances from the subject, and under similar lighting 
+conditions, often yield similar frame composition, focus depths, etc. Audiences like 
+to see two similar shots cut together as opposed to two mismatched shots within 
+the same scene’s back-and-forth dialogue. It creates a coherence and a flow to the 
+visual imagery.
+In Diagram A of Figure 4.14, two people are standing having a conversation. Cameras 
+1 and 2 are at a similar distance from each subject, Character A and Character B. 
+Both of the shots are taken, for example, at a narrow lens angle (telephoto or long 
+focal length) and both of the shots are framed as medium close-ups. When this is 
+the case, the editor has subjects roughly the same size in the frame and backgrounds 
+that are out of focus to the same extent. The audience get to focus their attention 
+solely on the speaking characters.
+In Diagram B, the position for Camera 2 has changed. The shot type should remain 
+the same: A medium close-up. So at the new set-up for Camera 2, the lens angle will 
+now have to be wider (shorter focal length). In this case, the background may be in 
+focus and the perspective on the distant background may be altered. Consequently, 
+the editor would be cutting from a medium close-up with an out-of-focus background 
+to a medium close-up with an in-focus background revealing a wider field of view.
+☞  PIP #3 Cut Matched Shots in a Back-and-Forth Dialogue  
+Scene
+
+
+--- Page 129 ---
+112  Grammar of the Edit
+ 
+ 
+ 
+FIGURE 4.14  Diagram A – Matching coverage generated by reciprocating camera placement and Lens angle 
+of view; Diagram B – Mismatching coverage due to altered camera distance and focal length; Diagram C – The 
+depth of field changes with focal length. 
+
+
+[IMAGE_MARKER: images/fig_132_p129_8a3cacb9.png]
+
+
+[IMAGE_MARKER: images/fig_133_p129_ec204d3b.jpeg]
+
+
+[IMAGE_MARKER: images/fig_134_p129_e7a82b1e.jpeg]
+
+
+[IMAGE_MARKER: images/fig_135_p129_3ed1626a.png]
+
+
+[IMAGE_MARKER: images/fig_136_p129_bd287f84.jpeg]
+
+
+[IMAGE_MARKER: images/fig_137_p129_a1415f09.jpeg]
+
+
+[IMAGE_MARKER: images/fig_138_p129_56401dea.jpeg]
+
+
+--- Page 130 ---
+Chapter Four – Principles in Practice
+Chapter Four  |  Assessing Footage  113
+Solution
+If a selection of good shots is available, then preference should be given to those 
+with similarity in the quality of framing, focus, lighting, and perspective. If not, then 
+see if you could cut away or insert some other shot in between to distract the audi­
+ence from noticing the dissimilar shots.
+Exception
+The exception to this practice is where a wide angle must be used to show a sub­
+ject moving from foreground to background or the other way around. Generally, 
+with significant available light, the wider the lens angle used, the more the picture 
+background is in focus. In other words, the depth of field is greater (Diagram C in 
+Figure 4.14). Additionally, shots of unmatched visual qualities may have to be edited 
+together in this scenario if those are the only takes made available to you. Again, 
+good performance may matter more than a matching focal length.
+Reason
+Traditionally, film grammar indicates that the characters speaking over the telephone 
+from two separate locations should be composed so that they look across the empty 
+frame, and from opposite sides. This will generate the idea in the viewer’s mind that 
+they are addressing one another across the screen as you cut from one single shot 
+to the next and back again (Figure 4.15). The subjects’ look room, lines of attention, 
+and screen placements, etc., all combine to engage the audience in the conversation.
+Solution
+Hope that the composition of the footage for this scene was done in such a fashion. 
+Otherwise, edit whatever material you have because you cannot alter the subject’s 
+placement within the frame unless you use a flip effect and reverse the video image 
+horizontally (provided there are no written words or numbers on the screen that 
+would then appear backward). If both shots are framed correctly, you may even 
+create a split-screen effect with this coverage and have both faces on screen at 
+one time.
+Exception
+There may be good dramatic reasons to change this working practice. If one per­
+son is shot with his or her back directly toward the camera, then the direction 
+☞  PIP #4 Ensure That Subjects Talking on the Telephone 
+Appear to Look Across the Screen at One Another
+
+
+--- Page 131 ---
+114  Grammar of the Edit
+of the other person may be changed if the footage allows it. Additionally, if the 
+coverage of each individual shows him or her moving around with mobile phones, 
+then this practice may not apply due to the constantly changing action line of 
+each shot.
+Reason
+There is a strong chance that a jump cut would result if you edit two shots taken 
+from an identical or extremely similar camera angle. This relates directly to the tra­
+ditional film shooting practice known as the 30-degree rule, whereby each coverage 
+shot of the same subject or object in a scene should come from the same side of the 
+axis of action and be at least 30 degrees different in camera placement along the 
+180-degree shooting arc.
+In Example 1 of Figure 4.16, cutting from the MS at Camera Position A into a medium 
+close-up at Camera Position B could present a problem in the form of a jump cut. 
+Cutting from a medium close-up to a MS, however, is less of a problem.
+ 
+FIGURE 4.15  Static shots of a two-person telephone dialogue recorded in two separate locations should be 
+treated as if the subjects occupied the same film space and were speaking to one another in person. Proper 
+framing and look room should be present in the shots. Joining them in a split screen can be easily achieved. 
+☞  PIP #5 With a Single Subject, Try to Avoid 
+Cutting to the Same Camera Angle
+
+
+[IMAGE_MARKER: images/fig_139_p131_9efbcc3f.jpeg]
+
+
+[IMAGE_MARKER: images/fig_140_p131_7114ac11.jpeg]
+
+
+[IMAGE_MARKER: images/fig_141_p131_4fbe2b8b.jpeg]
+
+
+--- Page 132 ---
+Chapter Four – Principles in Practice
+Chapter Four  |  Assessing Footage  115
+Solution
+It would be better to cut to a medium close-up from a different camera angle, pro­
+vided one was actually recorded by the production team.
+In Example 2 in Figure 4.16, Camera Position B has moved to the right (talent left), 
+creating an angle on the subject that is more 3/4 frontal. If a shot from this position 
+were available, the cut to the new angle would be more traditional and the risk of a 
+jump cut would be reduced.
+Example 1 
+ 
+ 
+ 
+Example 2 
+ 
+FIGURE 4.16  Example 1 shows a cut-in or an axial punch-in. Example 2 shows a more traditional shot option for 
+the cut. A new angle and focal length help to lessen the chance of a jump cut for the audience. 
+
+
+[IMAGE_MARKER: images/fig_142_p132_e68869ac.jpeg]
+
+
+[IMAGE_MARKER: images/fig_143_p132_a7fa190e.jpeg]
+
+
+[IMAGE_MARKER: images/fig_144_p132_72214821.jpeg]
+
+
+[IMAGE_MARKER: images/fig_145_p132_f9332c2d.jpeg]
+
+
+[IMAGE_MARKER: images/fig_146_p132_758c3cd1.jpeg]
+
+
+[IMAGE_MARKER: images/fig_147_p132_a36045c0.jpeg]
+
+
+--- Page 133 ---
+116  Grammar of the Edit
+In the case where a shot from an alternative angle does not exist, then a cutaway 
+could be used to separate the MS and the medium close-up of the same charac­
+ter on the same lens axis. This cutaway (of something appropriate to the scene) 
+would allow the audience a visual break and the jump cut effect would not be 
+experienced. This practice is acceptable if you cut out to the MS from the medium 
+close-up.
+Exception
+One exception to this practice is when cutting two shots together that are very dis­
+similar, such as when a great distance is covered between the two shots set up 
+along the same lens axis. Of course, for creative reasons, you could edit a series 
+of cut-ins along the same lens axis to achieve a quick punching-in effect – a zoom 
+without the zoom, as it were.
+Reason
+Even when the human subjects are on the correct sides of the screen in the coverage 
+shots, the audience will have an additional visual reference, sometimes called the 
+object of interest or the point of interest.
+For example, a two-shot of a man and a woman (Shot 1 in Figure 4.17) shows a paint­
+ing that is framed center screen. Cutting to the man (Shot 2) will show the painting 
+screen left. Cutting now to the woman (Shot 3), the object of interest (the painting) 
+has jumped to screen right. Even though the edit is technically correct, the point of 
+interest jumps, and this can be visually distracting.
+Solution
+Where an object of interest is evident, either keep it in the same area of the frame, or 
+select the shots that either eliminate it altogether or minimize its on-screen presence 
+(Shot 4).
+Exception
+An exception to this working practice is where the object of interest is so small as to 
+be negligible, where it is far in the background, or where it is out of focus. You may 
+also find that some other subject in the action of the scene obstructs the object of 
+interest, either partially or totally.
+☞  PIP #6 Beware of Screen Placement Issues With an  
+Object of Interest
+
+
+--- Page 134 ---
+Chapter Four – Principles in Practice
+Chapter Four  |  Assessing Footage  117
+Reason
+Let us assume that the clean single MCU shots found in Figure 4.18 are part of an 
+established two-person dialogue scene. To cut from a shot with correctly framed 
+headroom to another shot with incorrectly framed headroom will look as if one of the 
+subjects has suddenly altered her height.
+To cut from one take of Character A with incorrectly framed headroom to a good shot 
+of Character B and then back to another correct take of Character A will make it look 
+as if A is bobbing up and down.
+Solution
+The incorrectly framed headroom shot is nearly impossible to correct. Video-
+editing software may have the ability to resize and reframe the footage, but 
+enlarging video frames may cause image quality to degrade depending on the 
+resolution of the original footage. If the poorly framed MCU of Character A is 
+of high enough resolution (Full HD or higher), you could enlarge it to a standard 
+close-up and edit it with the well-framed MCU of Character B. Otherwise, some 
+ 
+	
+Shot 1	
+Shot 2
+ 
+	
+Shot 3	
+Shot 4
+FIGURE 4.17  Much like a person can jump sides of the frame in a three-person back-and-forth dialogue, objects 
+of interest can do the same thing. Tighter shots may hide the object jumping left, then right, and back again. 
+☞  PIP #7 Use Shots With Matching Headroom  
+When Cutting a Dialogue Scene
+
+
+[IMAGE_MARKER: images/fig_148_p134_3ec7976c.jpeg]
+
+
+[IMAGE_MARKER: images/fig_149_p134_949a88e0.jpeg]
+
+
+[IMAGE_MARKER: images/fig_150_p134_4231b57b.jpeg]
+
+
+[IMAGE_MARKER: images/fig_151_p134_bb9eec6c.jpeg]
+
+
+--- Page 135 ---
+118  Grammar of the Edit
+of the footage might be usable for cutaways, if it is not too badly framed. If there 
+is not more than one take of this action or dialogue delivery, the entire shot might 
+have to be rejected and replaced by another, even if the speaker is not seen to 
+be speaking. An OTS two-shot may be a solution – or stick to the wider two-shot 
+as a safety.
+Exception
+The exception here is when the two shots being edited together both suffer from the 
+same bad headroom framing. Obviously, if the headroom is completely wrong, the 
+shots may not look traditionally well framed, but because you may not be able to do 
+much about it, throw caution to the wind and go for the shots with the best perfor­
+mance regardless of headroom. If the performance is engaging enough, most viewers 
+may not even notice the differences in framing.
+ 
+ 
+ 
+FIGURE 4.18  Beware of headroom issues when cutting “answering” coverage shots of a dialogue scene. 
+
+
+[IMAGE_MARKER: images/fig_152_p135_c8d99aa1.jpeg]
+
+
+[IMAGE_MARKER: images/fig_153_p135_10113ee1.jpeg]
+
+
+[IMAGE_MARKER: images/fig_154_p135_2f293cd7.jpeg]
+
+
+[IMAGE_MARKER: images/fig_155_p135_d54367c3.jpeg]
+
+
+[IMAGE_MARKER: images/fig_156_p135_efa651a6.jpeg]
+
+
+[IMAGE_MARKER: images/fig_157_p135_2092d7b2.jpeg]
+
+
+--- Page 136 ---
+Chapter Four – Principles in Practice
+Chapter Four  |  Assessing Footage  119
+Reason
+Figure 4.19 presents an overhead camera plan indicating camera placement for 
+coverage of a conveyor belt moving boxes. Shot 1, as seen from Camera Position 
+A, shows the belt and boxes traveling from frame left to frame right. If the line 
+is crossed – i.e., if the next shot is taken from Camera Position B – then the belt 
+appears to be moving the boxes from right to left (see Shot 2).
+Solution
+Select shots from one side of the line only, or use a neutral cutaway between the 
+shots if the line must be crossed. A close-up of part of the machinery not showing 
+the belt movement would be suitable. In documentary or reality programming, you 
+could also use a wipe to get from one side of the belt to the other.
+Obviously, if the camera were to move from one side of the belt to the other during 
+the shot, a jump cut would not appear, but the direction of the belt would still be 
+reversed.
+ 
+	
+Shot 1 	
+Shot 2
+ 
+FIGURE 4.19  The moving machinery establishes an action line and a screen direction. Shooting from the oppo­
+site side of the initial 180-degree arc would reverse the flow and flip directions, so try to avoid editing such 
+conflicting shots. 
+☞  PIP #8 Avoid Crossing the Action Line or the 
+Screen Direction Will Be Reversed
+
+
+[IMAGE_MARKER: images/fig_158_p136_4aecc0ed.jpeg]
+
+
+[IMAGE_MARKER: images/fig_159_p136_ac20cf7c.jpeg]
+
+
+[IMAGE_MARKER: images/fig_160_p136_1446a2c8.jpeg]
+
+
+--- Page 137 ---
+120  Grammar of the Edit
+Exception
+Shots (especially B-roll for a non-fiction program) recorded from the opposite 
+side of the action line could certainly be edited together in a fast-paced montage 
+sequence.
+Reason
+This is a very basic practice for any moving subject within the accepted film grammar. 
+The continuity of screen direction, even across the transition, should be consistent. It 
+helps to establish the directions of left and right within the film space and keeps the 
+audience properly oriented within this fictional landscape (Figure 4.20).
+Solution
+The appropriate coverage with proper screen direction should be provided to you for 
+the edit. If you do not get footage with proper screen direction maintained, then you 
+had better seek a diverting cutaway shot to place in between shots. You may also 
+choose to establish this “inconsistency” as a visual motif for this character or for the 
+overall project.
+Exception
+The exceptions to this practice are when:
+•	 The direction is actually seen to change on screen
+•	 There is a suggested change of direction on screen followed by a cutaway
+•	 The change of direction is caused by the cutaway (e.g., in the haunted house, 
+running in one direction, seeing the ghost, then running the opposite way)
+ 
+FIGURE 4.20  Screen direction of moving subjects should be maintained across action edits. 
+☞  PIP #9 Maintain Screen Direction Across an Action Edit
+
+
+[IMAGE_MARKER: images/fig_161_p137_bccbe38b.jpeg]
+
+
+[IMAGE_MARKER: images/fig_162_p137_4e465a90.jpeg]
+
+
+--- Page 138 ---
+Chapter Four – Review
+Chapter Four  |  Assessing Footage  121
+Chapter Four – Review
+1.	 An editor should, ideally, watch and listen to all the original source clips for a 
+project so that she or he may determine which are qualitatively, technically, and 
+aesthetically appropriate for use in the given program being assembled.
+2.	 Soft-focus shots are pretty much unusable unless the inherent blurriness is 
+part of a subjective POV shot, is quickly racked to some object in focus, or is 
+associated with a blur transition effect from one shot to the next.
+3.	 It can be helpful to an editor if the production footage exhibits solid composition 
+and framing, and appropriate headroom and look room.
+4.	 Shots that contain appropriate exposure and color balance will require less 
+grading during the finishing stage of post-production and will therefore have a 
+greater chance of maintaining good image quality throughout the process.
+5.	 Shots that respect the screen direction of subject and object movement through 
+and out of the frame will keep the imaginary physical space of the film world 
+geographically true for the audience. Screen direction movements across the 
+edit point stay consistent.
+6.	 The action line on any given film set establishes the 180-degree arc in which a 
+camera may traditionally be set up to cover the angles on action.
+7.	 Jumping the action line causes a reversal in a performer’s eye-line and flips the 
+film world’s previously established references for left and right.
+8.	 Shots coming from the same scene’s coverage should be at least 30 degrees 
+divergent from one another in their angles on action and have a different focal 
+length or image magnification in order to edit together without a jump cut.
+9.	 Audiences have come to expect matching angles from images that cover 
+traditional dialogue scenes. The back-and-forth dialogue of Character A and 
+Character B is seen from similarly framed, angled, lighted, and focused shots.
+10.	 When the production team creates a shot of a character looking out of the 
+frame at some object of interest, the reveal shot of that object should be 
+framed and angled such that it appears to be viewed by the character doing the 
+looking, although not typically a literal POV. The eye-line of attention should 
+match across the edit.
+11.	 Continuity of action should exist between the two coverage shots that the editor 
+chooses to juxtapose in the sequence. The cut on action will appear smoother to 
+the viewer if movements, speed, direction, etc., are similar if not the same.
+
+
+--- Page 139 ---
+122  Grammar of the Edit
+12.	 Continuity of performance helps an editor to join two shots that cover a single 
+character speaking, emoting, or reacting during dialogue. Differences in the 
+tone, rate of delivery, or “business” may compromise the edit.
+13.	 Audio sources may have numerous issues, so careful attention must be given to 
+volume, perspective/proximity, background noises, clicks/pops/scratches, etc. A 
+private edit suite with good audio monitors (speakers) or a pair of good-quality, 
+noise-cancelling headphones will help to pick up on the anomalies.
+14.	 Unless creatively intended for comic purposes, it may be best to avoid using 
+shots where the talent has distracting or silly-looking objects near their head. 
+Anything that draws the positive attention away from the central performance 
+should be eliminated.
+15.	 During shot review and selection, try to avoid keeping shots with compromised 
+framing.
+16.	 The shots showing subjects speaking to one another via telephone should each 
+have balanced and reciprocating imagery, where cutting from one to the other 
+makes it seem like they are facing each other while talking.
+17.	 A “punch-in” edit or “axial edit” can be a strong “visual” statement about 
+a character, but if it is not needed, try cutting to a more divergent angle of 
+coverage.
+18.	 Beware of screen placement issues with an object of visual interest.
+19.	 Although not entirely in the control of an editor, try using shots with matching 
+headroom when cutting a dialogue scene.
+Chapter Four – Exercises
+1.	 Carefully watch and listen to your favorite show and see how many (if any) 
+issues pop up that relate to the criteria discussed in this chapter. Even the most 
+polished programs will suffer, in some ways, from a compromised edit or an 
+audio glitch that will most likely go unnoticed by the average viewer. Practice 
+sharpening your observational skills by purposefully looking for mismatched 
+angles, weak compositions, action line jumps, jump cuts, poor audio dubbing, 
+etc. Once you know what to look for, you’ll observe examples of such technical 
+glitches everywhere.
+2.	 Record your own or acquire from a friend a short dialogue scene, assess the 
+original source clip footage, take note of any issues, and edit it together as best 
+
+
+--- Page 140 ---
+Chapter Four – Quiz Yourself
+Chapter Four  |  Assessing Footage  123
+as you can. Which problems that you detected in the master clip footage also 
+appear to be problems in the edited piece? Which problems have been “fixed” 
+by your clever editing and how did you do it?
+3.	 Take the scene from Exercise 2 and strip away the dialogue tracks. Gain access 
+to the same performers (if possible) and use your own version of ADR to record 
+new versions of the scene’s lines of dialogue. Edit these new audio tracks into 
+your timeline and see how closely you can hand-sync the mouth movement and 
+the new dialogue audio clips. Adding alternative ambience, room tone, and wild 
+sounds will be a plus. (Note: If you cannot easily access dialogue footage or the 
+performers, then simply video-record a person reciting a short poem or a well-
+known quote or epigram. Using the voice recorder App on your mobile phone or 
+computer, record yourself speaking those same words exactly as the original 
+person did. Edit your voice under the video of the other person moving their 
+mouth. Have some fun with it!)
+Chapter Four – Quiz Yourself
+1.	 When might it be a good thing to use a blurry shot in a video?
+2.	 You are presented with footage for half of an entire scene that is accidentally 
+amber-toned. The performances are strong but the color does not match the 
+footage from the other half of this scene. Is it totally unusable or might there be 
+something you can do to it or with it in your sequence? If so, what?
+3.	 True or false: Trimming just a few frames from the tail or head of clips at a 
+continuous action edit may smooth out the illusion of movement across the 
+cut, provided the subject performed the actions in a very similar fashion in 
+each shot.
+4.	 How might you handle adding historic 4:3 SD archive footage into a widescreen 
+16:9 HD documentary project? How might you do a similar thing with vertical 
+mobile phone video (1080 × 1920; 9:16)?
+5.	 Taking a traditional approach to covering a dialogue scene, why is it important 
+to keep the camera within the initially established 180-degree arc of the action 
+line’s imaginary circle?
+6.	 How might overlapping dialogue from multiple characters in coverage shots 
+cause issues for an editor’s choices while assembling the scene?
+7.	 What does “ADR” stand for and how is it used to fix audio problems for a motion 
+media project?
+
+
+--- Page 141 ---
+124  Grammar of the Edit
+8.	 When might you have to reformat visual sources (change their shape or aspect 
+ratio) during your editing of a project involving historical/archival media or 
+vertical phone footage?
+9.	 You have been asked to sync video and audio original source clips. You encoun­
+ter a video-only clip whose head slate shows the fingers of the “clapper” 
+(2nd Assistant Camera) between the clapsticks preventing them from closing 
+and the letters “MOS” are written clearly on the slate as well. What does all of 
+this mean to you, the editor, and how will it help you to find the matching sync 
+audio file for that video-only master clip?
+10.	 In the world of video editing, to what do the terms “luminance” and 
+“chrominance” refer?
+
+
+--- Page 142 ---
+DOI: 10.4324/9781003257349-5
+Chapter Five
+When to Cut and Why: Factors That Lead 
+to Strong Edits
+•	 Information
+•	 Motivation
+•	 Shot Composition
+•	 Camera Angle
+•	 Continuity
+•	 Sound
+Editing a motion picture is more than just assembling a bunch of shots one after the 
+other. The editor is tasked with creatively arranging various picture and sound elements 
+so that the audience who views the finished piece will be moved, entertained, informed, 
+or even inspired. This last statement really highlights a fundamental aspect of any 
+motion media production (whether it is a feature or short film, a commercial, a situation 
+comedy, a corporate video, or a YouTube vlog, etc.). The main purpose behind almost any 
+edited project is for it to be shown to an audience. As an editor, you are challenged with 
+crafting an experience that will affect a viewer in some way – hopefully in a way the 
+producers of the project intend.
+The material for the project was written with an audience in mind, the footage was 
+recorded with an audience in mind, and you must edit it together with an audience in 
+mind. And this is not just any audience, but the specific audience that the project is 
+targeting. The same people who would watch a documentary about late 19th century 
+North American textile mills may not care to see a movie about the pranks at a college 
+fraternity. Understanding audience expectations and their degree of involvement in the 
+program will be an excellent skill to develop during your editing career. Anticipating the 
+needs of the viewer will help to structure your approach to editing the material.
+Of course, different genres of motion pictures, television/episodic programming, and 
+YouTube or TikTok videos, etc., may all require different editorial approaches. The unique 
+content, exhibition avenues, and specific target audiences will necessitate the use of differ­
+ent editing styles, techniques, effects, etc. As you may be just starting out on your filmmak­
+ing journey and your editing career path, you should be watching as many of these motion 
+media products as possible. You will begin to see how they are each treated, the common 
+
+
+--- Page 143 ---
+126  Grammar of the Edit
+approaches taken, the presence or lack of certain shared aspects or elements, etc. Really 
+watching and getting a feel for the work of other editors is a great way to help to train your 
+brain. Over time, you will most likely develop a solid interest and rather strong skill set in just 
+one of the programming formats (commercials, documentaries, feature films, news, etc.) 
+and you may spend the majority of your editing career in that genre.
+But before we get lost in such specifics about the future job you might have, let us return 
+to the goal of our book, which is to discuss the basic grammar of the edit. Although it is 
+true that different editing jobs will call for different editing techniques, it is also true that 
+there are some attributes common to most styles of editing. These common attributes 
+are the elements that your viewing audience (including yourself) have been trained to 
+expect and are able to comprehend when watching a motion picture. People are not usu­
+ally overly conscious of these elements, but, through viewing film and television imagery 
+over their lifetime, they subconsciously know how to “read” certain edits and they can 
+easily decipher meaning in the flow of images across the screen. Just as the basic shot 
+types have meaning in the language of film, how an editor strings those shots together in 
+the motion picture also has meaning to the viewer. There is grammar in the edits.
+In the previous chapters, we have outlined the stages of the editing process, reviewed 
+the basic shot types of film language, listed source sound files, and examined criteria 
+that will help an editor to assess the best and most usable qualities of the production 
+material. We now need to focus more on the decision-making processes involved with 
+assembling the picture and sound tracks. What factors or elements compel an editor to 
+want to make an edit in the first place? Why cut from one shot to another very particular 
+shot at that very precise moment in time?
+The following list is meant to serve as a jumping-off point. These criteria are some of 
+the major reasons for considering a cut when dealing with most material, but, as with 
+many things in motion media production, other factors not mentioned here might come 
+into play. However, using the attributes contained in this list should prepare you for 
+when editing decisions need to be made.
+•	 Information
+•	 Motivation
+•	 Shot composition
+•	 Camera angle
+•	 Continuity
+•	 Sound
+
+
+--- Page 144 ---
+Information
+Chapter Five  |  When to Cut and Why  127
+Information
+As the edited video plays, each new shot should always present some new infor­
+mation to the viewer (Figure 5.1). In a motion picture, this may primarily be visual 
+information (a new character entering a scene, a different location shown, an event, 
+etc.), but it may also be aural (voice-over narration, the clatter of horse hooves, a 
+meaningful speech, etc.). A smart editor will ask herself or himself several questions 
+regarding the “showing” of the story: What would the audience expect to see next? 
+What should the audience see next? What can’t the audience see next? What do I 
+want the audience to see next?
+One of the many tasks set up for the editor is to engage the audience both emotionally 
+(to make them laugh, cry, scream in fright, etc.) and mentally (to make them think, 
+connect, anticipate, etc.). Asking the above questions can generate clever and inspired 
+ways of showing the same story. In a mystery, you may purposefully show misleading 
+information, and in a romantic melodrama, you may show the audience information 
+that the characters do not yet know. Regardless of the information presented, its pur­
+pose is to engage the audience, get them involved, and get them thinking – all of which 
+help to keep them interested in the “story.” When audience members are thinking and 
+feeling, they are, typically, not paying attention to the physical act of the edit, and 
+this engagement helps to keep the motion media pieces running strong and smooth 
+regardless of the genre, content, or storytelling style. It also means that the editor has 
+done his or her job well.
+It must be understood that this element of new information is essential to all editing 
+choices. Whenever one shot has exhausted its information content, it may be time to 
+cut to another shot. As you construct a scene in a narrative film or a segment within 
+non-fiction programming (especially YouTube content, which is typically short-duration 
+ 
+FIGURE 5.1  Each shot presented to the audience should provide new information about the story to keep them 
+engaged and attentive. The medium long shot of this cartoon detective cuts to the close-up of the nameplate and 
+door buzzer. We learn where, who, and why just in these two juxtaposed images. 
+
+
+[IMAGE_MARKER: images/fig_163_p144_d9d25f38.jpeg]
+
+
+[IMAGE_MARKER: images/fig_164_p144_eb3cc877.jpeg]
+
+
+--- Page 145 ---
+128  Grammar of the Edit
+driven), is there new information in the next shot to be added to your sequence? Is 
+there a better choice? Is there another shot, perhaps, from the same scene or from 
+some other source, that does provide new information and fits into the visual story to 
+make it flow? No matter how beautiful, cool, or expensive a shot may be, if it does not 
+add new information to the progression of the story, then it may not belong in the final 
+edit. Keep in mind, however, that some shots may not possess observable, “physical” 
+information, but they may provide significant tonal value to the scene or the overall 
+mood of the story. These kinds of shots add a different type of “sensory” information 
+to the audience experience.
+Motivation
+The new shot that you cut to should provide new information, but what about the shot that 
+you are cutting away from? What is the reason to leave that shot? When is a good time to 
+leave the current shot? There should always be a motivation for making a transition away 
+from a shot. This motivation can be visual, aural, or temporal (relating to time).
+Picture Motivations
+In picture terms, the motivating element is often some kind of movement by a subject or an 
+object in the current shot. It could be as big as a car jumping over a river, or as simple as a 
+slight wink of an eye. What if you are shown a close-up (CU) of a young woman reading a 
+book? During the shot, she glances to her left as if looking at something off screen. Editing 
+logic would hold that you might then want to cut away from her CU and cut to the shot 
+that reveals the object of her interest – what she might be looking at in the film space. The 
+motivation to cut away comes from the movement of the actor’s eyes and the desire that 
+this action initiates in the viewer to see what it is that the character is seeing.
+A cut to the next shot, of a wolf in Grandma’s clothing, provides the audience with new 
+information. It may show them what the woman is looking at, and, in this case, it may 
+keep them wondering. Is this wolf character in her reality – actually across the room? Is 
+it simply an unrelated daydream? Is it a flashback based on an entry in the journal that 
+she is reading? Or could the wolf character shot be a representation of her imagining 
+what the content of the novel she is reading may look like (Figure 5.2)? The story, genre, 
+concept, and purpose of this motion media piece will help the audience to understand 
+the broader meaning behind why these two video clips are united, but the important 
+thing to remember is that the outgoing clip content (woman, book, eye movement) pro­
+vides simple yet ample motivation to cut to the incoming clip of the Grandma-wolf.

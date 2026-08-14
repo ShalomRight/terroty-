@@ -1,0 +1,14 @@
+{
+  "id": "brand-book-intelligence",
+  "title": "Brand Book Intelligence (Rendr-Native)",
+  "tier": "composites",
+  "domain": "brand",
+  "status": "active",
+  "endpoint": "https://rendr-mcp-app-dis5.vercel.app/mcp",
+  "tool_binding": "rendr_save_brand_data",
+  "agents": [
+    "Agent 1 (Research Agent)",
+    "Agent 2 (Brand Strategist)"
+  ],
+  "description": "Executes the 7-stage interactive onboarding dialogue from minimal signals into a validated Brand Book."
+}

@@ -1,0 +1,13 @@
+{
+  "id": "short-film-generator",
+  "title": "Short Film & Narrative Video Generator",
+  "tier": "composites",
+  "domain": "video-generation",
+  "status": "active",
+  "endpoint": "https://rendr-mcp-app-dis5.vercel.app/mcp",
+  "tool_binding": "rendr_generate_video",
+  "agents": [
+    "Agent 7 (Cinematic Director)"
+  ],
+  "description": "Chains consecutive 15-second scenes with character and lighting continuity hand-offs."
+}

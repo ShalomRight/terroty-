@@ -1,0 +1,15 @@
+{
+  "id": "rendr-ai-prompt-skill",
+  "title": "RENDR AI Prompt Skill (Master Multi-Model Engine)",
+  "tier": "composites",
+  "domain": "prompt-engineering",
+  "status": "active",
+  "endpoint": "https://rendr-mcp-app-dis5.vercel.app/mcp",
+  "tool_binding": "rendr_assemble_mcsla_prompt",
+  "agents": [
+    "Agent 4 (Creative Director)",
+    "Agent 5 (Visual Production)",
+    "Agent 7 (Cinematic Director)"
+  ],
+  "description": "Comprehensive multi-engine AI prompt master for Seedance 2.0, Kling 3.0, GPT Image 2, Seedream, Nano Banana Pro, camera motion presets, and MCSLA assembly."
+}

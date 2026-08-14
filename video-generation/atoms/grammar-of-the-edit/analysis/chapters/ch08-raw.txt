@@ -1,0 +1,745 @@
+=== CH08: Concluding Thoughts: An Editor's Mindset (Pages 257–279) ===
+
+--- Page 257 ---
+240  Grammar of the Edit
+There are numerous nitty-gritty details that go along with any editing facility, such as 
+standardized naming conventions, particular media formats or media drive allocations, 
+etc. The assistant editor works with others behind the scenes, as well as in the edit 
+suite, to keep the post-production workflow smooth and easy for the editor. This way, 
+the editor can perform the edit free from stress or worry about the organizational 
+and technical elements and focus more energy on the storytelling aspect of the job. 
+Exposure to both sides of the editing process (technical and creative) is a great train­
+ing ground for the assistant. Observe, ask questions at the appropriate moments, and 
+practice editing. You will be in a good position to transition into the editor’s chair when 
+the time comes.
+It should also be noted that if you are a do-it-all-yourself solo video content creator, 
+then you will be your own editing assistant. The upsides are that you can organize 
+your project however you wish, make whatever editorial choices that you want, and 
+use the editing system during prime daylight hours. The downsides are that you are in 
+it by yourself, with no one to learn from, and, perhaps, no one to consult when tough 
+choices confront you. Complete freedom can be great, but growth often comes as an 
+editor observes alternate ways of accomplishing goals – and this can be achieved in a 
+professional environment filled with creative people all engaged in similar video editing 
+pursuits. Being your own editor (and assistant) satisfies many content creators, who are 
+then, pretty much, their own boss, and joining post-production groups, reading industry 
+news, attending workshops, taking additional training courses, etc., can help fulfill some 
+of that growth and skill development.
+Editing Is Creating
+As stated earlier in this book, the editor is one of the last people in the creative chain of 
+a motion picture’s production. It is his or her job to craft the final version of the program 
+from all of the original picture and sound materials provided by the production team. 
+Furthermore, it is the editor’s responsibility to make sure that the types of edits fall 
+within the accepted grammar of the program’s genre. If the editing style falls outside 
+the audience’s traditional understanding, then the program may not be well received. 
+The audience simply may not get it.
+Experience in the editor’s chair develops skills, speeds execution, and builds confidence 
+across time. This book presents general editing principles, topics, working practices, and 
+advice to those who are new to the world of video post-production. These guidelines for 
+motion media editing will establish, in you, a solid basis for approaching the editing process. 
+
+
+--- Page 258 ---
+Chapter Eight – Final Thoughts: Key Takeaways
+Chapter Eight  |  Concluding Thoughts  241
+As you work, you will not only improve your creative expression with the medium, but you 
+will expand your abilities as a creative problem-solver. Understanding (and using) the estab­
+lished conventions gives you a baseline, but then it is up to you to study, experiment, and 
+innovate – in both your time-based story showing skills and in your familiarity with related 
+technologies and industry trends. There is no such thing as perfect editing grammar. Use 
+your tools, your instincts, and your unique vision to play – to find new ways of presenting 
+visual and aural experiences to your audience. Look upon each edit as an opportunity for 
+you to find the most effective and creative way to show your story – whatever it may be. At 
+least it is worth a try. If you don’t like the results, the fix is only an “Undo” away.
+Chapter Eight – Final Thoughts: 
+Key Takeaways
+No matter what computer software you end up using to perform your digital video edit, 
+remember that you are the editor and the software is just the tool that helps you to exe­
+cute your decisions. As an editor, you are, most likely, the last creative person to touch 
+the visual and auditory components of a project in a substantial way. As such, you have 
+an incredible opportunity to form (or re-form) the story being told. Whatever you end up 
+cutting, you should strive to combine your picture and sound elements in the best way 
+possible for that particular genre of motion media and that unique set of video/audio 
+content. The shots that you select, the rhythm and pacing of the individual edits, and the 
+transition choices that you make should all serve the story well and keep the viewing 
+audience engaged, informed, and entertained. In the end, the grammar of the edit is the 
+underlying language used to splice it all together.
+Thank you.
+Chapter Eight – Review
+1.	 Good editing often goes unnoticed. This is a compliment, so be happy.
+2.	 Use sound creatively. It can underscore and enhance the visual data or subvert 
+it in some ironic way. You will provide the audience with a better multi-sensory 
+experience.
+3.	 Keep the viewer interested by providing new visual or aural information in each 
+new shot that you edit in a sequence.
+4.	 Find the motivation for each edit. There should be a reason to leave a shot at a 
+certain time and a reason to transition into that certain moment at the beginning 
+of the next shot when you do.
+
+
+--- Page 259 ---
+242  Grammar of the Edit
+5.	 Pacing creates energy in the movie. Use the timings of shots to engage and 
+influence your audience and set a good, story-appropriate tempo.
+6.	 Observe the action line by editing material that holds true to the established 
+screen direction, lines of attention, and lines of motion.
+7.	 Select the appropriate form of edit transition. Learn when a cut or dissolve or 
+wipe is best and know that sometimes nothing may work to your liking.
+8.	 Editing is manipulative in its nature. Cut your movies for emotion and for perfor­
+mance and you will score every time.
+9.	 An assistant editor performs a variety of important and necessary tasks that 
+help to make the entire post-production process possible for the editor. Assisting 
+an established editor is a great way to learn while you work and to become 
+recommended when a new job comes along for you.
+10.	 Learn and understand the basic guidelines and techniques of editing grammar 
+and film language, but be prepared to creatively innovate when you know why, 
+how, and when to do so.
+Chapter Eight – Exercises
+1.	 Go edit as many projects as you can, learn a lot, and have fun doing it.
+Chapter Eight – Quiz Yourself
+1.	 What is the best job in the world? (Answer: Video editor.)
+
+
+--- Page 260 ---
+Appendix A
+Helpful Resources for Video Content Creators
+Websites
+www.aotg.com
+www.cined.com
+www.cinematography.com
+www.cinematography.net
+www.colorgradingcentral.com
+www.dofmaster.com
+www.filmmakeriq.com
+www.googleartproject.com
+www.newsshooter.com
+www.premiumbeat.com/blog
+www.theasc.com
+www.videomaker.com
+www.wga.hu/index1.html
+(All website URLs accessible as of January 1, 2023)
+Books
+Cinematography: Theory and Practice Image Making for Cinematographers 
+and Directors, 4th edition, 
+by Blain Brown (Routledge, 2022)
+Voice & Vision A Creative Approach to Narrative Film and DV Production, 3rd edition, 
+by Mick Hurbis-Cherrier (Routledge, 2018)
+Grammar of the Shot, 5th Edition, 
+by Christopher J. Bowen (Routledge, 2023)
+DSLR Cinema Crafting the Film Look with Video, 3rd edition, 
+by Kurt Lancaster (Routledge, 2018)
+The Visual Story Creating the Visual Structure of Film, TV, and Digital Media, 3rd edition, 
+by Bruce Block (Routledge, 2021)
+
+
+--- Page 261 ---
+244  Appendix A  |  Helpful Resources for Video Content Creators
+Motion Picture and Video Lighting, 3rd edition, 
+by Blain Brown (Routledge, 2019)
+Light Science and Magic: An Introduction to Photographic Lighting, 6th edition, 
+by Fil Hunter, Paul Fuqua, Steven Biver, and Robin Reid (Routledge, 2021)
+The Art Direction Handbook for Film & Television, 2nd edition, 
+by Michael Rizzo (Routledge, 2015)
+If It’s Purple, Someone’s Gonna Die: The Power of Color in Visual Storytelling, 
+by Patti Bellantoni (Routledge, 2005)
+The Screenwriter’s Roadmap: 21 Ways to Jumpstart Your Story, 
+by Neil Landau (Routledge, 2012)
+Directing Film Techniques and Aesthetics, 6th edition, 
+by Michael Rabiger and Mick Hurbis-Cherrier (Routledge, 2020)
+Changing Direction: A Practical Approach to Directing Actors in Film and Theatre, 
+by Lenore DeKoven (Routledge, 2019)
+Directing the Story: Professional Storytelling and Storyboarding Techniques for Live 
+Action and Animation, 
+by Francis Glebas (Routledge, 2008)
+The Technique of Film and Video Editing History, Theory, and Practice, 6th edition, 
+by Ken Dancyger (Routledge, 2019)
+FilmCraft: Editing, 
+by Justin Chang (Focal Press, 2011)
+Make the Cut: A Guide to Becoming a Successful Assistant Editor in Film and TV, 
+by Lori Coleman and Diana Friedberg (Focal Press, 2010)
+The Camera Assistant’s Manual, 7th edition, 
+by David E. Elkins (Routledge, 2020)
+Experimental Filmmaking: Break the Machine, 
+by Kathryn Ramey (Focal Press, 2016)
+
+
+--- Page 262 ---
+Appendix B
+Crew Positions Commonly Needed 
+for Motion Media Production
+Assistant Director (AD) – Responsible for setting and maintaining the production 
+schedule. The assistant director will verify with all departments that they are ready for 
+a take, call the actors to the set for the director, and call the roll to begin the recording 
+process for a take.
+Boom Operator – In charge of holding or rigging a microphone from a boom pole (a tel­
+escoping rod that supports the sensitive microphone suspended over the talent as they 
+speak). Works with the sound mixer and camera operator to find the best placement of 
+microphones for sound levels and picture integrity.
+Camera Assistant (AC) – Technician responsible for all camera equipment (bodies, 
+lenses, accessories, batteries, media, etc.). Ensures that everything is clean, cabled, 
+and running correctly. During the take, usually controls the follow focus apparatus. Also, 
+often is the keeper of the camera report and logs. On smaller productions, the camera 
+assistant may also do the head slating of each take for picture and sound.
+Camera Operator – In charge of running the camera. Responsible for ensuring proper 
+framing and double-checking focus during a shot. Sometimes starts and stops the 
+recording process of the camera.
+Digital Imaging Technician/Data Wrangler (Media Wrangler) (DIT) – On pro­
+ductions exclusively using digital video cameras that generate media files, the digital 
+imaging technician is the person in charge of calibrating the digital imaging sensors of 
+the cameras and doing on-set color grading in cooperation with the director of photogra­
+phy. The data wrangler also copies media from camera memory cards, backs them up, 
+and transports them to the hard drives of the post-production team. Without film or tape 
+original sources, these media files are extremely important, and their careful replication 
+and preservation is paramount.
+Director – In charge of interpreting the written words of the screenplay story and turn­
+ing them into viewable motion pictures. Responsible for selecting shots and working with 
+talent to achieve desired characterizations. Collaborates with many other members of the 
+production and post-production teams to realize her or his overall vision for the piece.
+
+
+--- Page 263 ---
+246  Appendix B  |  Crew Positions Commonly Needed for Motion Media Production
+Director of Photography/Cinematographer (DP/DOP) – Responsible for creating 
+the overall look of the film. Chief member of the camera department. Works with the 
+director to select the shots. Creates the lighting scheme for each set-up. Collaborates 
+with the electric, grip, and art department heads. Often consults on color correction and 
+grading during post-production.
+Dolly Grip – A grip specifically assigned to assemble, maintain, and move the camera 
+dolly around the film set. May set up and level any tracks or rail needed for the dolly moves.
+Editor – The person, during post-production, responsible for editing picture and sound 
+elements into the final story that will be experienced by the audience. Depending on the 
+project, the editor may also occasionally be on set during production to edit together 
+scenes from the digital “dailies” made each day.
+Electric – Responsible for running the power lines of electricity to all departments on 
+a film set.
+Gaffer – Chief electric in charge of the entire electric department. In consultation with the 
+director of photography, chooses and sets the lighting fixtures that illuminate the film’s sets 
+or locations. Responsible for achieving the desired look and levels of light for exposure.
+Grip – Member of the grip department. Grips have many responsibilities and can 
+perform many tasks on a film set that involve moving and supporting things.
+Key Grip – Chief grip in charge of all grips on the crew. Works closely with the director 
+of photography and gaffer to get the necessary support equipment (for camera and 
+lighting) placed for each shot.
+Lighting Technician – Hoists, strikes, and angles the film lights on set.
+Producer – There are several different varieties of “producer” in filmmaking. Their 
+responsibilities can vary depending upon which role(s) they are undertaking. It is most 
+common for producers to oversee the financing, hiring, scheduling, and logistics of a 
+motion media project while also consulting on creative and narrative aspects of the 
+production. Producers may also manage the post-production, marketing, and distribu­
+tion phases.
+Production Designer – In charge of the design elements of a film’s overall look. 
+Generates the concepts for and oversees set design, costuming, make-up, etc. 
+Collaborates closely with the director, director of photography, and art director.
+
+
+--- Page 264 ---
+Appendix B  |  Crew Positions Commonly Needed for Motion Media Production  247
+Appendix B: Crew Positions Commonly Needed for Motion Media Production
+Screenwriter – Writes the screenplay, which is either an original idea or an adaptation 
+of an existing property. Not typically involved during the production or post-production 
+phases of the project unless rewrites or additional material for the final film is required.
+Script Supervisor – Responsible for monitoring each take during production and not­
+ing how closely it follows the written script. Takes notes on all significant aspects of 
+the set, props, actions, line delivery, etc. Keeps track of scene and take numbers and 
+provides that data to the camera and sound departments for the organization of slate 
+information.
+Sound Recordist/Sound Mixer – Audio technician in charge of running any audio-
+recording equipment on set. Maintains good levels of sound during recording. Coordinates 
+the best microphone placement with the set boom operator.
+
+
+--- Page 265 ---
+
+
+--- Page 266 ---
+Appendix C
+Practice Script, “Hey. Hey.”
+The following is a very simple short fiction sample script that you may use to practice 
+recording coverage of dialogue and action using the shot types (found in Chapter Two) 
+and all of the editing techniques presented throughout the book. It is referred to as a 
+“contentless scene,” meaning that it is purposefully vague and does not follow strict 
+screenplay formatting so that you may interpret freely and maximize your creativity. You 
+will provide the details of who, where, when, why, and how. It may be helpful if you first 
+read the script, then make some decisions about who these characters are, what their 
+story is, and where and when each moment of dialogue exchange should take place. 
+These decisions will then inform how you approach recording and editing the two brief 
+scenes. Have fun with “Hey. Hey.”
+CHARACTER A
+Hey.
+CHARACTER B
+Hey.
+CHARACTER A
+How’s it going?
+CHARACTER B
+Good.
+CHARACTER A
+Cool. Cool. Um, listen – I’m really
+sorry about —
+CHARACTER B
+Yeah. It’s no big deal.
+What are you going to do about it, right?
+CHARACTER A
+Right.
+
+
+--- Page 267 ---
+250  Appendix C  |  Practice Script, “Hey. Hey.”
+CHARACTER B
+Well, I’ve got to get going.
+CHARACTER A
+Yeah. Yeah. Me too.
+Character B exits – cut to new location. 
+Character B enters followed by Character A.
+CHARACTER A
+Hey. Wait up. You forgot this.
+CHARACTER B
+That’s not mine.
+A few hints about this contentless scene script:
+•	 It should happen in at least two different locations.
+•	 Character A must be sorry about something that can be represented visually, 
+in some way, in the scene. (Remember, Show – Don’t Tell.)
+•	 Character A must try to present Character B with some “forgotten” item, 
+in either a literal sense or in a figurative or symbolic fashion.
+•	 It will be helpful if you also determine if the scene is to be comedic or dramatic.
+Remember that although the script does not call out locations or specific items, your 
+shot list should allow for such things as establishing shots, detail shots, inserts/
+cutaways, and a variety of shot compositions. This variety will provide you plenty of 
+editing options during post-production practice.
+
+
+--- Page 268 ---
+Glossary
+4K – A shorthand reference to the 4096 × 2160 pixel image of digital cinema projection. 
+Also popularized among monitor manufacturers who round-up their 3840 × 2160 UHD 
+TV resolution.
+4:3 – The aspect ratio for standard-definition television. Four units wide by three 
+units tall – more square in its visual presentation than the widescreen high-definition 
+16:9 video display.
+16:9 – The aspect ratio for High-Definition (HD), Full-HD, and UHD video. Sixteen units 
+wide by nine units tall – a widescreen display.
+30-Degree Rule – A cousin to the 180-degree rule, this rule suggests that when 
+recording coverage for a scene from differing camera angles within the film set, the 
+camera should be moved around the 180-degree arc by at least 30 degrees from one 
+shot to the next to create enough variation on the angle on action so that the two 
+different shots will edit together and appear different enough in their framing. A focal 
+length change between set-ups will also help.
+50–50 – A profile two-shot, typically in a medium shot or closer, where both subjects 
+look across the screen at one another. Used especially in dialogue scenes.
+180-Degree Line/Action Line/Axis of Action/Imaginary Line – The imaginary line 
+established by the sight lines of objects within a shot that determines where the 
+180-degree arc of safe shooting is set up for the camera coverage of that scene. 
+Traditionally, the camera should not be moved to the opposite side of this action line 
+because it will cause a reversal in the established screen direction when the shots 
+are edited together. See also 180-Degree Rule, Sight Line.
+180-Degree Rule – In filmmaking, an imaginary 180-degree arc, or half-circle, is estab­
+lished on one side of the shooting set once the camera first records an angle on the 
+action in that space. All subsequent shots should be made from within that same 
+semi-circle. As screen direction, left and right, for the entire scene is already estab­
+lished, the camera cannot photograph the subject from the other side of the circle 
+without causing a reversal in the screen direction.
+Act (noun) – Much as in stage plays, in long-form programming (feature films or epi­
+sodic television, etc.), the story is broken down into several major sections known 
+
+
+--- Page 269 ---
+252  Glossary
+as acts. In fictional narrative filmmaking, a story will traditionally have three acts, 
+loosely termed the set-up, the confrontation, and the resolution.
+Action – What the director calls out to signify that the acting for the shot being 
+recorded should begin.
+ADR (Automated Dialogue Replacement) – A process where actors record lines 
+of dialogue in a recording studio. Used to replace poor-quality or altogether missing 
+production audio. An editor may then use these clean recordings for the actual edit.
+Aesthetics – A way of creating and analyzing art and art forms for their beauty.
+Ambience/Atmosphere (sound) – The general background sounds of any location 
+where a scene for a film is shot. Examples: School cafeteria, football stadium, subway 
+car, remote forest.
+Analog – Not digital in nature. Composed of or designed with a more free-form variant 
+not specifically limited to a single, quantifiable range.
+Angle of Incidence – The angle from which incident light falls upon a film set. A 
+single lighting fixture directly overhead will have a 90-degree (from horizon) angle of 
+incidence.
+Angle of View – The field of view encompassed by the light-gathering power of a 
+camera’s lens. A wide-angle lens has a wide angle of view. A telephoto lens has a 
+narrower angle of view on the world.
+Angle on Action – The angle from which a camera views the action on the film set.
+Aperture – In motion picture equipment terms, the aperture refers to the iris or flexible 
+opening of the camera lens that controls how much or how little light is used to expose 
+the image inside the camera. A wide aperture or iris setting lets in a larger amount of 
+light. A smaller aperture lets in less light. On many camera lenses, the aperture can 
+also be fully “stopped down” or closed all of the way for total darkness on the image.
+Artificial Light – Any light generated by a manmade device such as a film light, a desk 
+lamp, or a neon sign.
+Aspect Ratio – The numerical relationship between the dimensions of width and 
+height for any given visual recording medium. In the example 16:9, the first number, 
+16, represents the units of measure across the width of a high-definition video frame. 
+The second number, 9, represents the same units of measure for the height of the 
+same frame.
+
+
+--- Page 270 ---
+Glossary  253
+Glossary
+Assembly Edit – The phase during the post-production process when an editor first 
+assembles the raw footage into a basic story structure.
+Assistant Editor – A support position within a post-production environment. The 
+duties and responsibilities of an assistant editor change with the complexity of the 
+program being edited, the budget, and the facility in which the edit is completed. Gen­
+eral tasks include capturing and organizing footage within an editing project, attend­
+ing to the chief editor’s needs, authoring proof copies for review and approval, etc.
+Atmospherics – Any particulates suspended in the air around a film set or location, 
+such as fog, mist, or dust, which will cumulatively obscure the distant background or 
+“catch” and “show” the light in the air.
+Attention – The direction in which a subject looks within the film space. The attention 
+of a subject may be drawn by another subject, an inanimate object, or anything that 
+attracts his or her gaze. An imaginary line connects the eyes of the subject and the 
+object of his or her attention and, most often, the audience will trace this line to also 
+see what the subject is observing. See also Sight Line.
+Audio Mix – The process of blending together the many different audio tracks used 
+in an edited program such that their levels (volumes) work appropriately together. 
+Spoken dialogue, voice-over narration, music, sound effects, etc., are all blended so 
+they sound good with one another under the picture track.
+Axial Edit – Cutting two shots together that view the subject from the exact same angle 
+on action but only change the magnification of the subject. See also Cut-In, Punch-In.
+Background – The zone within a filmed frame that shows the deep space further away 
+from the camera. The background is often out of focus, but serves to generate the 
+ambience of the location.
+Back Light – A light used on a film set placed behind an object but pointed at its backside. 
+It generally serves to help to separate the object from the background by providing a rim 
+or halo of light around the edges of the body, head, and hair. It may also illuminate the 
+reflective surfaces around the subject such as wet pavement or polished floors.
+Back Timing – Laying in audio from a known and desired end point with a yet-to-be-
+determined starting point in your program.
+Beat – A moment in time. A pause of no precise timing but appropriate for the needs 
+of the edited piece. When strung together, several beats can account for the editor’s 
+gut instinct in proper timing of shots, titles, transition effects, etc.
+
+
+--- Page 271 ---
+254  Glossary
+Binocular Vision (human visual system) – Having two eyes located at the front of 
+the head. The slight distance between the two eyes causes humans to see nearby 
+objects from two distinct vantage points. The brain then combines the two distinct 
+images into one picture where the overlapping elements take on a 3D aspect.
+Blocking – The planned movement of subjects within the film space and the corre­
+sponding movement, if any, of the camera to follow the actions of the moving subjects.
+Boom Arm – Deriving its name from the armature on a sailing ship’s mast, a boom arm 
+is used to swivel and extend the camera’s placement to get sweeping shots or keep 
+the camera buoyant without a tripod directly beneath it.
+Boom Operator (audio recording) – The crew member whose job it is to hold and 
+manipulate the audio-recording microphone suspended from a long, telescoping pole 
+usually over the heads of the performing talent.
+Break Frame – When an object being recorded accidentally moves to the edge of the 
+frame and falls outside the visible area of the image.
+B-Roll – Any visual material acquired for a project (especially news, documentary, 
+and reality) that visually supports the main topic of discussion but does not include 
+important human subjects. Often used to “mask” edits in an interviewee’s answers 
+or commentary when used as a cutaway on the picture track.
+Business – Any busy work performed by an actor with his or her hands while acting 
+in a scene.
+Butt-Cut – A straight edit between two video clips in a sequence with no transition 
+effect such as a dissolve, wipe, or fade. See also Straight Cut.
+Camera Angle – The angle at which a camera views a particular scene. Camera angles 
+can be based on horizontal camera positioning around the subject or vertical camera 
+positioning below or above the subject.
+Camera Person/Camera Operator – The person who physically handles the camera 
+during the shooting, whose main responsibility is to maintain proper framing and com­
+position and to verify good focus.
+Camera Set-Up – A place on the film set where a camera is positioned to record a 
+shot. Each time the camera is physically moved to a new position, it is considered a 
+new camera set-up. The camera set-up is often associated with a particular shot from 
+the shot list for scene coverage.
+
+
+--- Page 272 ---
+Glossary  255
+Glossary
+Camera Support – Any device or piece of film equipment that is used to support the 
+motion picture camera. Tripods, dollies, and car mounts are all examples of various 
+kinds of camera support.
+Charge-Coupled Device (CCD) – The electronic light sensor built into many video 
+cameras that turns light wave energy into electronic voltages. These voltages get 
+recorded as brightness and color values on a tape, hard drive, or memory card in 
+the camera.
+Chiaroscuro – Italian for light/dark, this term is used in the visual arts to talk about the 
+high contrast ratio between light and dark areas of a frame. Filmmakers, as well as 
+painters, use this technique to show or hide certain visual elements within their frames.
+Clapper Board – This is the visual record of the shot that is to be filmed. On the clapper 
+board is marked the scene and take number, together with other information about 
+the production. The sound of the board “clapped” together is the point at which sound 
+and vision are synchronized together during post-production. If the board is clapped, 
+it indicates that sound and vision are being recorded. If the board is held open, it 
+indicates that vision only is being recorded. If the board is shown upside down, it 
+indicates that it was recorded at the end of the shot and is called an “end board” or 
+“tail slate.” An end board can be also either clapped or mute. See also Slate.
+Clean Single – A medium shot to a close-up that contains body parts of only one per­
+son even though other characters may be part of the scene being recorded.
+Clip – Any piece of film or segment of digital video media file that will be used in an 
+edited sequence.
+Close-Up – Any detail shot where the object of interest being photographed takes up 
+the majority of the frame. Details will be magnified. When photographing a human 
+being, the bottom of the frame may be just below the collar bone and the top of the 
+frame may just cut off the top part of the head or hair.
+Color Bars – In video, these are the thick, colored vertical lines that are recorded first 
+on a tape. They are used to calibrate or “line up” the editing machines, so that each 
+time a picture is copied, the color is the same. The colors are, from the left of the 
+screen, white, yellow, cyan, green, magenta, red, blue, and black.
+Color Temperature – Often referenced on the degrees Kelvin scale, color temper­
+ature is a measurement of a light’s perceived color when compared to the color 
+of light emitted from a “perfect black body” exposed to increasing levels of heat. 
+
+
+--- Page 273 ---
+256  Glossary
+The color temperature for tungsten film lighting is generally accepted as around 3,200 
+degrees Kelvin. Noontime sunlight is generally accepted as around 5,600 degrees 
+Kelvin. The lower numbers appear “warm” orange/amber when compared to white, 
+and the higher numbers appear “cool” blue.
+Complementary Metal-Oxide Semiconductor (CMOS) – A type of image sensor 
+used in many smaller devices such as smartphones and in both consumer-and profes­
+sional-grade digital video cameras.
+Complex Shot – Any shot that involves both talent movement and movement of the 
+camera (pan or tilt).
+Composition – In motion picture terms, the artful design employed to place objects of 
+importance within and around the recorded frame.
+Continuity – In motion picture production terms: (1) having actors repeat the same 
+script lines in the same way while performing similar physical actions across multiple 
+takes; (2) making sure that screen direction is followed from one camera set-up to the 
+next; (3) in post-production, matching physical action across a cut point between two 
+shots of coverage for a scene.
+Contrast – The range of dark and light tonalities within a film frame.
+Contrast Ratio – The level of delineation between strong areas of dark and strong areas 
+of light within a film frame, as represented in a ratio of two numbers: Key+Fill:Fill.
+Coverage – Shooting the same action from multiple angles with different framing at 
+each camera set-up. Example: A dialogue scene between two people may require a 
+wide, establishing shot of the room; a tighter two-shot of both subjects; clean singles 
+of each talent; reciprocal over-the-shoulder shots favoring each talent; cutaways of 
+hands gesturing or the clock on the wall, etc.
+Crab – When a dolly moves the camera sideways or parallel to the movement/action 
+recorded. The camera lens is most often actually perpendicular to the subjects.
+Crane – Much like the large, heavy machinery used in construction, a crane on a film 
+set may raise and move the camera or have large lighting units mounted to it from 
+high above the set.
+Critical Focus – As with the human eye, there can be only one plane or physical slice 
+of reality that is in sharpest focus for the motion picture camera. The plane of critical 
+focus is this slice of space in front of the lens, at a particular distance, that will show 
+
+
+--- Page 274 ---
+Glossary  257
+Glossary
+any object within that plane to be in true focus. Example: When recording a person’s 
+face in a medium close-up, his or her eyes should be in sharpest focus, in which case 
+the plane of critical focus is the same distance away from the lens as the talent’s eyes.
+Cross-Cutting/Parallel Editing – A process in film construction where one plot line 
+of action is intercut with another, potentially related plot line. The audience are given 
+an alternating taste of each action sequence as the “single” scene progresses toward 
+resolution.
+Cross-Fade – An audio treatment applied to audio edits where the end of one piece of 
+audio is faded down under the rising audio level of the next piece of sound.
+Cut (noun) – An edit point.
+Cut (verb) – To edit a motion picture.
+Cut Away (verb) – Editing out of one shot to another shot that is different in subject 
+matter from the previous one. Example: “Cut away from the postman coming through 
+the gate to the dog inside the house, waiting.”
+Cutaway (noun) – Any shot recorded that allows a break from the main action within 
+a scene. The editor may place a cutaway into an edited scene of shots when a visual 
+break is necessary or when two other shots from the primary coverage will not edit 
+together smoothly.
+Cut-In – A tighter shot taken either with a long-focal-length lens or a closer camera 
+position but along the same lens axis as the original wider shot. See also Axial Edit, 
+Punch-In.
+Daylight Balance – Emulsion film stock and video cameras may be biased toward 
+seeing the color temperature of daylight as “white” or color neutral light. When they 
+are set this way, they have a daylight balance of approximately 5,500 degrees Kelvin.
+Degrees Kelvin – The scale used to indicate a light source’s color temperature, rang­
+ing roughly from 1,000 to 20,000 degrees. Red/orange/amber-colored light falls from 
+1,000 to 4,000 and bluish light falls from 4,500 to 20,000.
+Depth – The distance from the camera receding into the background of the set or loca­
+tion. The illusion of 3D deep space on the 2D film plane.
+Depth of Field (DOF) – In filmmaking terms, the DOF refers to a zone, some distance 
+from the camera lens, where any object will appear to be in acceptable focus to the 
+
+
+--- Page 275 ---
+258  Glossary
+viewing audience. The DOF lives around the plane of critical focus, appearing one-
+third in front of and two-thirds behind the plane of critical focus instead of being 
+centered equally. Any object outside the DOF will appear blurry to the viewer. The 
+DOF may be altered or controlled by changing focal length, the camera-to-subject 
+distance, or by adding light to or subtracting light from the subject and adjusting the 
+lens iris accordingly.
+Desaturation – In filmmaking, the removal of colors (hues) from an image such that 
+only gray-scale values (blacks, grays, whites) are left in the pixels of the image.
+Developing Shot – Any shot that incorporates elaborate talent movement: A zoom, a 
+pan or tilt, and a camera dolly.
+Diegetic – Generated by something within the film world, usually associated with 
+sound elements in a fictional motion picture. Example: A song playing on a jukebox 
+in a diner.
+Digital Zoom – A camera processor function that digitally enlarges an image, based 
+on a magnification of the existing pixel data gathered by the camera’s lens. The result 
+is often blurry or “pixelated” due to this expansion of limited picture information. A 
+digital zoom is a digital blow-up, and differs from an optical zoom, which uses glass 
+lenses to record an actual magnified image of a distant object.
+Direct Address – A subjective style of recording motion pictures where the subject 
+looks (and speaks) directly into the camera lens. Used in news reporting, talk shows, 
+YouTube videos, etc.
+Director of Photography (DP/DOP) – The person on the film crew who is responsible 
+for the overall look of a motion picture project’s recorded image. He or she primarily 
+creates the lighting scheme but may also help in planning the angles, composition, 
+and movement of the camera as well as design details such as color palettes and 
+object textures.
+Dirty Single – A medium shot to a close-up that contains the main person of interest 
+for the shot but that also contains some visible segment of another character who 
+is part of the same scene. The clean single is made “dirty” by having this sliver of 
+another’s body part in the frame.
+Dissolve – A treatment applied to the visual track of a program at an edit point. While 
+the end of the outgoing shot is disappearing from the screen, the incoming shot is 
+simultaneously resolving onto the screen.
+
+
+--- Page 276 ---
+Glossary  259
+Glossary
+Dolly – Traditionally, any wheeled device used to move a motion picture camera around 
+a film set, either while recording or between shots. A dolly may be three or four 
+wheeled; travel on the floor, or roll (with special wheels) along straight or curved 
+tracks; or have a telescoping or booming arm that lifts and lowers the camera.
+Domestic Cutoff – The outer 10% of analog-transmitted picture information that is 
+cut off at the outside edges of a cathode ray tube television set and not viewable by 
+the in-home audience. Although not as common in the digital age, this phenomenon 
+should be taken into account when composing shots for a project that will be broad­
+cast on television or viewed as a standard-definition DVD. Videos encoded for web 
+playback should display full frame.
+Dutch Angle/Dutch Tilt/Canted Angle/Oblique Angle – In filmmaking terms, any 
+shot where the camera is canted or not level with the actual horizon line. The Dutch 
+angle is often used to represent a view of objects or actions that are not quite 
+right, underhanded, diabolical, or disquieting. All horizontal lines within the frame 
+go slightly askew diagonally and, as a result, any true vertical lines will tip in the 
+same direction.
+Edit (noun) – The actual cut point between two different clips in a sequence.
+Edit (verb) – To assemble a motion picture from disparate visual and auditory elements.
+End Frame – Any time that the camera has been moving to follow action, the cam­
+era should come to a stop before the recorded action ceases. This clean, static 
+frame may be used by the editor to cut away from the moving shot to any other 
+shot that would come next. In a filmed sequence, viewing moving frames cut to 
+static frames can be a jarring visual cut, and this static end frame may help to 
+prevent this visual glitch.
+Establishing Shot – Traditionally, the first shot of a new scene in a motion picture. It 
+is a wide shot that reveals the location where the immediately following action will 
+take place. The audience may quickly learn place, rough time of day, rough time of 
+year, weather conditions, historical era, etc., by seeing this shot.
+Exposure – In motion picture camera terms, the light needed to create an image on 
+the recording medium (either emulsion film or a video light sensor). If you do not have 
+enough light, you will underexpose your image and it will appear too dark. If you have 
+too much light, you will overexpose your image and it will appear too bright.
+Exterior – In film terms, any shot that has to take place outside.
+
+
+--- Page 277 ---
+260  Glossary
+Eye Light/Catch Light/Life Light – A light source placed somewhere in front of the 
+talent that reflects off the moist and curved surface of the eye. This eye twinkle 
+brings out the sparkle in the eye and often informs the audience that the character 
+is alive and vibrant. Absence of the eye light can mean that a character is no longer 
+living or is hiding something, etc.
+Eye-Line – The imaginary line that traces across the screen from the talent’s eyes to 
+some object of interest. See also Attention, Sight Line.
+Eye-Line Match – The attention line from a subject (eye-line) should match in direction 
+and angle to the object of interest in the reveal shot. Example: When shooting clean 
+single coverage for a two-person dialogue scene, the eyes of each character should 
+be looking out of the frame in the direction of where the other character’s head or 
+face would be. Even though the actors may not be sitting next to one another as they 
+were in the wider two-shot, the eye-line of each “looking” at the other must match 
+from shot to shot so that there is consistency in the edited scene.
+Eye Trace – The places on a screen that attract the viewer’s eyes. As the motion pic­
+ture plays on the screen, the audience will move their focus around the composition 
+to find new pieces of information.
+Fade – A treatment of an edit point where the screen transitions from a frame of solid 
+color into a fully visible image or from a fully visible image into a frame of solid color.
+Fade-In/Fade-Up – A transition from a solid black opaque screen to a fully visible image.
+Fade-Out/Fade-Down – A transition from a fully visible image to a solid black opaque 
+screen.
+Fill Light – A light, of lesser intensity than the key light, used to help to control contrast 
+on a set but most often on a person’s face. It “fills” in the shadows caused by the 
+dominant key light.
+Film Gauge – In the world of emulsion film motion pictures, the physical width of the 
+plastic film strip is measured in millimeters (e.g., 16 mm, 35 mm). This measurement 
+of film width is also referred to as the film’s gauge.
+Film Space – The world within the film, both that which is currently presented on 
+screen and that which is “known” to exist within the film’s manufactured reality.
+Fine Cut – A later stage in the editing process where the edited program is very near 
+completion. Any further changes will be minor.
+
+
+--- Page 278 ---
+Glossary  261
+Glossary
+Fisheye Lens – A camera lens whose front optical element is so convex (or bulbous, 
+like the eye of a fish) that it can gather light rays from a very wide area around 
+the front of the camera. The resulting image formed when using such a lens often 
+shows a distortion in the exaggerated expansion of physical space, object sizes, and 
+perspective – especially with subjects close to the camera.
+Flashback – A device in film construction that jumps the narrative from the present 
+time of the story to an earlier time. Usually used to explain how the current circum­
+stances came about.
+Flash Pan – A very quick panning action that blurs the image across the film or video 
+frame horizontally. Flash pans are often used in pairs as a way to transition out of one 
+shot and into the next.
+Focal Length – The angle of view that a particular lens can record. It is a number, tradi­
+tionally measured in millimeters (mm), that represents a camera lens’ ability to gather 
+and focus light. A lower focal length number (e.g., 10 mm) indicates a wide angle of view. 
+A higher focal length number (e.g., 200 mm) indicates a narrower field of view where 
+objects further from the camera appear to be magnified and fill more of the frame.
+Focus – The state where objects being viewed by the camera appear to be sharply 
+edged and well defined, and show clear detail. Anything out of focus is said to be 
+blurry.
+Foley – A sound-recording practice where “artists” make noises in a studio while they 
+watch the edited motion picture. The sounds that they record will replace or augment 
+the sound effects of the film, such as footsteps, leather creaks, door knob jiggles, etc.
+Following Focus – If a subject moves closer to or further away from the camera but 
+stays within the film frame, often the camera assistant or camera operator must 
+manually control the focus of the recording lens to keep the moving subject in clear, 
+crisp focus. If a subject at the plane of critical focus moves away from that plane and 
+outside the corresponding depth of field, he or she will get blurry unless the camera 
+assistant follows focus and shifts the DOF.
+Footage – The raw visual material with which the editor works. It is a general name 
+given to the recorded images on the film or video that were created during production, 
+even if the media file counts in timecode and not feet.
+Foreground – The zone within a filmed frame that starts near the camera’s lens but 
+ends before it reaches a more distant zone where the main action may be occurring. 
+
+
+--- Page 279 ---
+262  Glossary
+Any object that exists in the foreground of the recorded frame will obscure anything 
+in the more distant zones out to the infinity point that would normally have been 
+visible behind it.
+Foreshortening – In the visual arts, it is a way that 3D objects are represented on the 
+2D plane. When pictured from a certain view or perspective, the object may appear 
+compressed and/or distorted from its actual shape: The closer end will appear larger 
+and the further end will appear smaller or tapered.
+Fourth Wall – In fictional narrative filmmaking, this term means the place from which 
+the camera objectively observes the action on the film set. Because it is possible for 
+the camera to record only three of the four walls within a film set without moving, the 
+fourth wall is the space on set where the camera lives and it is from that privileged 
+place that it observes the action. “Breaking the fourth wall” means that the actor has 
+directly addressed the camera lens and therefore the audience.
+Frame – The entire rectangular area of the recorded image with zones of top, bottom, 
+left, right, center, and depth.
+Front Lighting – Any lighting scheme where lights come from above and almost directly 
+behind the camera recording the scene. The talent, when facing toward the camera, 
+will have an overall even lighting, which often causes flatness to their features but 
+may also smooth out surface imperfections.
+Geared Head – A professional piece of camera support used on dollies, cranes, and 
+tripods that has two spinning geared wheels that allow for very fluid vertical and hori­
+zontal movements of the camera. The camera operator must crank each gear wheel 
+manually to maintain the appropriate framing during tilts or pans.
+Gel – Heat-resistant sheet of flexible, thin plastic that contains a uniform color. Used to 
+add a “wash” of color on a film set. Example: If the feeling of sunset is required for a 
+shot, an orange/yellow gel can be placed between the lights and the set to give the 
+impression of a warmer sunset color.
+Genre – A French term meaning a category within some larger group. In film, the term 
+applies to types of movies such as comedy, drama, action, musical, etc.
+Gimbal – Typically a handheld camera support device that uses an onboard computer, 
+motion sensors, and multi-axis motors to stabilize and balance a video camera. When 
+used properly they produce a smooth, floating style of camera motion imagery.

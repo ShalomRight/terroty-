@@ -1,0 +1,13 @@
+{
+  "id": "remix-graphic-ad-from-reference",
+  "title": "Remix Graphic Ad from Reference",
+  "tier": "composites",
+  "domain": "marketing-assets",
+  "status": "active",
+  "endpoint": "https://rendr-mcp-app-dis5.vercel.app/mcp",
+  "tool_binding": "rendr_edit_product_image",
+  "agents": [
+    "Agent 4 (Creative Director)"
+  ],
+  "description": "Deconstructs a competitor ad image and reconstructs it with brand-aligned assets and messaging."
+}

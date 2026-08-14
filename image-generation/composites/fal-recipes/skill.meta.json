@@ -1,0 +1,13 @@
+{
+  "id": "fal-recipes",
+  "title": "Multi-Step Generation Recipes",
+  "tier": "composites",
+  "domain": "image-generation",
+  "status": "active",
+  "endpoint": "https://rendr-mcp-app-dis5.vercel.app/mcp",
+  "tool_binding": "rendr_edit_product_image",
+  "agents": [
+    "Agent 5 (Visual Production)"
+  ],
+  "description": "Multi-pass inpainting, upscaling, and relighting recipes."
+}

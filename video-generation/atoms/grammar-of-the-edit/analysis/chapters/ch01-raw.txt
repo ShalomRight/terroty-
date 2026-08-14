@@ -1,0 +1,1526 @@
+=== CH01: Video Editing: An Introduction to the Process (Pages 1–39) ===
+
+--- Page 1 ---
+
+
+[IMAGE_MARKER: images/fig_001_p001_a767aa16.jpeg]
+
+
+--- Page 2 ---
+Grammar of the Edit
+This newly revised and updated fifth edition of Grammar of the Edit will teach anyone 
+who needs to use video as a communication tool how to show more effective visual sto-
+ries. This accessible resource presents both traditional and cutting-edge methodologies 
+that address the all-important questions of when to cut and why, and teaches readers 
+the principles behind selecting the best shots, cutting for continuity, pacing, editing 
+sound, color correction, and more.
+Designed as an easy-to-use guide, this book covers each topic succinctly with clear 
+photographs and diagrams illustrating key concepts, complete with fun and practical 
+exercises and quiz questions, as well as “from-the-field” examples, resulting in a staple 
+text for any filmmaker’s library.
+New to the fifth edition: 
+• Instructional and student resources offer downloadable and editable raw footage so
+that students can practice the techniques described in the book, and instructional vid-
+eos showcasing examples of different editing choices and types of shot transitions.
+• Thorough chapter content reviews and refreshed exercises and quizzes help test
+readers on their knowledge using real-world scenarios.
+• New section, Principles in Practice, concludes each chapter by presenting unique
+scenarios that a video maker may encounter in their own video-editing work and
+offers creative solutions and advice on how one might handle them.
+Together with its companion volume, Grammar of the Shot, the core concepts discussed 
+in these books offer concise and practical resources for both experienced and aspiring 
+filmmakers who wish to master their craft.
+Christopher J. Bowen has 25 years of experience within the motion media industry 
+as a cinematographer, editor, director, producer, and educator. Currently, he enjoys visual 
+content creation, fine arts painting, and writing fiction. He is the author of the companion 
+text, Grammar of the Shot.
+
+
+--- Page 3 ---
+
+
+[IMAGE_MARKER: images/fig_002_p003_89c8e801.jpeg]
+
+
+--- Page 4 ---
+Grammar of the Edit
+Fifth Edition
+Christopher J. Bowen
+
+
+--- Page 5 ---
+Designed cover image: © Getty Images
+Fifth edition published 2024
+by Routledge
+605 Third Avenue, New York, NY 10158
+and by Routledge
+4 Park Square, Milton Park, Abingdon, Oxon, OX14 4RN
+Routledge is an imprint of the Taylor & Francis Group, an informa business
+© 2024 Christopher J. Bowen
+The right of Christopher J. Bowen to be identified as author of this work has 
+been asserted in accordance with sections 77 and 78 of the Copyright, Designs 
+and Patents Act 1988.
+All rights reserved. No part of this book may be reprinted or reproduced or 
+utilised in any form or by any electronic, mechanical, or other means, now 
+known or hereafter invented, including photocopying and recording, or in any 
+information storage or retrieval system, without permission in writing from the 
+publishers.
+Trademark notice: Product or corporate names may be trademarks or registered 
+trademarks and are used only for identification and explanation without intent 
+to infringe.
+First edition published by Focal Press 1993
+Fourth edition published by Routledge 2018
+Library of Congress Cataloging-in-Publication Data
+Names: Bowen, Christopher J., author. 
+Title: Grammar of the edit / Christopher J. Bowen. 
+Description: Fifth edition. | New York, NY : Routledge, 2024. | 
+Includes bibliographical references and index. 
+Identifiers: LCCN 2023004917 | ISBN 9781032190150 (hardback) | 
+ISBN 9781032190112 (paperback) | ISBN 9781003257349 (ebook) 
+Subjects: LCSH: Motion pictures--Editing. | Video tapes--Editing. 
+Classification: LCC TR899 .T49 2024 | DDC 777/.55--dc23/eng/20230223 
+LC record available at https://lccn.loc.gov/2023004917
+ISBN: 9781032190150 (hbk)
+ISBN: 9781032190112 (pbk)
+ISBN: 9781003257349 (ebk)
+DOI: 10.4324/9781003257349
+Typeset in Univers LT Std
+by KnowledgeWorks Global Ltd.
+Access the Instructor and Student Resources at www.Routledge.com/cw/bowen
+
+
+--- Page 6 ---
+Contents
+Introduction
+xiii
+Acknowledgments
+xv
+Chapter One – Video Editing: An Introduction to the Process 
+1
+A Very Brief History of Film Editing 
+2
+What Is Editing? 
+3
+Key Factors Affecting Editorial Choices 
+4
+Tools
+4
+Project Type and Genre 
+5
+Degree of Audience Manipulation 
+6
+Other Factors 
+7
+Stages of the Editing Process 
+7
+Acquisition
+10
+Organization
+10
+Review and Selection 
+10
+Assembly
+11
+Rough Cut 
+11
+Fine Cut 
+12
+Picture Lock 
+12
+Finishing
+12
+Mastering and Delivery 
+12
+Traditional Motion Picture Transitions 
+13
+Chapter One – Final Thoughts: Editing Purpose and Process 
+14
+Chapter One – Principles in Practice 
+15
+ PIP #1 Pay Careful Attention to Media and Project Organization 
+15
+PIP #2 Learn and Use Keyboard Shortcuts 
+16
+ PIP #3 Organize Your Timeline Tracks and Maintain Consistency  
+Across Projects 
+17
+PIP #4 Keep Your Rough Cut Long 
+19
+PIP #5 Review Each Edit or Series of Edits as You Make Them 
+20
+PIP #6 Seek Feedback While Editing Your Motion Picture 
+20
+ PIP #7 Put Aside Your Edited Sequence for a While and Watch  
+It Again With Fresh Eyes 
+21
+
+
+--- Page 7 ---
+vi Contents
+PIP #8 Duplicate Your Sequence before Making Major Changes 
+22
+Chapter One – Review 
+22
+Chapter One – Exercises 
+23
+Chapter One – Quiz Yourself 
+24
+ Chapter Two – Understanding the Visual Material 
+27
+The Basic Shot Types 
+28
+Shot Descriptions 
+28
+The Extreme Close-Up (XCU/ECU) 
+30
+The Big Close-Up (BCU) (UK)/“Choker” (US) 
+31
+The Close-Up (CU) 
+32
+The Medium Close-Up (MCU)/Bust Shot 
+33
+The Medium Shot (MS)/Mid-Shot 
+34
+The Medium Long Shot (MLS)/Medium Wide Shot (MWS) 
+35
+The Long Shot (LS)/Wide Shot (WS) 
+36
+The Very Long Shot (VLS)/Very Wide Shot (VWS) 
+37
+The Extreme Long Shot (XLS/ELS)/Extreme Wide Shot (XWS/EWS) 
+38
+The Two-Shot (2-Shot/2S) 
+39
+The Over-the-Shoulder Shot (OTS/OSS) 
+40
+Shot Categories: The Increasing Complexity of Motion Imagery 
+41
+Simple Shots 
+43
+Complex Shots 
+44
+Developing Shots 
+45
+Chapter Two – Final Thoughts: Camera Shots Are Your Building Blocks 
+47
+Chapter Two – Principles in Practice 
+47
+ PIP #1 In a Three-Person Dialogue, Beware of Cutting from a Two-Shot to Another  
+Two-Shot 
+47
+ PIP #2 Edit in a Wide Shot as Soon as Possible after  
+a Series of Close-Up Shots in a Group Scene 
+49
+ PIP #3 Cut to a Close Shot of a New Subject as They Enter a Scene 
+50
+PIP #4 Use an Establishing Shot to Set Up a New Scene’s Location 
+50
+ PIP #5 Use Close-Ups of Subjects in a Scene for the Greatest Emotional Effect 
+52
+ PIP #6 When Cutting to a Close-Up of an Action, Select a Version  
+of the Close-Up Where the Action Is Slower 
+53
+ PIP #7 Understand the Visual Differences between a Dolly-In and a Zoom 
+54
+PIP #8 Beware of Shots That Dolly Out Without Motivation 
+56
+PIP #9 Select the Best Version of a Pan or Crab Dolly Shot 
+57
+
+
+--- Page 8 ---
+Contents vii
+Contents
+PIP #10 Begin and End Each Pan, Tilt, or Dolly Shot on a Static Frame 
+58
+ PIP #11 Avoid Cutting Pans and Tilts That Reverse Direction at the Cut Point 
+59
+Chapter Two – Review 
+60
+Chapter Two – Exercises 
+61
+Chapter Two – Quiz Yourself 
+62
+ Chapter Three – Understanding the Audio Material 
+63
+Sound as an Element of Motion Media 
+63
+Sounds Acquired During Production 
+64
+Dialogue 
+64
+Room Tone/Natural Sounds (NATS)/Ambience 
+64
+Wild Sounds 
+65
+Soundtracks (Musical) 
+66
+Sounds Acquired During Post-Production 
+66
+Narration/Voice-Over 
+66
+Automated Dialogue Replacement (ADR)/Looping 
+67
+Ambience/Tonal Tracks 
+67
+Sound Effects (SFX)/Spot Effects 
+68
+Foley Effects 
+68
+Soundtracks (Music) 
+69
+Stings/Stingers 
+69
+Score 
+70
+Audio Terms You May Encounter 
+70
+Sync Sound 
+70
+Diegetic Sounds 
+73
+Non-Diegetic Sounds 
+73
+Sound Design 
+74
+Sound Motifs 
+74
+Chapter Three – Final Thoughts: Sound as Emotional  
+and Physiological Manipulation 
+74
+Chapter Three – Principles in Practice 
+75
+ PIP #1 Consider Using a Sound Element Before Active Picture  
+at the Start of a Program 
+75
+PIP #2 Do Not Leave Holes in Your Audio Tracks 
+75
+ PIP #3 When Editing Dialogue, Avoid Automatically Removing  
+a Performer’s Pauses 
+77
+
+
+--- Page 9 ---
+viii Contents
+ PIP #4 In Documentary Programming, Edit Out “Ums” and “Ahs”  
+in Interviewee Speech 
+78
+ PIP #5 Use a Character’s Cleanly Recorded Dialogue under Their  
+Off-Screen or Over-the-Shoulder Line Delivery 
+79
+ PIP #6 Do Not Allow Dialogue Delivery to Restrict Cut Point  
+Placement 
+80
+PIP #7 Hold Off on Adding Music to Dialogue Scenes 
+81
+ PIP #8 During the Audio Mix, Make Sure Music Track Levels Do  
+Not Overpower Dialogue 
+82
+ PIP #9 When Appropriate, Edit Video Tracks to the Beats of Music  
+in Your Sequence 
+83
+ PIP #10 If Appropriate for Your Story, Make a Cut at a Loud Sound  
+on the Audio Track 
+84
+PIP #11 For the End of a Program, Use the End of the Music 
+84
+Chapter Three – Review 
+85
+Chapter Three – Exercises 
+87
+Chapter Three – Quiz Yourself 
+88
+ Chapter Four – Assessing Footage: Selecting Shots for the Edit 
+91
+Criteria for Shot Assessment 
+91
+Focus 
+92
+Framing and Composition 
+93
+Exposure and Color Balance 
+96
+Screen Direction 
+97
+The 180-Degree Rule/Axis of Action 
+98
+The 30-Degree Rule 
+100
+Matching Angles 
+101
+Matching Eye-Line 
+102
+Continuity of Action 
+102
+Performance 
+103
+Continuity of Dialogue/Spoken Words 
+104
+Audio Quality 
+105
+Be Familiar with All of the Footage 
+107
+Chapter Four – Final Thoughts: Judge, Jury, and Editor 
+108
+Chapter Four – Principles in Practice 
+109
+ PIP #1 Avoid Shots Where Distracting Objects Are Too Near  
+the Subject’s Head 
+109
+
+
+--- Page 10 ---
+Contents ix
+Contents
+ PIP #2 Avoid Shots Where the Subject Gets Awkwardly  
+Cut Off at the Edge of the Frame 
+110
+PIP #3 Cut Matched Shots in a Back-and-Forth Dialogue Scene 
+111
+ PIP #4 Ensure That Subjects Talking on the Telephone Appear  
+to Look Across the Screen at One Another 
+113
+ PIP #5 With a Single Subject, Try to Avoid Cutting to the  
+Same Camera Angle 
+114
+PIP #6 Beware of Screen Placement Issues With an Object of Interest 
+116
+ PIP #7 Use Shots With Matching Headroom When Cutting  
+a Dialogue Scene 
+117
+ PIP #8 Avoid Crossing the Action Line or the Screen Direction  
+Will Be Reversed 
+119
+PIP #9 Maintain Screen Direction Across an Action Edit 
+120
+Chapter Four – Review 
+121
+Chapter Four – Exercises 
+122
+Chapter Four – Quiz Yourself 
+123
+ Chapter Five – When to Cut and Why: Factors That Lead to  
+Strong Edits 
+125
+Information 
+127
+Motivation 
+128
+Picture Motivations 
+128
+Sound Motivations  
+129
+Time Motivations 
+131
+Shot Composition 
+133
+Camera Angle 
+135
+Continuity 
+136
+Continuity of Content 
+137
+Continuity of Movement 
+139
+Continuity of Position 
+140
+Sound 
+140
+Chapter Five – Final Thoughts: Is There a Right or Wrong Reason for a Cut? 
+141
+Chapter Five – Principles in Practice 
+142
+ PIP #1 Cut Away from Subjects Soon after Their Look Rests  
+upon Their Object of Interest 
+142
+ PIP #2 Cut to Reaction Shots during Spoken Phrases or  
+Sentences Rather than at Their End 
+143
+
+
+--- Page 11 ---
+x Contents
+ PIP #3 Avoid Cutting an Action Edit from a Two-Shot to Another  
+Two-Shot of the Same Subjects 
+144
+ PIP #4 Cover Continuity, Time, or Information “Gaps” with an  
+Insert Shot 
+144
+ PIP #5 Allow a Subject to Exit the Frame Completely Prior  
+to Showing them Entering the Next Shot 
+146
+Chapter Five – Review 
+148
+Chapter Five – Exercises 
+149
+Chapter Five – Quiz Yourself 
+149
+ Chapter Six – Video Transitions and Edit Categories 
+151
+Heads, Tails, and Handles 
+151
+The Four Major Categories of Transition Types 
+154
+The Cut 
+154
+The Dissolve 
+158
+The Wipe 
+163
+The Fade 
+167
+The Five Major Categories of Edit Types 
+170
+The Action Edit 
+170
+The Screen Position Edit 
+173
+The Form Edit 
+174
+The Concept Edit 
+176
+The Combined Edit 
+178
+Chapter Six – Final Thoughts: Apply Reasoning, Don’t Memorize It 
+180
+Chapter Six – Principles in Practice 
+181
+ PIP #1 Beware of Editing a Cut-to-Black Followed by a Cut-to-Full-Picture 
+181
+ PIP #2 Take Advantage of the Transition Point That Natural Wipes Offer 
+182
+ PIP #3 Take Advantage of the Transition Point That Whip Pans Offer 
+184
+PIP #4 Do Not Use Video Track Dissolves during a Dialogue Scene 
+184
+ PIP #5 Use a “Soft Cut” or Mini-Dissolve to Mask a Cut in Interview  
+Footage 
+187
+PIP #6 Use a Dissolve between Simile Shots 
+187
+ PIP #7 Create Continuous Motion Action Edits by Matching Physical  
+Movements 
+189
+Chapter Six – Review 
+190
+Chapter Six – Exercises 
+192
+Chapter Six – Quiz Yourself 
+192
+
+
+--- Page 12 ---
+Contents xi
+Contents
+ Chapter Seven – Editing Terms, Topics, and Techniques 
+195
+Editing Terms 
+196
+Timecode 
+196
+Montage 
+198
+Parallel Editing 
+199
+Multi-Camera Editing 
+200
+Composite Editing 
+202
+Titles and Graphics 
+203
+Rendering 
+204
+Green Screen Chromakey 
+205
+Video Resolution 
+206
+Editing Topics 
+207
+Sound Editing 
+207
+Color Correction/Color Grading 
+210
+Importing Still Images 
+212
+Digital Workflow 
+213
+Technology Versus Creativity 
+214
+Chapter Seven – Final Thoughts: Old Techniques Done With New  
+Technologies 
+215
+Chapter Seven – Principles in Practice 
+215
+PIP #1 Make Appropriate Typeface/Font Choices for Your Titles 
+215
+ PIP #2 Be Aware of Proper On-Screen Durations for Inter-Title  
+and Lower-Third Graphics 
+216
+ PIP #3 Use Imported Digital Photographs With Appropriate Size  
+and Resolution 
+218
+PIP #4 Use J-Cuts and L-Cuts to Smooth Over Transitions 
+219
+ PIP #5 If Working for a Client, Complete Rudimentary Color  
+Correction before Showing a Rough Cut 
+221
+ PIP #6 When Color Grading, Work through Shots, Then Scenes,  
+Then Overall Look 
+221
+Chapter Seven – Review 
+223
+Chapter Seven – Exercises 
+225
+Chapter Seven – Quiz Yourself 
+225
+ Chapter Eight – Concluding Thoughts: An Editor’s Mindset 
+227
+The Better the Edit, the Less It Is Noticed 
+227
+Sound and Vision Are Partners 
+228
+
+
+--- Page 13 ---
+xii Contents
+A New Shot Should Contain New Information 
+230
+There Should Be a Reason for Every Edit 
+231
+Pacing Has a Purpose 
+232
+Observe the Action Line 
+233
+Select the Appropriate Form of Edit Transition 
+235
+Editing Is Manipulation 
+239
+The Role of an Assistant Editor 
+239
+Editing Is Creating 
+240
+Chapter Eight – Final Thoughts: Key Takeaways 
+241
+Chapter Eight – Review 
+241
+Chapter Eight – Exercises 
+242
+Chapter Eight – Quiz Yourself 
+242
+Appendix A – Helpful Resources for Video Content Creators 
+243
+Appendix B – Crew Positions Commonly Needed for Motion  
+Media Production 
+245
+Appendix C – Practice Script, “Hey. Hey.” 
+249
+Glossary 
+251
+Index 
+279
+
+
+--- Page 14 ---
+Introduction
+Today’s world is filled with screens, both large and small, that stream moving images. 
+From the IMAX theater to digital billboards to your 4K TV, laptop, or tablet to the 
+smartphone in your pocket: All are capable of displaying motion media. It is safe to 
+say that every moving image that you see on these screens has been edited. Movies, 
+television shows, commercials, music videos, and web videos of all kinds have been cut 
+down, re-ordered, padded out, massaged, sweetened, and tweaked to some degree or 
+another – by an editor.
+A writer creates the story, a director coaches the talent, a cinematographer creates 
+the visual style of each shot, and an editor puts all of these pieces together. Being one 
+of the last creative people to touch a motion media project, the editor truly is the final 
+storyteller. That final version may be exactly what creators set out to make, or it may 
+be very different in mood, tempo, information content, or emotional effect. It is the 
+skill, craft, and gut instinct of the editor that help to form the over-arching visual style, 
+pacing, and coherence of story that are ultimately experienced by the audience. Editing 
+is where you get to figure out how to make it all work together.
+This book, Grammar of the Edit, fifth edition, continues the series’ long tradition of 
+introducing video beginners to the world of time-based, motion media editing. The sug­
+gested guidelines and general practices presented herein will provide a new student of 
+this craft with a solid understanding of the established techniques and methodologies 
+associated with the what, how, and why of the video-editing process.
+The updated fifth edition has been thoughtfully redesigned, enhanced, and expanded. 
+Comprehensive chapter outlines and detailed review sections highlight the main con­
+cepts contained within. Exercises and Quiz Yourself materials present ways in which 
+you can immediately apply concepts and offer a gauge to see how well you absorbed 
+the information. The content from the fourth edition’s Chapter Eight: Working 
+Practices has been integrated into the conclusion of each existing chapter where 
+the related concepts are most-directly put forward. These new Principles-in-Practice 
+sections (PIPs) present real-world scenarios (some more advanced) that a video con­
+tent creator is likely to encounter while working on projects. New topics have been 
+added throughout the fifth edition, and most recurring topics have been rewritten 
+and restructured for clarity and flow. Many of the visual figures that illustrate the 
+concepts have been refreshed.
+
+
+--- Page 15 ---
+xiv  Introduction
+Regardless of the career direction in which the fledgling editor wishes to go, everyone 
+needs to learn how to walk before they can run – this book will define the basic terms 
+and clarify the common practices of editing motion media projects. It does not mention 
+specific video-editing software, but it does discuss some issues inherent to the digi­
+tal video medium. Terms such as “motion picture” or “motion media” content may be 
+used interchangeably to encompass a wide variety of live-action and animated project 
+types, whether produced for social media, the web, television, or movie theaters. A 
+particular genre of film or a specific type of television or streaming programming may 
+be called out in an example to illustrate a unique point. The goal of this book is to 
+inform a person, who is new to editing video, about the accepted practices of the craft, 
+the reasoning behind those practices, and how the audience interprets meaning, on 
+several levels, as they experience the edited piece. Good technique and not-so-good 
+technique will be discussed and illustrated. In the end, you will find that there is no 
+100% right or wrong way; there is only what works and what does not work for that 
+particular edit – and why.
+
+
+--- Page 16 ---
+Acknowledgments
+I wish to thank the supportive team of publishing professionals at Routledge/Taylor & 
+Francis Group who helped to make this new and improved fifth edition a reality. I would 
+particularly like to thank Daniel Kershaw and Genni Eccles who worked diligently to get 
+this new edition out to the public. I hope our efforts continue to honor the legacy of Roy 
+Thompson, who penned the first edition so many years ago. The goal we all share in pro-
+ducing this book is to get the pertinent information about editing motion media pieces into 
+the minds and hands of the next generation of visual storytellers. I hope that this revised 
+fifth edition continues to inform and inspire all of those readers who are just beginning 
+their creative journey into the world of motion media production.
+As a media professional, I wish to thank my many collaborators and clients, who have 
+encouraged and enabled me to explore new techniques in telling their unique motion 
+media stories.
+As an educator in film production for over two decades, I wish to acknowledge the sup-
+port of my numerous colleagues and the helpful contributions from all of my students 
+over the years. A collective thanks to everyone who has added to my growth as an 
+educator, author, and motion media producer.
+I am also grateful to the fifth edition’s proposal and manuscript reviewers for their help-
+ful suggestions and critiques. A special thank you goes out to Dr. Michael Grabowski, 
+Prof. Daniel Jacobo, Dr. Matthew Kerry, Maria Luskay, Ed.D, Dr. Carey Martin, and 
+Dr. Stephanie Sandberg.
+Additionally, I would like to thank my on-camera talent for their time and cooperation:
+Zach Benard
+Rose32 Bread
+Arianna Burke
+Jaylen Burke
+Wendy Chao
+Jacob Cuomo
+Hannah Daly
+Olivia Lospennato
+Anthony Martel
+Rajiv Roy
+Crystal Haidsiak
+Caitlin Harper
+Timi Khatra
+Emily Klamm
+Hannah Kurth
+Alexander Scott
+Stacie Seidl
+Stacy Shreffler
+
+
+--- Page 17 ---
+xvi  Acknowledgments
+Emma Nydam
+Kelsey E. O’Connor
+Elizabeth Proulx
+Sparky & Jinx
+Eliza Smith
+Rachael Swain
+Tucker, Ghost, & Maera
+The majority of photographic imagery in this fifth edition has been created by the author, 
+but a meaningful contribution has been generously donated by former students and a 
+reader of the Grammar of film book series. I would like to thank the following individuals 
+for sharing their creative works and for also manufacturing some of the topic-related 
+images that illustrate the film language content in this book:
+Zach Benard, Anthony Martel, and Mike Neilan
+The Creek (2012) John Malesevic
+Hope Dies Last (2021) Flushing Studios, John Malesevic
+Stone Free (2022) Breakpoint Films, Rod Costner
+I would also like to thank the supportive people in the Gudsen organization who made it 
+possible for me to use the very capable MOZA AirCross 3.0 gimbal while creating visual 
+assets for this fifth edition.
+The line art diagrams and the majority of the hand-drawn illustrations are also by 
+the author. Once again, I must offer my thanks and appreciation to Jean Sharpe, who 
+donated her time and skills to illustrating much of the second edition; some of those 
+illustrations are reproduced here to continue their useful purpose.
+Finally, I acknowledge my family for their support and offer an extra special thank you to 
+Emily Klamm, who has been here through it all.
+This book is for all people who wish to learn the basics about communicating visually 
+through motion pictures – especially the editing process. I hope you have fun and 
+enjoy the ride. If you would like to learn more about the topic, find additional resources, 
+or contact the author, please visit the author’s website: www.grammaroftheedit.com.
+For Emily & Jinx & Sparky
+
+
+--- Page 18 ---
+DOI: 10.4324/9781003257349-1
+Chapter One
+Video Editing: An Introduction to the Process
+• A Very Brief History of Film Editing
+• Key Factors Affecting Editorial Choices
+• Stages of the Editing Process
+• Traditional Motion Picture Transitions
+When you write something substantial, like a paper for school, an important work 
+email, or a blog post, you typically have a certain message in mind before you start 
+writing. Then, to do the actual writing, you select words from your vocabulary and put 
+them together in particular ways to construct sentences. If assembled correctly, these 
+accumulated sentences will inform, entertain, or evoke emotional responses within 
+the reader. A very similar process occurs when you edit a motion picture. You must 
+have a message (or story) in mind as you begin. Then, to do the actual editing, you 
+select shots of visual and aural content (your video’s “words”) and assemble them in 
+a particular sequence (your video’s “sentences”). If done correctly, this motion media 
+message will inform, entertain, or evoke emotional responses within the viewer. For 
+your readers to comprehend your written sentences, you must follow the known and 
+accepted rules of grammar for your written language: word order, verb tense, phrase 
+construction, punctuation, etc. There is also a similar grammar for the visual “lan­
+guage” of motion pictures. It governs how the images are recorded and how they are 
+edited together – and, over time and with repeated exposure, audiences have learned 
+how to “read” them.
+In our companion book, Grammar of the Shot, the basic practices of structure, move­
+ment, and purpose in frame composition are discussed in detail. This text, Grammar of 
+the Edit, presents the traditional guidelines of motion media construction that will allow 
+you to take those same shots and assemble them together into a meaningful narrative. 
+As a creative motion media producer, you can choose to edit your visual and aural ele­
+ments however you wish, but it should be understood that traditional editing guidelines 
+do exist and that they are commonly accepted (and, often, expected) in the entertain­
+ment and visual communication fields. The chapters of this book are designed to help 
+you to understand the visual and aural materials that you will be working with during 
+post-production. Our content also describes numerous principles and practices behind 
+
+
+--- Page 19 ---
+2  Grammar of the Edit
+the basic grammar of the motion media editing process. Familiarizing yourself with this 
+content will set you on a clearer path to good video editing practices.
+A Very Brief History of Film Editing
+Understanding why things are the way they are today requires an examination of how 
+we got here. The present is built upon the past, and taking a quick walk down film 
+editing’s historical timeline will provide useful context for the technologies, terms, and 
+techniques that you’ll be reading about in this book.
+Long before the existence of digital video and computer editing software, people used 
+emulsion film to create the illusion of movement on a screen. More than 100 years ago, 
+emulsion film strips and hand-cranked moving film cameras were leading-edge tech­
+nologies, but the actual length of plastic film limited the duration of image recording 
+time. Many of the original movies were merely very brief real-time recordings of life’s 
+daily events.
+The technologies advanced very quickly and motion pictures moved from being straight 
+documentary recordings to more elaborately constructed fictional narrative stories. 
+Longer strips of film allowed for longer recording times. As film’s visual language began 
+to develop, more shot variety was introduced and motion pictures grew in scope and 
+sophistication. The “cutters” who once just assembled a few short strips of picture 
+film took on a new role in the expanding post-production phase of filmmaking. Story 
+structuring – or sometimes reconstructing – became the full-time job of the film editor.
+Within just a few decades, a more complex visual language of motion picture photogra­
+phy and editing had evolved. Films were quickly becoming the largest entertainment 
+and information medium on the planet. They were held in high esteem by many and 
+denounced by others as a novelty at best and a corrupting distraction at worst. Motion 
+pictures and how audiences perceived them became a source of study. Many theories 
+about the social and artistic values of filmmaking, and the visual power of film editing 
+especially, emerged from different cultures around the world.
+At what point the editor cut the film and how the various shots were joined together 
+were seen to have an effect on the viewing audience above and beyond the actual 
+story. Editing was no longer just a means to physically trim the excess footage from a 
+series of shots; it had become recognized as a powerful tool in the filmmaker’s toolbox. 
+
+
+--- Page 20 ---
+A Very Brief History of Film Editing
+Chapter One  |  Video Editing  3
+Over time, the machines that took the pictures and performed the cuts evolved, but 
+most of the basic parameters of visual grammar remained the same. Differing editorial 
+styles have come and gone, but the core methods and intent behind the practice of 
+assembling picture and sound elements are unchanged even today.
+What Is Editing?
+As a transitive verb, “to edit” can mean to review, refine, modify, eliminate, or assem­
+ble components into a new, acceptable form. It was first used broadly with the written 
+word and is now also applied to moving picture and sound creations. For our purposes, 
+the term “editing” (a noun) is the act of assembling individual clips of picture and sound 
+into a coherent story of some kind. So, an “editor” is a person who takes a collection of 
+picture and sound material source clips, and reviews, refines, modifies, eliminates, and 
+assembles those picture and sound components into a new, acceptable form or motion 
+media story.
+An edit (also a noun) is the place where you join those clips, of picture and/or sound, 
+and transition from one shot to the next within that assembly. Put simply, an edit is a 
+cut point: a place where one shot ends and another separate shot begins. The term 
+“cut” stems from the days when motion pictures were shot and edited on very long 
+strips of celluloid plastic emulsion film. Looking at the individual still frames on that 
+strip of film, the editor would determine where to physically cut the film between pic­
+tures. A pair of scissors or a razor blade was used to actually cut the film at that point 
+(Figure 1.1). Glue or a tape “splicer” was then used to join the different cut strips of 
+plastic film together again (Figure 1.2). The cut or join becomes the point of transition 
+from one shot to the next. The straight cut described here is just one way to move 
+between shots. How, when, and why you choose to transition from one shot to another 
+depends on many variables.
+FIGURE 1.1  Initially, editing motion picture film required very basic technologies.
+
+
+[IMAGE_MARKER: images/fig_003_p020_c38dd9f2.jpeg]
+
+
+--- Page 21 ---
+4  Grammar of the Edit
+Key Factors Affecting Editorial Choices
+Tools
+The first factor you may wish to consider is what medium you are using to perform the 
+actual edits: film, tape-to-tape video, or digital video-editing software. Each medium, 
+and the devices that are used in the editing processes, can often dictate physical, 
+time-related, or, certainly, financial limitations. At the time of writing, you would be 
+hard pressed to find anyone who, on a large and consistent scale, still splices emulsion 
+film prints or runs linear tape edit suites. The majority of editing, for all kinds of motion 
+media projects, is now done almost exclusively using software Apps on computers 
+(desktops, laptops, tablets, and mobile smartphones).
+If you only have access to very basic editing software, do not worry; you are still able to 
+effectively edit picture and sound elements to create a good story. More advanced tools 
+can allow new editors to play with more bells and whistles, but at the core, you need to 
+maintain good storytelling (or story-showing) methods, regardless of the type of project 
+you are making. Don’t believe the hype: the “latest and greatest” technologies do not 
+automatically enhance the quality and value of your project or make you a better editor. 
+You may find, however, that it is necessary to have a recent operating system and a 
+recent version of editing software to actually decode and play the video files generated 
+by the many different digital video cameras in use today.
+However, having some access to a robust computer and the video-editing software 
+of your choice is actually very important to anyone’s progression as a practicing video 
+editor. If you do not have the tools, you cannot practice, and you cannot do the work; 
+therefore, your skills will not improve. Luckily, several of the major Apps do allow for 
+free trials or “limited-use” free versions of their fully functioning software. Certain Apps 
+with rudimentary features are free or relatively inexpensive for download and do a fine 
+job at providing you the tools you will need to complete basic and intermediate video 
+FIGURE 1.2  The head of the film clip for Shot B is edited onto the tail end of Shot A.
+
+
+[IMAGE_MARKER: images/fig_004_p021_cb2dd5b6.jpeg]
+
+
+--- Page 22 ---
+Key Factors Affecting Editorial Choices
+Chapter One  |  Video Editing  5
+projects. Audio-only editing applications are similarly available. The self-education mar­
+ketplace offers many high-quality learning materials (books, virtual courses, training 
+videos, etc.) to assist you in acquiring detailed instruction on precise software titles. 
+Please see Appendix A to get started on your own search for useful resources.
+In this book, we will purposefully keep the discussions of editing grammar as generic as 
+possible. We will do very little in the way of mentioning specific hardware or software, 
+tool names, buttons, menu items, or keyboard shortcuts. There are, quite frankly, too 
+many, and they are modified, added, or removed with each new version of each oper­
+ating system, software title, App, or device. The general working practices presented 
+here should apply to any medium or genre and to most editing devices or applications. 
+Where it matters, we will call it out specifically. Just be aware that certain terminol­
+ogy and techniques used in one medium may have their origins rooted in the history 
+of another and may vary from one software application to another and even from one 
+country to another.
+Project Type and Genre
+A second factor that may affect your editing choices can be the kind of project you are 
+editing. Are you assembling picture and sound media for a documentary, a fictional 
+narrative short film, a news package, a YouTube “how-to” video, a music video, a tele­
+vision commercial, a cousin’s wedding video, or even an animated cartoon? Each type 
+of motion media project may have duration limits, a call for certain editing styles, or 
+require particular visual elements, transitions, etc. For instance, you may wish to use 
+long, slowly progressing dissolves from one shot to the next in a moody music video, but 
+you may not find it beneficial to use them in a hard-hitting, factual news package. We 
+will discuss dissolves in more detail later, but the example illustrates the importance of 
+understanding the traditionally accepted guidelines of style for differing program types 
+and for genres within those distinct kinds of programs.
+The project’s budget, scope, purpose, quality of resources, and turnaround time also 
+play into the approach an editor can take. Personal or “no-budget” productions may 
+require that you have your own computer and video editing software and have access 
+to a number of high-capacity media file storage hard drives. Larger shows may be 
+edited in more professional editing facilities with very complex signal flow and shared 
+network storage. Often, a project’s budget also affects the scope (the length of the 
+desired final edit), the quality of resources, and the time frame for completion. Short 
+news pieces with only a few images and soundbites need to be cut together quickly to 
+
+
+--- Page 23 ---
+6  Grammar of the Edit
+get to air – sometimes in a matter of minutes. A feature film, especially a grand epic 
+saga, may have tens or hundreds of hours of footage to comb through and assemble 
+into a rather complex, multi-character storyline. This kind of project may take months 
+to finish.
+The type of project you are editing can also demand and/or influence many of the 
+nitty-gritty editing choices you make. If you are cutting for an established TV show, it 
+probably already has a template or formula to be followed. Watch enough “reality” and 
+non-fiction TV and you’ll quickly see the sections, patterns, and timings of “story” events 
+in each episode. Videos you make for your own YouTube channel may also be structured 
+around a “branded” template – for efficiency and for meeting subscriber audience expec­
+tations. A slow-moving, hour-long drama may call for uninterrupted long takes of strong 
+performances by the actors. A promotional video for a motocross racing team may ben­
+efit from very fast cutting of short, action-filled clips accompanied by hard-driving music 
+and many visual effects (sometimes called VFX or DVE). Your own experimental film or 
+a music video project could allow you total freedom when it comes to how you treat the 
+visual and aural elements. For the purposes of clarity and simplicity, we will often focus 
+on the grammar and practices associated with fictional narrative motion picture storytell­
+ing, but the general guidelines may apply to all forms of motion media.
+Degree of Audience Manipulation
+It is safe to say that almost all edited motion media projects are destined to be viewed 
+by some kind of audience, whether on a social media stream, in a large movie theater, or 
+along the aisles of a “big-box” store. The editor is the person who crafts that particular 
+viewing experience for the intended audience. Often tied directly to the purpose of the 
+project, the level of manipulation (and we mean this in a good way – like directing or 
+guiding) invoked by the editor is variable. It’s like taking the audience on a ride at an 
+amusement park. Are you going to create an adrenaline rush like the corkscrew coaster? 
+Is your project slow and calm like the “kiddie karz?” Do you want to construct a mys­
+terious and complex story full of false leads like the hall of mirrors or frightening jump 
+scares like the spooky haunted house ride?
+The pacing and rhythm you provide to the edited shots, scenes, and sequences help 
+control the audience’s experience and their mental, physical, and emotional reactions to 
+the story. If you present certain information in a certain order for particular durations on 
+screen, you will get certain responses from the viewer. The need for and degree of audi­
+ence manipulation comes from the purpose and content of the motion media project.
+
+
+--- Page 24 ---
+Stages of the Editing Process
+Chapter One  |  Video Editing  7
+Are you editing an informational process or how-to video? Not much direct manip­
+ulation of emotions are needed there. Are you editing a short, funny video for TikTok? 
+You might construct a set-up/pay-off scenario with comedic timing. A dramatic, 
+action-adventure story has all of the ups and downs of a roller-coaster ride. Sustained 
+tension needs a release. Suspense must end to feel completed. The script, the direction, 
+and the performances (whatever the project might be) all add to the degree of audience 
+manipulation that the editor constructs while assembling the picture and sound ele­
+ments. Whether the goal of the project is to inform or to entertain, or a combination of 
+both, the quality of the edited content allows the audience to engage with the material 
+during the viewing experience – to think and to feel – in ways that you, the editor, want 
+them to think and feel, when you want them to think and feel in those ways.
+Other Factors
+Another factor involved with over-arching editorial choices is your own level of crea­
+tivity. Experience can help to give you speed of execution and some well-developed 
+problem-solving skills, but any editor, regardless of age or time in the editor’s chair, 
+can come up with bold, fresh, and innovative approaches to stitching together a very 
+effective final product. The right editor can breathe new life into almost any old, tired, 
+or boring content, but an editor, no matter how skilled, may still have to deal with those 
+potential limiting factors discussed previously (and others yet to be discovered).
+Additionally, if the project is not your own, you may have to consider the viewpoints 
+and input of other parties. The vision of the director and the not-so-subtle suggestions 
+of a producer can (and will) influence the direction in which a project, or certainly 
+portions of projects, may go. Yes, an editor performs the task of editing, but she or he 
+does not always have total control over the many variables that are at play during the 
+post-production process. The goal, however, should always be to create the best and 
+most genre-appropriate viewing experience for the audience, regardless of any limiting 
+factors or challenges that may present themselves. Getting your next job may depend 
+on it.
+Stages of the Editing Process
+As an editor, you will be tasked with creating motion media presentations that show 
+coherent, meaningful, emotional, and/or informational narratives to certain audiences. 
+To achieve repeated successes with these finished sequences, you will, most likely, 
+need to work through several stages of story development.
+
+
+--- Page 25 ---
+8  Grammar of the Edit
+The editing process, more generally referred to as post-production (or sometimes just 
+post), can range from being rather simple to extremely complex. The post-production 
+period really encompasses any and all work on the project that comes after the video 
+recording period (also known as production) is completed. Picture and sound tracks 
+are edited together to show and tell the story, special visual effects are generated, 
+titles/graphics/credits are added, sound effects are created, and music is scored and 
+mixed – all during post-production. On smaller projects, one person may have to do 
+all of this work, but on larger productions, several teams of creators and technicians 
+work in various departments to contribute unique elements across the phases of the 
+post-production workflow.
+In recent decades, within the world of broadcast television editing, there have been two 
+main phases of post-production: the offline edit and the online edit. The offline phase 
+builds out draft versions of the overall show structure and is traditionally done with lower 
+resolution image files so that the editing system can work faster. The online phase turns 
+the agreed-upon completed sequence into a high-resolution/best-audio-mix program 
+ready for television broadcasting. It looks and sounds as best as it can for the viewing 
+audience and conforms to the technical specifications of delivery. Today, even though 
+most videos produced do not get shown on broadcast TV, many post-production work­
+flows still follow this offline/online editing process for scheduling, organizational, and 
+sometimes technical reasons. With our faster and more powerful computers, graphics 
+cards, RAM, and storage drives, combined with more capable video-editing software, we 
+are no longer required to conform to this rigid offline-to-online process. Most professional 
+and many amateur editors can work on high-definition/4K media all the way through the 
+editing process, although large amounts of hard-drive space are eaten up very quickly 
+for data storage. If your editing system is not robust enough, you will encounter some 
+playback issues – offline/online can certainly assist you in this instance (Figure 1.3).
+The following is a list of the major steps involved in most post-production workflows. 
+Consider the acquisition to picture lock stages as the offline phase, and the finishing and 
+mastering and delivery stages as the online phase:
+•	 Acquisition
+•	 Organization
+•	 Review and selection
+•	 Assembly
+•	 Rough cut
+
+
+--- Page 26 ---
+Stages of the Editing Process
+Chapter One  |  Video Editing  9
+FIGURE 1.3  The common stages of the editing process.
+
+
+[IMAGE_MARKER: images/fig_005_p026_e4f8e444.jpeg]
+
+
+--- Page 27 ---
+10  Grammar of the Edit
+•	 Fine cut
+•	 Picture lock
+•	 Finishing
+•	 Mastering and delivery
+Acquisition
+Simply put, you must acquire the visual and audio media recorded by the production 
+team and any other sources required for completing the edited project (i.e., still photos, 
+music, graphics, etc.). Motion picture and sound elements, whether on emulsion film, 
+analogue tape, digital tape, or as digital media files, must be gathered for the duration 
+of the post-production editing process. As almost all editing is done on computers, any 
+source material not already in a digital format must be converted. If you are using a dig­
+ital non-linear editing system to perform the edit, then you will have to import, capture, 
+or “digitize” all materials as media on your storage drives. These media files must be 
+protected and remain accessible by your editing software for the lifespan of the project.
+Organization
+All of the minutes, hours, feet, reels, or gigabytes of picture, graphics, and sound ele­
+ments should be organized in some way. If you do not have a clear system of labeling, 
+grouping, or sorting all of the material needed for your project, you will eventually have 
+a difficult time finding that particular videoclip or that special sound effect, etc., when 
+you really need it. Having unique bins or folders for material arranged by date, subject, 
+scene, etc., is wise on both short-term and long-term projects. Organization of source 
+materials is not the most glamorous part of the editing process, but it can certainly 
+make the difference between a smooth post-production workflow and a slower and 
+more frustrating one. Many of the better editors and assistant editors are also highly 
+praised for their organizational skills. Create your own organizational methods that 
+make sense to you across all types of projects, but be prepared to adapt when working 
+at certain post-production facilities, who will, no doubt, have their own in-house ways 
+of doing things.
+Review and Selection
+Once you have acquired and organized your picture and sound elements, it will be 
+necessary to review all of this material and pick out the best pieces that will work for 
+your project. You will “pull the selects” and set aside the good stuff while weeding 
+
+
+--- Page 28 ---
+Stages of the Editing Process
+Chapter One  |  Video Editing  11
+out the junk that you hope you will not have to use. Some editors place the “selects” 
+(or copies of the good stuff) in their “working” bins or folders, while others might 
+color code their clips according to usability. Labeling the shots you would like to use 
+in some way will be important as you proceed with the edit. You would also be wise 
+to not actually throw anything away (trash or delete) because you never know what 
+might come in handy a day or a few weeks into the editing process. That one shot of 
+the flag waving in the breeze may just save the entire edit, so keep it readily available 
+even though you know it is not one of your best original selections. Some editors 
+create “master footage” sequences out of all the good material so that they have a 
+single source through which they can more easily scrub – quickly scanning and locat­
+ing needed visual content. This can be faster than loading each individual clip in the 
+source monitor window.
+Assembly
+This process calls for assembling the major pieces of the project into a logical sequence 
+of picture and sound elements. If you are editing a scripted story, you may initially try 
+to follow that script as a blueprint for assembling the best selections of the various 
+shots of the scenes that make up the motion picture. Some editors start off by following 
+scripts with production notes or storyboards, while other editors use this first pass to 
+assemble the narrative that they see in the raw footage given to them. If you are cre­
+ating a documentary or even a music video, there is always some story that needs to 
+be shown to an audience; assemble those raw parts into this skeleton version. Some 
+editors even string together all the good takes of a performance at the appropriate point 
+of the assembly sequence to get a better feel for which take may work best, eventually 
+keeping just that one. No matter what genre the project, the story, in its longest and 
+most rough-hewn form, takes shape now in the assembly phase.
+Rough Cut
+This is the stage of the project’s development where the majority of the “visual fat” has 
+been trimmed and you are left with a presentation that is a long but functional version 
+of the narrative, with many rough edges. Not every cut is perfectly timed; there are no 
+finalized titles or graphics; effects, if any, are more or less placeholders; and the audio 
+mix certainly has not been completed. You do have the timing of the main elements 
+down to a good pace, however, and you, and others to whom you show the developing 
+work, like how the story unfolds, although major restructuring of scenes may still occur 
+if the flow does not feel right.
+
+
+--- Page 29 ---
+12  Grammar of the Edit
+Fine Cut
+You have worked, re-worked, and massaged the material of your project into a tight 
+and finely tuned presentation. You like the order and timing of shots in each scene, the 
+overall pacing fits the story, and the various elements work together as best as they 
+can. There will be no major renovations from this point forward. You and the majority of 
+the people to whom you show the piece all agree that only minor tweaks are required. 
+This cut is fine.
+Picture Lock
+You have reached picture lock when you are absolutely certain that you will not make 
+any more changes to the picture track(s) of your edited sequence. The timing of all pic­
+ture elements (shots, titles, black pauses, etc.) is set. Once you have locked the picture 
+tracks (sometimes literally but mostly figuratively), you are then free to address your 
+audio-mixing needs: Final sound effects (SFX), level/panning tweaks, music scoring, etc. 
+In the olden days of actual emulsion film “work print” editing, the picture track had to 
+be locked at a precise duration so that each separately constructed audio track would 
+sync up from the start frame. All computer editing software is so much more flexible 
+that there is no longer an absolute need for picture lock, but keep in mind that any alter­
+ation to overall duration of picture tracks must still be altered on all corresponding audio 
+tracks as well – or sync issues will result.
+Finishing
+This stage is sometimes called the online edit. If the offline edit has been done with 
+low-resolution or proxy files, then these are swapped out for the highest-resolution 
+video clips possible. Finishing is the stage where the final color grading of the image is 
+accomplished. This is also known as color timing, and may include additional color cor­
+rection. Every clip of video is made to look as good as necessary according to the needs 
+of the project (i.e., appropriate colors, saturation, and brightness and contrast levels, 
+etc.). Best-resolution graphics, titles, animations, etc. are placed into the sequence. The 
+audio tracks also receive their final mix and are placed in your timeline (in proper sync) 
+along with all of these “finished” video tracks.
+Mastering and Delivery
+All of your efforts in creating a well-edited piece will mean very little if you cannot 
+deliver the show to the audience that needs to see it. These days, this process may 
+
+
+--- Page 30 ---
+Traditional Motion Picture Transitions
+Chapter One  |  Video Editing  13
+mean rendering everything and recording your finished sequence onto an archival HD 
+videotape, creating a cut list for an optical film print for projection in a legacy movie 
+theater, exporting and converting your story into a computer video file for streaming, 
+or authoring onto a Blu-ray DVD. Each medium would require a unique process and 
+supporting hardware, software, and media. The end result is a fully mastered original 
+version of your show that you can then convert into other media formats and upload 
+and/or distribute to various viewing outlets for audiences to enjoy. It also makes good 
+sense to keep an archive copy (or two – stored in different locations) of this fully com­
+pleted work.
+You should now have a solid idea of what the basic editing or post-production workflow 
+is for any project, whether large or small. You certainly may encounter projects that do 
+not call for all of these stages of editing to be executed in a clearly delineated manner, 
+but, for the most part, you will touch upon some combination of each of these stages as 
+you work toward your finished sequence. Finding your own logical and efficient order of 
+editing phases will be part of your own unique approach. Just understand that they have 
+been developed by the industry across the years for good reasons – rushing through, 
+omitting, or jumping around the order too much may compromise the speed and efficacy 
+of your post-production process.
+Traditional Motion Picture Transitions
+The last topic for us to touch on in this introductory chapter on editing will be the edit 
+point itself: The place where the two clips are joined together. Getting a handle on 
+these terms now will help us to understand them better as they appear throughout 
+this book. Chapter Six is dedicated to a more expansive exploration of these traditional 
+editing practices.
+In an edited sequence, there are four basic ways to transition from one shot or visual 
+element into another:
+1.	 Cut – An instantaneous change from one shot to the next. The last full frame of 
+picture for a clip is immediately followed by the first full frame of picture for the 
+next clip.
+2.	 Dissolve – A gradual change from the ending pictures of one shot into the 
+beginning pictures of the next shot. This is traditionally achieved via a momen­
+tary superimposition of the two shots over one another, where the opacity 
+of the outgoing shot fades down and that of the incoming shot fades up 
+
+
+--- Page 31 ---
+14  Grammar of the Edit
+simultaneously. As the end of the first shot “dissolves” away, the beginning of 
+the next shot “resolves” onto the screen at the same time. Both images appear 
+to be blended on the screen for a very brief period.
+3.	 Wipe – A line, progressing at some angle, or a geometric shape, moves across 
+the screen removing the image of the shot just ending while simultaneously 
+revealing the next shot behind the moving line or shape. The wiping shot 
+replaces the previous shot on the screen over a brief duration where segments 
+of both shots are partially visible.
+4.	 Fade – (1) A gradual change from a solid color-filled screen (typically black) 
+into a fully visible image, also known as a fade-from-black or fade-in; (2) a 
+gradual change from a fully visible image into a solid color-filled screen (typically 
+black), also known as a fade-to-black or fade-out.
+The grammar of the edit has evolved in some ways since the early days of cinema, but 
+these four basic transitions have remained the same. No matter what type of motion 
+media project you are editing or what tool you are using to make it, a cut is still a cut. A 
+dissolve is still a dissolve no matter what pictures you dissolve from and to. A wipe will 
+literally wipe a new shot over the old shot. A fade-in still comes out of black and a fade-
+out still goes into black. The traditional transitions have remained the same over time 
+because their individual purposes have remained the same, and almost everyone around 
+the world understands their grammar – or what it means when they see one being used 
+at a transition point between two video clips.
+Later in this book, you will be able to explore a more in-depth analysis of these basic 
+picture transitions and learn about audio transitions as well. For now, let us further 
+explore some of these editing principles in practice, review the topics presented in this 
+chapter, develop our skills via a few exercises, and quiz ourselves on some of the perti­
+nent information. These concluding sections exist at the end of each chapter, so if you 
+want to jump ahead and scan over these pages, you will have a solid understanding of 
+the types of editing topics that we discuss, illustrate, and encourage you to think about 
+and play with.
+Chapter One – Final Thoughts: 
+Editing Purpose and Process
+Editing is required of almost every motion media project. Regardless of whether the 
+“job” of the video is to inform, influence, or entertain, the greater or lesser effect of 
+the overall messaging received by the viewing audience hinges upon the solidity and 
+
+
+--- Page 32 ---
+Chapter One – Principles in Practice
+Chapter One  |  Video Editing  15
+efficacy of the pictorial and aural presentation. Although several agents contribute 
+important elements to the motion media piece throughout its creation, it is the editor 
+who truly constructs the narrative and manages the final experience for the audience.
+Proven pathways in the post-production process exist to aid in this construction 
+of the story. Organization is paramount. Moving the picture and sound assets through 
+these steps helps the editor (and other post-production team members) to realize the 
+precise story they have to tell, no matter how close or far that story may be from the 
+original intentions of the project’s initiators. When it all works well together, the edi­
+tor forms a motion media experience that is very much like a waking dream for the audi­
+ence. When the elements do not combine well, it can often feel more like a nightmare.
+Chapter One – Principles in Practice
+Near the end of each chapter in this book, you will find a concluding section like this 
+that lists a number of associated working practices relevant to that chapter. These 
+methodologies, tips, tricks, and suggestions (both general and specific) are highlighted, 
+discussed, and illustrated so a working video content creator can easily relate to their 
+application in the field.
+The editing grammar that you are learning is a well-established and proven set of principles 
+that will help you express your visual intentions to an audience. In video post-production, 
+as with any discipline or craft, there are many different ways of approaching the material. 
+Finding solutions to the challenges that confront you is part of the learning process and 
+part of the fun. The content presented within the Principles in Practice (PIP) chapter sec­
+tions may inform and enhance your work habits and lead you to creating stronger and more 
+effective visual presentations – and it may also prevent some headaches down the road.
+Reason
+As much as editing is about creative, visual storytelling, the process relies heavily 
+on efficiency and timeliness. Establishing good habits of project asset management 
+and organization will help an editor to work more confidently through any project.
+Solution
+Known drive allocations, clear folder structures, and purposeful naming conven­
+tions across the board can go a long way in helping any person involved with the 
+☞  PIP #1 Pay Careful Attention to Media and Project  
+Organization
+
+
+--- Page 33 ---
+16  Grammar of the Edit
+post-production workflow to stay on top of his or her project’s materials. Solid organ­
+ization is key – especially if more than one person has to share time working on the 
+video piece.
+Whenever possible, original source media files need to have a complete set of 
+copies on another drive as back-up. Keep your functional set of source files in the 
+same folder on the same drive throughout the edit. Give your project a name that 
+will be short and clear to all who need to access it. It can be helpful to pre-create 
+bins/folders inside your project for some of the most common assets: footage, 
+sequence versions, music, SFX, titles, imported graphics, etc. Using a date as 
+part of a name (for a bin or sequence) can help you to figure out what is old and 
+what is most recent. Many editing software Apps have the ability to color code 
+files, sort and sift bin contents, or make duplicates of pointer or source files with 
+different names.
+Exception
+No exceptions. Even the most simplistic or quick project should follow your same 
+good habits of organization. Maintain a clear and consistent naming convention 
+and keep everything where it belongs. You will know what you have for assets 
+and where to find them – and lower your stress levels and reduce the risks of 
+headaches.
+Reason
+All video-editing applications have keyboard shortcuts available and professional-
+level software has many that can even be customized per user. Moving the 
+mouse and clicking buttons and menus in the interface is a good way to first fig­
+ure out how an application functions, but it is time consuming and not entirely 
+elegant. Learning and using the available keyboard shortcuts that execute com­
+mands in the application will save time. Speed and efficiency are highly valued in 
+post-production (Figure 1.4).
+Solution
+When you are first starting out, take note of the equivalent keyboard command each 
+time you mouse-open a menu to select a function. Try new keyboard shortcuts every 
+time you work in that software. Over time, you will remember what lives where 
+and you will use the shortcuts more and more. Keep in mind that more advanced 
+☞  PIP #2 Learn and Use Keyboard Shortcuts
+
+
+--- Page 34 ---
+Chapter One – Principles in Practice
+Chapter One  |  Video Editing  17
+commands will also require use of modifier keys in combination with traditional keys. 
+Modifier keys are keys such as command, option, shift, and control. Most applica­
+tions will have an all-encompassing list of keyboard commands in their Help menu. 
+Some even come with a “cheat-sheet” PDF or printout that shows the icon for the 
+command on each programmed key cap.
+As several of the major video-editing applications can live on either a Windows or 
+a Macintosh operating system, it would also be wise to become familiar with some 
+basic operating system keyboard shortcuts as well.
+Exception
+Certain functions in each video-editing application cannot be mapped to keyboard 
+keystrokes, so they can only be selected by using the mouse cursor to click within 
+the interface. Also, depending on your software, the layout of the interface buttons 
+for simple and frequently used commands may make it easier sometimes to just 
+click the mouse. The “function” keys on certain small keyboard laptops can be a bit 
+snarky at times as well and may have to be “freed” from operating system com­
+mand mapping. Also be aware that some Apps embed certain commands on the 
+numeric keypad of full-size keyboards and, sometimes, such key equivalents are not 
+present on laptop keyboards.
+Reason
+You can potentially have many different types of video and audio sources that will 
+need to find a home in your sequence. If you organize your video and audio tracks 
+in the timeline so that they contain particular assets, you always know where to 
+FIGURE 1.4  Using keyboard shortcuts within the editing application will greatly increase an editor’s efficiency. 
+Memorizing and using the most common operating system keyboard commands is also advisable.
+☞  PIP #3 Organize Your Timeline Tracks and 
+Maintain Consistency Across Projects
+
+
+[IMAGE_MARKER: images/fig_006_p034_e9b94ce7.jpeg]
+
+
+--- Page 35 ---
+18  Grammar of the Edit
+place things. Simplicity and clarity lead to efficiency and speed during the editing 
+process.
+Solution
+Create an order to the track content. Perhaps V1 and V2 are reserved for production 
+video (source and B-roll), V3 is for keyed imported graphics, and V4 is for keyed titles. 
+On the audio side, you may place sync audio production tracks on A1 and A2, voice-
+over narration on A3 and A4, ambient clips (NATS) on A5 and A6, music tracks on A7 
+through A10, SFX on A11 and A12, etc. We are allocating at least two audio tracks 
+per media type because several editing applications split the left and right channel 
+audio data of a clip.
+The order of video tracks does matter for image processing with special effects and 
+keyed titles, etc. needing to be placed on upper tracks, but audio clips/tracks can live 
+wherever you wish. The point is that you should figure out an orderly arrangement for 
+media types that fit your workflow and your style. If you maintain this track organi­
+zation across sequences and across editing jobs, then you will work more efficiently. 
+Capability and speed are valuable skills for an editor to possess.
+Exception
+Even the most basic of video sequences will still default to production footage 
+living on V1 and sync audio living on A1 and A2. That is an aspect of track media 
+organization. Also be aware that certain post-production facilities use prescribed 
+track orders of their own to maintain consistency across their edit suites and 
+edited programming. It is always best to check with the producers or engineers 
+to see how they want things set up when you are doing work in someone else’s 
+“house” (Figure 1.5).
+FIGURE 1.5  Some software allows for track selection button renaming. This may help with sequence track 
+organization across projects.
+
+
+[IMAGE_MARKER: images/fig_007_p035_93217d07.jpeg]
+
+
+--- Page 36 ---
+Chapter One – Principles in Practice
+Chapter One  |  Video Editing  19
+Reason
+No matter what kind of motion media project you are editing, this guideline applies. 
+Keep your sequence longer in the first pass or two after the full construction of the 
+assembly edit. Without knowing overall pacing or timing issues or scene-ordering 
+issues, it will be hard to make final decisions about shot, scene, and sequence length. 
+You will be better able to judge what can be removed after the entire assembly edit 
+has been viewed a few times. If usable material is already missing from the rough 
+cut, then you may be inadvertently ignoring a better creative opportunity.
+Solution
+From the outset, you should include everything from picture and sound tracks that 
+you feel will help to properly show/tell the story. At that early stage of editing, you 
+really do not know what will be useful or superfluous, so keep it all in. After a pass 
+or two at the entire piece, you will get a much better feel for what works and what 
+does not, what should stay and what should really go.
+Often, you have much more material than the final running time of the program will 
+allow (15-second commercial, eight-minute educational video, 30-minute situation 
+comedy show, two-hour feature film, etc.). Some things that were initially included 
+in your first versions of the edit will stand out as unnecessary. Other times, you will 
+have to make hard choices that call for removing very good segments just to make 
+the final running time cut-off. Regardless, you should always start with the most 
+material and then pare it down – that is what editing is all about.
+Exception
+Some news packages have extremely short airtime and you will not be able to pad 
+out the first cuts and then tweak. You will most likely have very little time to finesse 
+and you will simply have just enough time to cut something together to get it to air 
+in the right time slot.
+Motion media pieces made for the web or streaming (YouTube, Hulu, vlogs, even 
+Netflix and Amazon Prime originals) are not specifically limited to time slot durations 
+(unlike shows that air on traditional commercial broadcast television). These projects 
+can add more material if the quality of the show can bear it out – although many do 
+keep to the traditional time-slot durations because they are future-proofing their sale 
+and playback by traditional television broadcasting networks.
+☞  PIP #4 Keep Your Rough Cut Long
+
+
+--- Page 37 ---
+20  Grammar of the Edit
+Reason
+You will not know how the shot transition works if you do not watch it play back after 
+you perform the edit. Without reviewing the edits in your sequence, with real-time 
+playback and no scrubbing, you will not be able to appropriately judge any matching 
+action, dialogue continuity, shot timing, overall scene pacing, etc.
+Solution
+After an edit or a series of edits in the assembly stage, you should move your playhead 
+earlier in the timeline and watch across the shots and the cuts that you have just laid in. 
+Watching every single edit may take up some time during this phase, but you need to 
+gauge your progress frequently. During the rough and fine cut stages, you should review 
+each trim and tweak as it is being worked on to know if you are getting the needed tim­
+ing. After you complete an entire scene, it would be wise to sit back, watch it through 
+from beginning to end, and note any moments that seem to require more attention.
+Exception
+Even projects that have a very fast turnaround time will require the editing and 
+reviewing process. Do the best you can within the time limitations.
+Reason
+A project worked on for many hours, days, or sometimes months can become stale to 
+you over time. The fresh eyes of other individuals may help you to see weaknesses 
+that you could no longer objectively notice. Parts that you have grown fond of may 
+not actually be suitable to the overall story. It may also be that you are having some 
+difficulties with a certain scene’s assembly or you are hitting a wall trying to find 
+ways to bridge two disparate segments of the project.
+Solution
+It is strongly advisable for an editor to show his or her work to other people to get 
+their feedback. Just because you, as an editor, think something works well does not 
+mean that it will play the same way for others. Often, showing your work to other 
+people will bring up points that need to be addressed, edits that do not quite flow 
+well, or even places that are rather successful.
+☞  PIP #5 Review Each Edit or Series of Edits as  
+You Make Them
+☞  PIP #6 Seek Feedback While Editing Your Motion Picture
+
+
+--- Page 38 ---
+Chapter One – Principles in Practice
+Chapter One  |  Video Editing  21
+Listening to constructive feedback and suggestions and creating your own solution 
+to those potential problem areas is an essential skill that you will need to develop 
+as an editor. You may feel that you have done everything right, but the opinions of 
+others bear a certain weight as well – especially if they are paying you.
+Exception
+Unless you live alone in a cave somewhere, you should always make time to have 
+other people review your edited piece. No one should work in a feedback vacuum.
+Reason
+When you are the editor of a feature film or any long-form documentary piece, etc., 
+you become “married” to the movie. You live with it day in and day out, sometimes 
+for weeks or months at a time. You are often listening to the same sections over and 
+over and over again. You grow to anticipate the words and the pictures until they 
+no longer really stand out in your mind but are part of the editing “wallpaper.” It 
+becomes very easy to blind yourself to edits that are not working or entire sections 
+that may play better in another location within the sequence.
+Solution
+Time allowing, you would be wise to take a break from the editing process. A day 
+or two away from the well-known material will help you to forget the exact pacing, 
+the cut points, the lines of dialogue, etc. – perhaps not forget entirely, but you will 
+be watching the piece with less anticipation. This respite should give you fresh eyes 
+and ears to view and listen to your story. When you approach the same material 
+with fresh senses, you may pick up on which edits are not working and which scenes 
+within the piece may play better elsewhere.
+Exception
+Obviously, if you are involved with much shorter or more straightforward cutting 
+jobs that have a quick turnaround time, then you will not have the luxury of taking 
+a day or two away from the material to refresh your senses. You will hope that an 
+overnight break will be enough time away for you to be more critical of your own 
+work come morning.
+☞  PIP #7 Put Aside Your Edited Sequence for a 
+While and Watch It Again With Fresh Eyes
+
+
+--- Page 39 ---
+22  Grammar of the Edit
+Reason
+Moving ahead with your sequence construction is your main goal, but sometimes 
+you can take one step forward just to take two steps back. Rather than keeping one 
+version of your sequence that you constantly change around trying to get to your final 
+edit, it is preferable to copy, duplicate, or iterate your sequence so you maintain an 
+archive of your progress across time.
+Solution
+Each video-editing software application should have a way for an editor to make a copy 
+of the sequence under construction in the project. Some Apps copy while others dupli­
+cate, but your goal is to keep your current version as it is and make any new changes 
+(especially significant changes) to a new version. Some editors append things like “_v1” 
+or “_v16” to the name of the sequence to keep track of the chronology of versions. Others 
+tag the date to the end of the name, etc. This way, if you (or the client) are displeased 
+with the direction in which a particular section of the sequence is going, it is easy to 
+open an older, archived version and replace parts in the newer version as needed.
+Exception
+If your sequence has a very brief turnaround time or it is just a fun project for your­
+self, this may not be necessary, but otherwise, duplicating/copying a sequence into 
+versions can become a good habit to get into.
+Chapter One – Review
+There is a Review section like this at the end of each chapter. The major takeaways 
+from the material just completed are presented in a numeric list, roughly following the 
+chronology from the chapter’s progression of talking points. Use this quick snapshot of 
+primary content to reassure yourself that you’ve retained some of the key information 
+shared with you.
+1.	 There are basic and widely accepted guidelines of visual grammar that govern 
+the motion media editing process.
+2.	 The grammar of the edit has evolved over a century of filmmaking, but the basic 
+principles and practices covered in this book have remained largely unchanged.
+☞  PIP #8 Duplicate Your Sequence before Making  
+Major Changes

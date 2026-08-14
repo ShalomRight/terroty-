@@ -1,0 +1,14 @@
+{
+  "id": "brand-voice-extractor",
+  "title": "Brand Voice Extractor",
+  "tier": "atoms",
+  "domain": "brand",
+  "status": "active",
+  "endpoint": "https://rendr-mcp-app-dis5.vercel.app/mcp",
+  "tool_binding": "rendr_extract_brand_signals",
+  "agents": [
+    "Agent 1 (Research Agent)",
+    "Agent 2 (Brand Strategist)"
+  ],
+  "description": "Extracts voice dimensions, tone adjectives, and linguistic patterns from scraped copy."
+}

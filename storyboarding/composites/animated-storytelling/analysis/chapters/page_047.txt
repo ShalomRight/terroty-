@@ -1,0 +1,41 @@
+=== PAGE 047 ===
+
+Observe	Directional	Continuity
+
+This	final	rule	is	pretty	simple	with	directional	continuity:	Maintain	the	direction	of	any
+action	for	an	object	or	character	in	a	sequence	from	shot	to	shot.	If	a	car	is	driving	from
+the	left	side	of	a	panel	to	the	right,	you	must	continue	that	same	movement	into	your	next
+shot.	Switching	directions	of	vehicles,	characters,	or	any	object	that	is	headed	in	a
+particular	direction	is	disorienting	to	the	viewer	and	a	big	no-no	in	storyboarding.	Do	a
+second	dummy	check	here,	because	directional	continuity	errors	happen	all	of	the	time.
+
+Is	It	Really	Working?	Timing	and	Animatics
+
+The	notion	of	timing	may	seem	a	bit	abstract	at	this	point.	I	mean,	how	can	you	nail	timing
+on	a	bunch	of	static	cards?	Allow	me	to	explain	and	emphasize	that	timing	is	one	of	the
+most	important	details	you’ll	need	to	solidify	in	your	storyboarding	process.	Imagine	your
+horror	if	you	pitch	a	flawless	30-second	motion	graphics	advertisement	to	a	client	only	to
+discover	when	you	sit	down	to	animate	that	it’s	two	minutes	long!	There	is	no	amount	of
+charm	that	can	ease	you	out	of	that	pickle.	To	avoid	such	a	conundrum,	you	must	work	to
+establish	the	timing	of	your	project	during	your	storyboarding	process.
+
+First	step	in	doing	this	is	to	determine	how	long	your	whole	piece	must	run,	or	the	Total
+Running	Time	(TRT).	Now,	break	your	story	into	three	acts	and	establish	how	many
+seconds	each	act	must	be.	Finally,	time	each	scene,	using	the	dialogue	and/or	stage
+direction	as	a	realistic	guide.	You	may	find	that	you	have	some	trimming	to	do.	You	might
+even	have	to	cut	some	beats	that	you	love	very	much.	Well,	time	to	get	brutal	because	you
+must	hit	those	marks.	Once	you	feel	that	the	timing	is	worked	out,	pitch	your	storyboards
+again	to	an	audience,	this	time	with	a	stopwatch	in	hand.
+
+The	Magic	Ingredients:	Time	and	Sound
+
+Still	don’t	trust	your	timing?	It	may	be	time	to	take	a	step	into	the	realm	of	computer
+animation	by	creating	an	animatic.	An	animatic	is	a	video	version	of	your	storyboards	laid
+out	in	sequence	on	an	animation	timeline	with	a	soundtrack	aligned.	It	allows	you	to	see
+your	storyboards	come	to	life	and	get	a	true	sense	of	how	your	story	will	time	out.
+
+To	create	an	animatic,	you’ll	need	to	use	a	video-editing	program.	Many	are	affordable,
+some	even	free	if	you	look	around:	iMovie,	Windows	Moviemaker,	Adobe	Premiere,
+Adobe	After	Effects,	Final	Cut,	and	Toon	Boom	all	work	well	for	creating	an	animatic.
+Plus,	there’s	a	wealth	of	YouTube	videos	that	can	teach	you	how	to	make	animatics	with
+any	of	these	programs.

@@ -1,0 +1,28 @@
+{
+  "source_file": "/Users/shalomsutherland/Documents/Books2Skill/books/dokumen.pub_the-1-page-marketing-plan.pdf",
+  "filename": "dokumen.pub_the-1-page-marketing-plan.pdf",
+  "format": "pdf",
+  "extraction_method": "PyPDF2",
+  "extraction_mode": "text",
+  "file_size_mb": 3.54,
+  "pages": 295,
+  "chars": 364298,
+  "words": 64370,
+  "estimated_tokens": 85826,
+  "estimated_tokens_human": "~85K",
+  "output_text": "/Users/shalomsutherland/Documents/Books2Skill/analysis/full_text.txt",
+  "chapters_detected": 25,
+  "chapter_headings_sample": [
+    "Chapter 1 : Selecting Your Target Market",
+    "Chapter 2 : Crafting Your Message",
+    "Chapter 3 : Reaching Prospects with Advertising Media",
+    "Chapter 4 : Capturing Leads",
+    "Chapter 5 : Nurturing Leads",
+    "Chapter 6 : Sales Conversion",
+    "Chapter 7 : Delivering a World-Class Experience",
+    "Chapter 8 : Increasing Customer Lifetime Value",
+    "Chapter 9 : Orchestrating and Stimulating Referrals",
+    "1. you can’ t help anyone else, and even worse;"
+  ],
+  "has_toc": true
+}

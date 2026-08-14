@@ -1,0 +1,13 @@
+{
+  "id": "brand-research",
+  "title": "Brand Kickoff Research",
+  "tier": "composites",
+  "domain": "brand",
+  "status": "active",
+  "endpoint": "https://rendr-mcp-app-dis5.vercel.app/mcp",
+  "tool_binding": "rendr_search_web_exa",
+  "agents": [
+    "Agent 1 (Research Agent)"
+  ],
+  "description": "Gathers live competitor intelligence and positioning signals using Exa and Apify."
+}

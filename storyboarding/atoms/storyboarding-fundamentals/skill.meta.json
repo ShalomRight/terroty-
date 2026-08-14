@@ -1,0 +1,13 @@
+{
+  "id": "storyboarding-fundamentals",
+  "title": "Storyboarding Fundamentals (180\u00b0 Rule & Shot Grammar)",
+  "tier": "atoms",
+  "domain": "storyboarding",
+  "status": "active",
+  "endpoint": "https://rendr-mcp-app-dis5.vercel.app/mcp",
+  "tool_binding": "rendr_generate_shotlist",
+  "agents": [
+    "Agent 6 (Storyboard Artist)"
+  ],
+  "description": "Enforces the 180\u00b0 Axis of Action, shot sizing as emotional compression, and motion arrow notation."
+}

@@ -1,0 +1,15 @@
+{
+  "id": "product-photography-pipeline",
+  "title": "Product Photography Generation Pipeline",
+  "tier": "pipelines",
+  "domain": "image-generation",
+  "status": "active",
+  "endpoint": "https://rendr-mcp-app-dis5.vercel.app/mcp",
+  "tool_binding": "rendr_edit_product_image",
+  "agents": [
+    "Agent 4",
+    "Agent 5",
+    "Agent 8"
+  ],
+  "description": "Executes full loop: Product Spec -> Lighting Rig -> In-Scene Edit -> S3 Upload -> QC Verification."
+}

@@ -1,0 +1,13 @@
+{
+  "id": "vdos-design-studio",
+  "title": "VDOS v4 Visual Design Deconstruction Studio",
+  "tier": "composites",
+  "domain": "visual-design",
+  "status": "active",
+  "endpoint": "https://rendr-mcp-app-dis5.vercel.app/mcp",
+  "tool_binding": "rendr_edit_product_image",
+  "agents": [
+    "Agent 4 (Creative Director)"
+  ],
+  "description": "Deconstructs flyers and graphics into 6-engine layer stacks, typography extraction, and surgical edits."
+}

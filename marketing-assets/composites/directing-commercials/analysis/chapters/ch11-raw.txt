@@ -1,0 +1,854 @@
+=== CH11: Expanded Post Production (Pages 251-270) ===
+
+236
+
+Chapter 11 ◆ Expanded Post Production
+
+The original, developed negative is loaded into a film scanner, called
+a rank or datacine. It is much like a projector, except that it projects
+the negative image onto a chip, similar to those in high-end video
+cameras. The ranks can vary greatly in resolution and capabilities.
+Common rank names are Spirit, URSA, and Quadra Vision.
+
+The color correction software and hardware attached to a rank is as
+important as the rank itself. You may hear names like DaVinci or
+Pogle, as  well  as  a  variety  of plug-ins, such  as  Power  Windows.
+These  systems  are  complete, which  means  that, for  example, a
+DaVinci has both proprietary software and hardware.
+
+The telecine systems are highly advanced digital machines that are
+kept  in  climatized, dust-protected  rooms  and  are  calibrated  on  a
+regular basis. Each system has different strengths and weaknesses,
+but they are all high-tech toys.
+
+The most important factor in color correction, however, is the col-
+orist. He is the operator who adjusts the track ball controls like a
+virtuoso. If you have a good colorist, then things will go fast and
+easily. He will not only save you time, but will also offer you great
+looks and interesting ideas. In fact, some of the colorists are minor
+celebrities in the industry because they have such a great influence
+on the final spot.
+
+That is because the film transfer defines the look of the commercial.
+You  are  working  from  the  highest-quality  material—the  original
+negative—and  you  are  setting  the  colors, contrasts, hues, and 
+saturation. Once you have the footage on digital videotape, you are
+limited when it comes to adjusting all these values.
+
+Who Needs an Adjustment?
+The possible adjustments are vast. There is primary color correction
+and secondary color correction. There are curves, gradients, crushed
+blacks, and blown-out highlights. Experience is the best way to learn
+about all these possibilities—by sitting in as many telecine sessions
+as you can and asking questions. The colorists are highly specialized
+professionals  who  will  gladly  answer  anything  you  throw  at  them.
+You are well advised to listen to what they have to say.
+
+
+
+Telecine
+
+237
+
+See What’s Possible
+
+Whenever there is some leisure time in a telecine session (which isn’t
+very often), I ask the colorist to experiment a bit with the extreme limits
+just to see what’s possible. We once managed to bring out a face that
+was five stops underexposed. In other words, on normal settings there
+was nothing but black. With the system all the way cranked up, though,
+we could recognize the actor even if the quality was extremely grainy.
+As a possible “look,” it certainly was interesting.
+
+The SPIRIT rank is known for being able to zoom in on the negative with-
+out losing much resolution. While transferring footage from a job shot
+on stage, we tried something else. The footage was very high-resolution
+because  we  had  lots  of  lights, ultra-prime  lenses, and  very  dense  film
+stock (low ISO). When we began to zoom in on the negative, we could
+go up to 80 percent without noticing a difference between the original
+size and the zoomed-in version. We transferred a close-up shot of a per-
+son and then zoomed in on his eye for an extreme close-up. The quality
+was impressive.
+
+For example, by drawing masks or windows over certain areas, the
+colorist  can  correct  the  entire  image  or  only  parts  of it. If the
+wheels of a car come out too dark, the colorist simply puts a circle
+mask  over  it  and  raises  the  brightness  locally. This  can  become
+complicated if things are moving, which they usually do in a com-
+mercial. However, the masks can be animated and to some degree
+even  tracked  directly  onto  the  image. Tracking  is  an  automated
+process where the computer tracks the motion of a specific pixel
+and applies it to another layer like a mask.
+
+The colorist can pull in colored gradients to make the sky bluer or
+the beach whiter. He can pick one specific color and only correct
+that. It’s beyond the scope of this text to go into all the possibilities
+of transferring your footage to high-end videotape. And in fact, it’s
+not the director’s job to be the specialist.
+
+You, the director, must tell the colorist what you want in layman’s
+terms.
+
+
+
+238
+
+Chapter 11 ◆ Expanded Post Production
+
+Can you make it darker?
+
+I would like it a bit warmer.
+
+How about a bluish feel?
+
+I think the contrast can be increased.
+
+I like it when the highlights blow out.
+
+Can we make the edges darker?
+
+I’d like to have this area be the lightest area in the frame.
+
+Or, even  better, show  him  color  references. Because, despite  the
+technical aspects of telecine, deciding on the look is ultimately an
+emotional, gut  decision. You  are  creating  a  painting, a  piece  of
+art—and that’s how you should look at it.
+
+While  the  operator  has  to  ensure  that  the  images  are  within  the
+technically  possible  limits  for  broadcast, and  that  all  the  shots
+match, you  should  concentrate  on  the  creative  visual  experience
+you want your audience to have.
+
+◆ Does it serve your story? 
+
+◆ Does it set the right mood? 
+
+◆ Does the eye go where you want it to in the frame ?
+
+Telecine is an incredibly powerful tool to determine, stylize, push,
+create, and shape your vision. Never again will you see the images
+you’ve shot in such perfect and pristine quality. Enjoy it, because
+from that point on, your commercial will be shown on television
+sets nationwide, where you have no control over the settings.
+
+Also, one thing to keep in mind is that moment when you see the
+footage for the first time. I try to let it impress me as “cleanly” as
+possible. I try to forget all the work that had led up to it and put
+myself in the position of the audience. This very first moment I
+need to remember for the rest of the process. My initial reaction to
+a  shot  or  a  performance  will  be  valuable  later  when  I’ve  seen
+everything a couple of dozen times. By that time, I may have lost
+objective judgment and need to think back to that moment when
+I first saw the shot.
+
+
+
+Telecine
+
+239
+
+H e l l o ,   O p e r a t o r ?
+
+I’ve walked into telecine sessions and known as soon as the colorist had
+put up the image and adjusted a few things that we would be fine. In
+fact, more  than  once  I've  been  blown  away  by  the  images  I’ve  shot
+myself, because  the  colorist  had  made  them  incredibly  beautiful  and
+taken them to the next level.
+
+Unfortunately, the opposite can happen as well. Some colorists are too
+technical  and  not  artistic  at  all. They  look  at  curves  and  videoscopes,
+rather than the image. If you are unhappy with a colorist, do not hesitate
+to replace him. Ask for someone else. This is such an important moment
+in  the  production  of  the  commercial  that  you  should  not  accept  any
+shortcuts or compromise.
+
+Nitty-Gritty Telecine
+Here are some practical hints to enrich your experience in telecine.
+Your eyes get used to colors very quickly, and when you stare at a
+set of chromas for a long time, your visual nerves lose sensitivity to
+them. In fact, you may experience visual distortions or small opti-
+cal illusions, like traveling colors or focus shifts.
+
+Immediately  behind  the  main  monitor, there  is  usually  a  lighted
+gray wall area. It is there for you to stare at in order to reset your
+optical cells. Close your eyes and open them, looking at the gray for
+five  or  six  seconds. You  can  actually  feel  your  eyes  relax  because
+there is nothing to focus on, no contrasts to adjust, and no colors to
+read. It’s completely neutral. In fact, you should look at the monitor
+as little as possible and even leave the room occasionally to see some
+daylight, get some air, and refresh your retinas as well as your pupils.
+
+If you are working on a project with effects, specifically with green
+screen  shots, you  may  want  to  do  several  “passes” of particular
+shots—in other words, transfer them several times. One pass is for
+the look, the next one is for the green screen. In the second pass, the
+colorist will ensure that all the green screen is technically perfect
+for the later stages of compositing, although the look is off. Because
+of the time code associated with each shot, footage will later line up
+perfectly, and the compositing artist can use the green-graded ver-
+sion for his mask (more about that later).
+
+
+
+240
+
+Chapter 11 ◆ Expanded Post Production
+
+You  may  also  want  to  do  several  passes  for  specific  elements  in 
+the frame, like the product. Sometimes, it is easier to grade the entire
+frame first so the product looks perfect, then grade the image so
+the environment looks perfect, and finally, composite the two at a
+later stage.
+
+With  car  shoots, you  will  often  have  to  do  several  passes  for  the
+car’s  lights. It’s  very  difficult  to  get  the  sheet  metal  to  look  good
+without having the headlights blow out completely. So simply do
+several passes, which you can overlay later.
+
+Digital Elements
+You may have noticed that commercial filmmaking is at the forefront
+of new technologies. Most of the digital wizardry now common in
+features was tried and tested in product spots long before it ever
+ended up on the big screen.
+
+Most  commercials  today  are  digitally  post  produced, if only  for  a
+logo, a sky replacement, or a small touch-up. Somewhere, inevitably,
+the image has been adjusted. However, it is important to distinguish
+between the different stages of the spot’s digital enhancements.
+
+The  online  edit, which  I  will  explain  in  detail  later, can  include
+small enhancements, sizeable adjustments, or even huge composit-
+ing tasks. But you may be dealing with much more involved com-
+puter  graphics  (CG). Computer  graphics  provide  everything  you
+can’t shoot on actual film, including aliens, dinosaurs, explosions,
+flowing lava, flying elephants, and submerged cars. It’s limited only
+by your imagination.
+
+More and more, we rely on computer graphics to perform various
+wonders: fill  in  gaps, draw  backgrounds, create  winter  effects  in
+summer, or  change  blue  skies  into  a  snowstorm. These  elements
+must obviously be an integral part of your preproduction. You must
+direct them just as thoroughly as you do any actor on camera. You
+have to set up the shots, pick your lens, and choose your moves.
+
+Yet  the  process  of creating  these  digital  elements  takes  far  longer
+than shooting. Compared to only two shooting days, for example,
+
+
+
+Digital Elements
+
+241
+
+computer  graphics  may  take  six  weeks. The  CG  artists  will  build
+wireframe  models, animate  them, skin  them, shade  them, light
+them, put them in the scene, and sometimes even composite them
+into your footage.
+
+Even  with  mere  2D  graphics  and  not  full-scale  3D  models, the
+production may take weeks. Depending on your project, it is more
+effective  to  shoot  liveaction  footage  first  and  then  go  into  com-
+puter  graphics  production. Often, particularly  with  green  screen
+shots that include a moving camera, the CG artists will ask to be
+on  the  set. Without  impeding  your  creative  vision, they  need  to
+watch  for  technical  issues—like  tracking  marks—that  will  make
+their work easier.
+
+Computer graphics are a vast field in today’s commercial produc-
+tion. Like cameras, lenses, lights, and cranes, the computer is simply
+a tool to accomplish your vision.
+
+3D Graphics
+Three-dimensional graphics are used to create a greater sense of
+realism  over  2D. However, the  final  image  is  not  true  3D  (for
+example, IMAX 3D, in which each eye sees a different image than
+the brain and then merges into a spatial illusion). The final image
+is only a 2D image (like your television screen). The 3D refers to
+the fact that the models are built in 3D and can be animated in a
+3D world.
+
+If 3D  graphics  involve  more  dimensions, they  also  require  more
+time  and  money. Three-dimensional  models  must  be  seamlessly
+integrated into live-action footage, and therefore need to be photo-
+realistic. This  requires  perfect  lighting  and  a  model  with  flawless
+attributes, including shading, color, material, and texture.
+
+The  3D  engines  used  in  the  industry  are  Maya, Softimage, 3D
+Studio  MAX, Amorphium, Poser, Ray  Dream  Studio, Bryce,
+Blender, and Truespace. Many computer graphics houses have their
+own proprietary software. And there are various plug-ins available
+for specialties such as water, fire, or grass.
+
+
+
+242
+
+Chapter 11 ◆ Expanded Post Production
+
+Yet, as always, it is not about the software, but about the artists who
+are  using  it. Some  are  better  at  animation, while  others  excel  in
+modeling. Some are great for realistic landscapes, others for cars or
+futuristic  buildings. Usually, you  are  dealing  with  a  computer
+graphics house with in-house or freelance artists.
+
+However, there  are  certain  specializations  among  companies,
+which you should research by looking at reels and talking to them
+about your project. In fact, if it’s a big CG job, you will probably
+take bids from more than one post house, carefully considering the
+ideas and the technical solutions each one has to offer your project.
+
+In 3D graphics, even more than in live-action shooting, it is essen-
+tial  that  you  know  what  you  want  and  that  you  communicate  it
+exactly. The  3D  artists  create  a  world  from  scratch, according  to
+what you tell them, and once they’ve started their creation, it is not
+easy to change it. Use picture references, photographs, drawings, or
+whatever it takes to make clear how you want it to look and which
+elements you need.
+
+There will be a constant conflict between your creative vision and
+the feasibility of accomplishing that vision. Is a certain thing doable
+in  the  amount  of time  and  for  the  amount  of money  available?
+How  can  you  simplify  your  shot  to  save  both  time  and  money?
+Your vision, for example, involves a moving camera shot—this will
+require  the  move  to  be  re-created  in  the  computer, a  process  for
+which there are two options: motion control or tracking.
+
+Motion control systems record the camera’s moves and can execute
+them time and time again with perfection. The spatial data can be
+downloaded into 3D software, and the camera’s moves can be re-
+created exactly. (This process also works the other way—importing
+a digital move into the motion control system.)
+
+Tracking  is  the  more  common  (and  cheaper)  way  to  do  it. The
+computer uses points in space to deduce the camera’s moves. These
+points can be random spots or specifically placed marks. Tracking
+complicated  moves  is  harder. Obviously, if your  shot  moves  only
+slightly from left to right, the tracking will be easier and will require
+less time.
+
+
+
+Digital Elements
+
+243
+
+Another issue is aspect change. The more aspect change a model
+undergoes (the more sides you see of it), the more complicated the
+CG gets. For this reason, it is important to sit down with the spe-
+cialists and talk through every detail of the shot.
+
+Three-dimensional  graphics  are  tools  to  serve  your  vision  and
+nothing more. Get the most out of 3D graphics, but don’t compro-
+mise. This is particularly true with photorealistic models: It is very,
+very hard to make a CG object seem real. And only half of that real-
+ism is achieved in the model building. The other half is done in the
+integration, called compositing, which I will talk about later.
+
+Generally, CG artists will want the object to look as perfect as pos-
+sible. But if you are not happy with any element—texture, reflec-
+tivity, patina, or “feel”—you need to be adamant about what you
+want, because your requirements and standards are different from
+those of the CG artists.
+
+A n d   T h e n   T h e r e   W a s   L i f e
+
+On  a  spot  for  tea, we  once  built  an  entire  3D  world. The  camera  was 
+flying through a cherry-blossom tree, across a plain of flowers and grass
+with a creek-bed, toward an antique mill, and up into the sky. Addition-
+ally, before the move started, the world changed from a dark, depressed
+state to a colorful, uplifting mood. The tree appeared dead at first, and
+then it began to blossom.
+
+The 3D artists built a single blossom, which was animated so it opened
+up  in  a  beautiful  little  sequence. It  was  copied  250,000  times, placed
+along the branches of the tree, and then time-delayed so that the blos-
+soms  opened  at  slightly  different  moments. The  effect  was  incredibly
+wonderful. A dark, dead, black tree transformed into a pink, blooming,
+living thing. For the grass, a plug-in was used: Like a spilling paint bucket,
+the  artist  filled  the  landscape  with  the  plug-in  color. When  rendered,
+blades of grass were created all over the place, 50 million in total.
+
+2D Graphics
+Most  of the  2D  graphics  you  will  be  dealing  with  are  logos  and
+type. If your niche is graphics, you probably know more about 2D
+graphics than I do. However, in virtually every commercial, there
+
+
+
+244
+
+Chapter 11 ◆ Expanded Post Production
+
+are logos or type somewhere. The 2D work that is being done on
+the image is almost always done during the online process. Only if
+it is a heavily graphics-laden spot will there be any preproduction
+for it.
+
+In most cases, the agency will provide the post production house
+with logos and sometimes even fonts. The work is done in programs
+such as Adobe Photoshop or Adobe After Effects (for animated 2D
+graphics), or on online machines such as the Flame or the Henry.
+
+Online Edit
+The  online  edit  is  the  final  image  assembly. All  the  elements—
+live-action  footage, computer  graphics,
+logos, and  fonts—are
+brought  together  and  composited. There  are  two  major  lines  of
+online  machines, with  different  levels  of processing  power  and
+capabilities.
+
+There  is  Discreet’s  line  of Flint, Flame, and  Inferno. And  there 
+is  Quantel’s  Q  series. Finally, there  are  a  number  of specialized 
+software  solutions, including  Adobe  After  Effects, Apple’s  Shake,
+and  Eyeon’s  Digital  Fusion, all  of which  have  their  niches  and
+applications. Some are geared toward compositing, others toward
+graphics, commercials, or feature films.
+
+In  general, the  final  image  assembly  involves  loading  all  the  ele-
+ments  into  the  online  machine  and  combining  them  into  a  final
+image. In commercials, the online machine will lay back the final
+version of the spot to digital videotape. That videotape is the mas-
+ter source for all the tapes that go out to be aired by broadcasters.
+
+There are various stages between loading in the elements and lay-
+ing back the final version: removal of unwanted parts of the image
+(i.e., wire  or  rig  removal), replacement  of backgrounds  or  skies,
+compositing  of separate  elements, addition  of effects  (smoke,
+sparks, lens flares), color correction (to match elements and blend
+the image together), speed changes, animation of logos, and type.
+
+
+
+Online Edit
+
+245
+
+The live-action footage is loaded from the digital tapes made in the
+telecine  session. An  edit  decision  list  (EDL)  is  loaded  from  the
+offline  editing  system  to  re-create  the  cut  exactly, down  to  the
+frame. Then layer upon layer is added to achieve the final image.
+The  layers  are  composited  with  masks, and  this  is  where  green
+screen shooting finally comes into play. The computer easily recog-
+nizes the extremely green color and creates a mask from it. Another
+layer can now be used in its place.
+
+Sometimes, an object needs to be separated from the background
+or touched up in footage that was shot without green screen. Then
+the operator has to work on each frame and separate the object by
+hand in a process called rotoscoping. Obviously, this is more time-
+consuming than the virtually automatic use of a green screen.
+
+Again, the  operator  is  crucial. Some  operators  are  fantastic  with
+masks and compositing, while others are experts in effects creation.
+A good post production house will have several people working on
+a project if necessary.
+
+For the director, this is the final chance to enhance or adjust image
+values, gradients, dissolves, and shot sizes. If you have done your
+job well, all the elements will be great, and you need be concerned
+only  with  compositing  and  adding  new  elements, plus  small
+adjustments  here  and  there. Compositors  are  perfectionists, and
+there  won’t  be  many  decisions  to  be  made. Your  main  job  is  to
+make calls on new effects, final color, and a myriad of other details.
+
+No doubt the agency will be present, and time will be spent placing
+logos and type, as well as color correcting and touching up product
+shots. The entire online process usually takes between a few hours
+and a few days, although when there is a lot of compositing to be
+done, it can take more than a week. In the end, you’ll walk out with
+a  digital  master  of your  commercial, the  finished  image. All  you
+have to do now is add sound.
+
+
+
+246
+
+Chapter 11 ◆ Expanded Post Production
+
+CASE STUDY
+
+Online Session
+
+It’s Friday, January 6. The client has approved the edit, and we’re
+going into online. The agency, my post producer, and the editor are
+all  there. The  footage  is  already  loaded  into  the  Inferno, and  the
+computer  has  automatically  re-created  the  commercial. For  com-
+parison, the Avid output is loaded in from U-matic videotape.
+
+In the first shot, we have to paint out a branch. When I was setting
+up  the  shot  on  the  set, I  knew  that  I  could  easily  get  rid  of  the
+branch, so I concentrated on the composition rather than getting a
+“clean” sky. In fact, during online we not only delete the branch, but
+end up replacing the entire sky with a bluer, high-altitude version.
+
+During the Avid edit, we changed the timing of Paige stepping into
+a shot by just a few frames. The EDL does not reflect that, and the
+effect is re-created manually. There are a few other shots, notably
+the frog’s perspective shot looking up at the climbers, where the sky
+has to be replaced. In this case, we actually animate clouds in the
+background to give it just the slightest bit of motion.
+
+The last two frames are a bit more work because we layer logos and
+type on top of the image. The next-to-the-last shot is blurred when
+the logo comes in, so as not to take away attention from it. In the
+final shot, the shot of the car, we’ve decided to go with a still shot
+rather than the slight move we shot on the set.
+
+We’re adding a vignette here, a slight darkening of the edges, which
+acts like a visual upgrade, bringing out the colors and the contrast
+even more. The car needs just a little bit of work on the license plate
+(which we took off, but the empty screw holes look weird). The ani-
+mated Ford logo is placed, and there is some discussion about size
+and position.
+
+Finally, we decide to go into a tape-to-tape session in a telecine bay
+to adjust the colors. Remember that we didn’t do select takes on
+this one because of the tight time schedule. So rather than going
+back to the negative, we will correct the digital footage from the
+online bay.
+
+
+
+CASE STUDY  continued
+
+Audio
+
+247
+
+In the telecine session, we work with a great colorist, who quickly
+and  without  any  of  our  input, nails  the  look. We  actually  have  a
+change in mood in this spot: While the beginning is cold and bluish,
+everything changes to a warm and sunny feel when Paige steps in.
+
+The colorist adjusts the contrasts to bring out the texture of the rock
+even more, and the spot looks fantastic.
+
+Audio
+Audio is an often-underestimated part of filmmaking. In commer-
+cials, music plays an important part because it quickly sets the tone
+and mood of a piece. The audience is taken in by the communica-
+tive power of music—an important asset in a 30-second spot.
+
+Much  like  the  picture, the  final  audio  track  is  a  combination  of
+several elements from several sources. There is the sound originally
+recorded on location, aptly named location sound. Then there is the
+music, which  may  be  composed  or  purchased. Additionally, you
+will have effects, which are either recorded separately or taken from
+sound effects libraries. Finally, you may have a voiceover, which is
+recorded in the studio.
+
+Your editor is already working with a few tracks, most notably the
+location sound and temporary music tracks, called temp tracks or
+temp music. For important effects, those which are part of the story,
+sounds may be added as well. With the advanced digital post pro-
+duction available, the quality of the offline edit sound is often very
+good. The editor will export his soundtracks and make them avail-
+able to the mixer, who may or may not use them in the final mix.
+However, he  will  certainly  use  them  as  reference  tracks  to  locate
+certain cues.
+
+
+
+248
+
+Chapter 11 ◆ Expanded Post Production
+
+Location Sound
+One of the decisions you face on the set is whether or not to record
+synchronous  sound. Some  cameras  are  too  noisy  for  recording
+sound; on the other hand, some cameras specifically made for sync
+sound may not be able to shoot at the frame rate you desire.
+
+The process of shooting sync sound is more complicated because
+another, separate tape has to be included in the process; this issue
+is negligible, however, when using a professional crew. The major
+advantage of shooting sync sound is that it provides the true sound
+of the  location. When  shooting  actors  in  a  storytelling  situation,
+real sound is a priceless asset because it becomes as much a part of
+the performance as the picture. It includes not only dialogue, but
+also the noises involved in moving and breathing, which add a layer
+of realism that’s very difficult to achieve in post production.
+
+The sound mixer and his boom operator will try to record the best
+possible sound. Often, they will ask if you have a preference for a
+particular kind of microphone. Each recording device has a differ-
+ent sound quality. Wireless mikes attach to the actor and deliver a
+very  close  sound, but  it  can  be  slightly  muffled  or  dull. Boom
+microphones are brighter and crisper, but they present the compli-
+cation  of needing  an  operator  who  must  put  them  in  exactly 
+the right place. Boom mikes come in different sensitivities (zoom 
+factors) and record more of the surroundings than wireless mikes.
+
+The sound mixer may offer to record both—a wireless mike on the
+actor  on  channel  one  and  a  boom  mike  on  channel  two. Often,
+however, you won’t have a choice because the scene you are shoot-
+ing  is  not  recordable. For  example, on  a  process  trailer  (where  a
+picture  car  sits  with  camera, lights, and  crew), there  is  too  much
+engine and wind noise for a boom mike. The only choice, if you
+have  actors  who  are  talking, is  an  interior  microphone. The  car’s
+noises have to be recorded separately.
+
+Be sure to record fill, or the ambient noise of the location—this is
+something that any good filmmaker knows! Record fill for about 20
+or  30  seconds  while  everyone  on  set  stops  and  stays  completely
+quiet. This  short  moment  can  have  huge  payoffs  in  post  when
+you’re filling in gaps.
+
+
+
+CASE STUDY
+
+Audio
+
+249
+
+Location Sound
+
+On  the  Ford  shoot, we  recorded  location  sound  because  we  had
+lines  of  dialogue  and  lots  of  natural  sounds, like  rustling  clothes 
+and clinking gear. We had both a wireless and a boom working, and
+were able to choose the cleaner track in editing. The slow-motion
+shots we couldn’t record in sync because of the different frame rate,
+but we let sound run anyway as wild track. Wild trackis everything
+you  record  that  is  not  in  sync  with  a  specific  picture. It’s  always
+advisable to grab as much extra sound as you can.
+
+Music Composing
+As I said earlier, music plays a huge part in commercials. Whether
+it’s a famous song that is being (ab)used or an original piece, noth-
+ing sets the tone and mood of a scene as quickly and unobtrusive-
+ly as music. In fact, images seem to change when you watch them
+with different music tracks. Music is so emotional that actors’ per-
+formances can be shaped by scoring them wisely.
+
+The choice of music is not something to be underestimated. When
+you are not using canned music, you will be working with one or
+more composers at a music house. Depending on the budget, the
+score will be recorded with real instruments or created from samples.
+Or sometimes it will be a mix of both. It’s rare—although fascinating
+—to get to work with a full orchestra.
+
+The huge advantage of composing the commercial’s music, rather
+than using preexisting tracks, is that the timing can be perfect. The
+beats, crescendos, climaxes, and counterpoints can be placed exactly
+in order to tell the story. It is also much easier to make “comments”
+with the music when creating it from scratch.
+
+
+
+250
+
+Chapter 11 ◆ Expanded Post Production
+
+The process of working with a composer varies greatly. Some com-
+posers hide away in dark rooms and emerge with a track they like.
+Others  value  cooperation, want  to  hear  your  references  (temp
+tracks), and  try  to  fulfill  your  vision  as  well  as  their  own. Both
+approaches can work.
+
+Because  of my  own  musical  background, I  tend  to  talk  in  detail
+with  the  composer. I  bring  in  references, and  sometimes  I  even
+create a visual representation of my take on the music. Be aware
+that  there  are  styles  of music  that  are  too  commercial. Also  be
+aware that some composers have been doing commercial work for
+so long, they can hardly come up with anything noncommercial.
+
+CASE STUDY
+
+Music
+
+For  the  Ford  project, we  don’t  need  any  composed  music  as  the
+track only kicks in at the very end when the logos and the voiceover
+start  happening. The  agency  has  picked  a  track  they  like—a  very
+game-show type, upbeat track that is pretty funny.
+
+Sound Design
+A commercial’s sound design is a kind of music. Instead of instru-
+ments, however, it  consists  of sounds, like  those  made  by  cars,
+birds, creaking  doors, or  footsteps  in  the  sand. These  effects
+enhance the realism and the substance of the commercial, and they
+complement the story told by the images. Try listening to a com-
+mercial without looking at it. Can you follow the story? Can you
+hear what’s going on? 
+
+From  the  recorded  sound  on  the  set, you  probably  have  many
+sounds available in the edit. Also, you may add an occasional effect
+
+
+
+Audio
+
+251
+
+from a sound archive. And, to make something sound like it never
+would  in  reality, you  might  want  to  create  a  completely  new  or 
+different sample.
+
+The sound design process begins with a list of sounds, compiled by
+you or your editor, which is sent to a post house. Their archives will
+yield  numerous  existing  effects, ready  to  be  cut  in. Sometimes,
+there is time to create a separate sound design before going into the
+mix. In most cases, however, the sound design editing and the mix
+happen together over the course of a day.
+
+Your focus should be on effects that tell the story or help to com-
+municate  your  vision. Background  tracks  provide  a  base  layer,
+while certain beats may need enhancement by specific sounds, like
+the slamming of a door or a swoosh of air.
+
+Make sure that you have all the pieces of sound you need before
+going  into  the  mix, particularly  if you  want  to  record  something
+that’s not in the archives. You absolutely cannot send someone out
+during the mix to get a recording done. You must have specifically
+engineered sounds prepared in advance.
+
+CASE STUDY
+
+Sound Design
+
+In our sound design, we’re trying to create the atmosphere of high
+altitude in the beginning. Howling wind and a screaming eagle in
+the  far  distance  create  that  setting  perfectly. We  also  add  some
+creaking noises for the platform, as well as the occasional clothes
+rustle to make the cut feel more realistic in its texture. Later, when
+music and voiceover begin, there is not really any room for addi-
+tional effects.
+
+
+
+252
+
+Chapter 11 ◆ Expanded Post Production
+
+Dialogue and Voiceover Recording and Re-Recording
+Dialogue recorded on the set is not always usable because of back-
+ground noise, like airplanes or generators. In that case, the actors
+are  brought  into  a  studio  to  re-record  their  lines. This  process  is
+called ADR (additional dialogue recording). The actors, while try-
+ing  to  stay  in  sync, attempt  to  hit  exactly  the  tone  and  mood  of
+their original performance.
+
+Additionally, you will often have to record a voiceover for the prod-
+uct  shot, or  even  for  conceptual  text. The  voiceover  talent  is  cast
+and approved by the client. In fact, it’s not uncommon for compa-
+nies to use the same voiceover talent for several years, in an attempt
+to create a “voice” for a product or a brand.
+
+In most cases, the agency will be in charge of booking, selecting,
+and even working with the voiceover talent.
+
+Audio Mix
+Much like the online edit for the picture, the audio mix is where all
+the  elements  are  brought  together  and  molded  into  a  complete
+piece. The  music, the  effects, the  dialogue, and  the  voiceover  are
+laid  out  on  separate  tracks, and  their  values  and  balances  are
+adjusted.
+
+As I said, in most cases, the sound effects editing is accomplished
+while doing the mix. This is possible due to the relative brevity of
+commercials—in features it would be unthinkable.
+
+The audio mixer will adjust volume and equalization, add filters,
+and  fade  tracks  in  and  out. His  job  is  also  to  make  sure  that  the
+track stays within legal broadcast limitations and is audible on all
+speakers, whether of high or low quality. You may listen to state-of-
+the-art  speaker  systems  during  most  of the  mix, but  you  should
+also check the soundtrack on $10 computer speakers. On inexpen-
+sive  equipment, the  lower  frequencies  will  drop  away, and  the 
+volume will sound much different. Unfortunately, you have to aim
+for  the  lowest  common  denominator—at  least  a  medium-grade
+consumer speaker.
+
+
+
+Putting It All Together
+
+253
+
+CASE STUDY  
+
+Sound Mix
+
+In  our  mix  for  Ford, everything  falls  into  place  nicely. It’s  Friday
+afternoon, and online and telecine were completed this morning. By
+tonight we have to be finished, because the spot will air on Sunday.
+Our mixer does a great job, and there are not really many remarks
+or comments from the agency or me.
+
+We watch the commercial on the big screen in the studio and over
+the nice speakers. We take it in. This is probably the last time we will
+see and hear the spot at this quality. In fact, right after this, we will
+watch  it  on  a  consumer-grade TV  set  with  tiny  speakers  to  make
+sure that everything is audible there as well. It’s a very good idea
+to check your audio on $10 speakers before it goes out. As a film-
+maker, you are the victim of people’s TV sets. Your project is sub-
+jected to literally millions of different audio and video setups.
+
+Anyway, the spot is mixed down (the voiceover had been recorded
+while we were onlining in the morning), and we’re done. The mas-
+ter tape is being recorded, and copies will be made and sent out.
+
+A  fun  project  has  been  finished  in  an  incredibly  short  amount  of
+time. It was a real stretch, but we did it.
+
+Make sure that everything important on the sound track is “in the
+clear” and  not  obscured  by  other  sounds. It’s  better  to  cut  some
+effects in the interest of clarity. Sound mixing is often intuitive, and
+if you feel there is a gap, or if you are confused at certain points,
+you need to fix those problems.
+
+Putting It All Together
+Eventually, you  will  reach  the  point  where  nothing  needs  to  be
+added or subtracted. The mix is done. The balances and volumes
+are right. It feels rich and complete. All that remains is the layback,
+
+
+
+254
+
+Chapter 11 ◆ Expanded Post Production
+
+the final technical step in the production of your commercial. The
+sound is added to the final picture, and your spot is finished.
+
+Now it’s really time to breathe and give yourself a pat on the back.
+The spot is done, and hopefully you’ll get to see it on the air soon.
+
+Remember  to  stay  in  touch  with  the  agency  on  a  private  basis, if
+you were able to strike up that kind of a relationship with them. It’s
+a  business  run  on  personal  contacts, and  if everything  went  well
+during your project, you should harvest those contacts.
+
+
+
+Chapter 12
+
+The Next Step
+
+It  is  actually  very  hard  to  make  a  long  career  out  of commercial
+directing. While it may take you a while to get to a place where you
+feel like an established director, you may only spend a few years at
+that peak. It is rare that directors continuously work on the same
+level for more than 10 years.
+
+The ones who have managed to do so were able to reinvent them-
+selves  and  change  their  style  along  with  the  times. Some  people
+have that capacity, others don’t. The vast majority of commercial
+directors have a peak period of two or three years after which work
+begins to slowly fade out.
+
+Make no mistake, in those two or three years, you stand to make as
+much money as regular folks make in 20 years. If you are among
+the A-list talent, you can rake in a couple of million in those two
+years, and that ain’t bad.
+
+But you have to bake bread when the oven is hot. Or better—when
+you  are  hot. Remember  that  you  are  a  product, a  commodity, a
+brand. Once you reach a certain level, your value is obviously higher,
+and you should rightfully gain as much as possible from that.
+
+I  want  to  touch  on  two  opportunities  that  are  obvious. For  one,
+there is international representation. Working abroad is a rewarding
+experience for a director of any level.
+
+255

@@ -1,0 +1,33 @@
+=== PAGE 114 ===
+
+[IMAGE_MARKER: page_114_img_01.jpg]
+
+Anticipate	and	Follow	Through
+
+When	working	on	your	key	poses,	don’t	forget	to	pay	homage	to	the	Patron	Saints	of
+animation:	Anticipation	and	Follow	Through.	These	“before	and	after”	movements	help
+illustrate	the	physics	of	gravity	on	weight	and	movement.	Anticipation	and	follow	through
+are	as	important	as	your	“main”	movements	and	are	responsible	for	making	your
+animation	feel	natural.	A	woman	running	to	catch	a	bus	doesn’t	simply	start	pumping	her
+arms	and	legs.	Her	body	first	leans	back	to	gather	momentum	for	the	run.	And	then	when
+she	stops	at	the	bus,	her	hair	and	dress	swing	forward	as	a	result	of	the	gathered	force	of
+motion.	Everything	that	moves	in	your	film,	whether	it	be	a	character,	shape,	logo,	or
+piece	of	text,	requires	anticipation	and	follow	though.	Without	it,	your	movement	will	feel
+robotic	and	flat,	and	your	audience	will	sense	that	the	same	is	true	of	your	story.
+
+Compose	Directional	Movement
+
+Unlike	in	the	real	world,	objects	on	a	screen	are	two-dimensional.	Even	though	it	may
+seem	as	though	they	have	depth,	the	track	of	on-screen	movement	is	always	flat.	As	a
+result,	all	animated	objects	move	along	an	invisible	directional	path	that	falls	into	four
+simple	categories:	horizontal,	vertical,	diagonal,	and	circular.	It’s	important	to	be	mindful
+of	the	directional	movement	of	all	objects	in	your	sequences	as	it	can	enhance	(or	detract
+from)	the	emotional	experience	of	your	piece.	Movement	that	is	directionally	consistent
+(all	vertical	and	horizontal,	for	instance)	will	feel	calmer	and	so	is	best	used	for	scenes
+meant	to	give	the	audience	a	sense	of	ease.	But	if	you	want	to	adjust	the	emotional
+environment	(say	a	villain	enters),	then	adding	a	movement	that	contrasts	to	the
+predominant	direction	can	clue	the	audience	into	a	big	story	moment.
+
+Two	baby	mice	walk	peacefully	in	the	forest	and	move	only	along	vertical	and	horizontal
+linear	paths—but	when	an	evil	fox	enters,	he	moves	on	a	diagonal	or	even	circular	path.	In
+a	scene	meant	to	be	intense	and	jarring	(say	the	fox	pounces	on	the	mice),	using	multiple

@@ -1,0 +1,373 @@
+=== CH10: Storyboarding Essentials ===
+
+Storyboarding Essentials
+
+[IMAGE_MARKER: Rous_9780385345590_epub_013_r1.jpg]
+
+[IMAGE_MARKER: Rous_9780385345590_epub_014_r1.jpg]
+
+Script Basics
+
+While this is not a book on screenwriting, it is important for every storyboard artist to be able to identify the elements of a script and to be able to interpret the written word.
+
+Let’s start with the basics. Every script has five fundamental elements:
+
+1. Slugline
+
+2. Action
+
+3. Character
+
+4. Dialogue
+
+5. Wryly
+
+Each one of these components provides essential information to everyone involved with the film or episode, from the director on down to the production assistant. A good storyboard artist should be able to glean information from each of these elements.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_015_r1.jpg]
+
+Spec Script Example: Storyboard artists would look for cues that would help them determine framing height, angle, and movement, as well as setting and time of day.
+
+Slugline
+
+When looking at the slugline, the reader notices three vital pieces of information:
+
+1. The relative location of the camera (interior or exterior)
+
+2. The physical location of the scene itself
+
+3. The relative time of day
+
+The slugline is expressed in this simple fashion—and always in all CAPS:
+
+EXT. CITY HALL—DAY
+
+What can a storyboard artist glean from this simple line of text? We know from this master scene heading that the scene is to be shot outside, in front of city hall, during the day. That’s a lot of information provided with less than a half-dozen words.
+
+Tip
+
+It is interesting to note that script formats follow very rigid conventions, from the typeface (12-point Courier) to indention and spacing between elements. There is a reason for this: when properly executed, one page of script equals one minute of film.
+
+Action
+
+The action, written in the present tense with quick beats, gives the artist a bit more information:
+
+Jack pulls his head from under the hood. He wipes grimy hands on his coveralls.
+
+That provides a lot more information, but it still gives the storyboard artist a great deal of leeway.
+
+Character, Wryly, and Dialogue
+
+Finally, we have character, wryly, and dialogue, expressed in this fashion:
+
+               PORTLY
+(Leaning in, whispering)
+Just take it easy, lad. Think of it as a leisurely drive through the countryside.
+
+Here, you learn who is speaking, how he is to deliver the line, and what he is saying. While the dialogue is not essential for the storyboard artist (this isn’t a comic book script requiring word balloons, after all), the dialogue might just provide a clue for the artist with regard to body language and posture. With the parenthetical directions provided by the wryly, you can tell that Portly is trying to intimidate Jack.
+
+You can find storyboard examples from this screenplay excerpt on this page.
+
+Terms
+
+Action: Also description. This is a brief narrative of what can be “seen” or represented on screen.
+
+Character: This subheading denotes who is speaking.
+
+Dialogue: This indicates what is being said.
+
+Slugline: Also master scene heading. This tells us where the scene is shot and indicates the time of day.
+
+Wryly: Also parenthetical. This suggests a direction for the actor.
+
+Script Breakdowns
+
+The storyboard artist can take full advantage of the screenplay or script by breaking it down. In his outstanding course Production Assistant Training Seminar (PATS), taught throughout the United States to those interested in breaking into the film business, Ken Chaplin (see this page) provides an excellent introduction for breaking down the script. With his permission, we’ve adapted this simple-yet-effective technique for the storyboard artist.
+
+The assistant directors (ADs) or department heads will take their copy of the script and go over it with a fine-tooth comb, making clear and obvious notations on things they find essential. Here are some things to look for in every script:
+
+• Interior (INT) or exterior (EXT)
+
+• DAY or NIGHT
+
+• Cast
+
+• Extras
+
+• Transportation
+
+• Props
+
+• Set dressing (S/D)
+
+• Special effects (SFX or FX)
+
+• Animal wrangler (A/W)
+
+• Makeup, hair, and wardrobe (MU/H/W)
+
+[IMAGE_MARKER: Rous_9780385345590_epub_016_r1.jpg]
+
+This is an example of how an assistant director sees a script. Assistant directors are responsible for thinking of everything the director needs in order to pull off the shot.
+
+The AD may also wish to define the point of the scene (POS), in order to abstractly define mood and setting. The POS is often written on call sheets as a reminder of which scene is being shot; however, most storyboard artists rarely, if ever, see call sheets.
+
+The storyboard artist should build on this technique in order to discover cues and clues as to body language and expression, appropriate framing, angle, and movement.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_017_r1.jpg]
+
+This is an example of how a storyboard artist sees a script. The illustrator is concerned with conveying the POS through well-composed drawings that help the crew understand framing, angle, and movement. Other notes, such as thoughts on wardrobe, help the illustrator set the mood and tone for the crew.
+
+Spec Scripts Versus Shooting Scripts
+
+This chapter features an excerpt from The Great Savannah Race, presented as a spec script (or speculative screenplay), which is an unsolicited, noncommissioned screenplay written by a screenwriter for submission or consideration to producers and film studios. Since filmmaking is a group effort, the writer intentionally leaves a great deal open to interpretation.
+
+The shooting script comes into play much later in the process, after the screenplay has been broken down. By this stage, the director, cinematographer, and AD have made their decisions on various shots, and these decisions help determine the equipment and manpower needed for each and every shot within a scene, from the number of background performers to the type of lens (telephoto, wide angle, and so on) required for the shot.
+
+It is important to note that projects do not rely solely on a shooting script. Film crews rely much more on breakdown sheets, prep and shooting schedules, call sheets, and one-liners generated by the AD and production office. By the time all is said and done, a thick binder (see below, for example) has been generated.
+
+Still, it is important to note the difference between a spec script and a shooting script.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_018_r1.jpg]
+
+The jam-packed production binder of Jody Schiesser, first assistant director for Abraham Lincoln vs. Zombies.
+
+Terms
+
+Breakdown sheet: This document lists important elements (for example, cast, extras, props, and transportation) required for shooting a particular scene.
+
+Call sheet: Created from the shooting schedule, a call sheet provides the cast and crew with the information needed for a particular day of shooting, including working conditions, contact information, scenes and script page listings, and cast and crew reporting times.
+
+One-liner: This is a condensed version of the shooting schedule listing scene headers and basic information. It serves as a reminder for most crew members.
+
+Prep schedule: This document indicates the scheduling of departmental activities (for example, transportation, hair and makeup, costume fitting, and even tutoring and rehearsal) in preparation for principle photography.
+
+Shooting schedule: This is a detailed compilation of all elements required for all scenes, broken down by department.
+
+The shooting script shown below is by no means a full shooting script, nor is it the end-all-and-be-all of shot selections for this screenplay excerpt. It merely demonstrates a formal way of breaking down the script.
+
+In all honesty, a storyboard artist doesn’t have the luxury of creating a formal shooting script—it’s not his or her job. And the shooting script is not likely to be provided to the artist either. A well-marked spec script (as seen on this page) suits their purposes just fine.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_019_r1.jpg]
+
+A shooting script breaks down each scene shot by shot, but it leaves the ultimate compositional and framing decisions to the director and his or her team.
+
+“And Now, a Word from Our Sponsor”
+
+A television commercial script is strikingly similar to a shooting script. It is broken down into two columns: one for video, which is always on the left and always in all CAPS; one for audio, which is always on the right and typed in sentence case.
+
+Unlike film and television, which use a relative means of time keeping where one page of a screen- or teleplay equals roughly one minute of screen time, the commercial script is very restricted to time. Every word—every moment—counts. A 30-second spot (which is really about 281⁄2 seconds long to allow for fade in/fade out) may be limited to 75 spoken words (assuming a speaking rate of 150 words per minute).
+
+[IMAGE_MARKER: Rous_9780385345590_epub_020_r1.jpg]
+
+A storyboard excerpt for a 30-second spot for the Yesteryear, a fictitious hybrid roadster. This illustration was created especially for Storyboarding Essentials.
+
+Also unlike film and television, every shot is plotted out in the script itself, leaving little room for broad interpretation.
+
+Once the script is drafted, the storyboards are assembled in a single layout that includes all frames with appropriate dialogue. This allows the advertising agency the ability to present the commercial to the client in a fast, efficient, and cost-effective manner. Many advertising agencies go one step further: they create inexpensive animatics or digimatics using simple programs, such as Adobe Flash or Microsoft PowerPoint.
+
+Terms
+
+Animatics: Also story reels. Storyboards are cut together and displayed in sequence, and sometimes they are animated with simple camera movements (such as zooms and pans) and basic voice-overs. Animatics are used to give some sense of how a scene will play out with motion and timing.
+
+Digimatics: Also photomatics. Similar to animatics, photomatics rely on (stock) photography to tell the story. Digimatics are most often used by manufacturers who wish to see their existing products in action or by corporations who are seeking cost-effective means for issuing corporate communications. For more information, turn ahead to “Photomatics and Digimatics” on this page.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_021_r1.jpg]
+
+A traditional layout for a 30-second spot, featuring the fictitious Yesteryear hybrid roadster. Here, word and image are combined into a single narrative used to sell the concept.
+
+A Difference of Opinion
+
+The Great Savannah Race
+
+In this installment of “A Difference of Opinion,” Joshua Reynolds, an up-and-coming sequential artist, and Katrina Kissell, an up-and-coming illustrator, give their take on the excerpt from The Great Savannah Race from this page. The whole process took each artist about two days from script breakdown through approval to finished boards.
+
+Joshua Reynolds’s Version
+
+[IMAGE_MARKER: Rous_9780385345590_epub_022_r1.jpg]
+
+In his establishing shot, the artist, Joshua Reynolds, sets up a Down Shot to introduce the location and the general action of prepping for a race.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_023_r1.jpg]
+
+Reynolds sets up some initial mystery as we see only the legs of a woman step out of a car and walk as the camera pans to follow her action.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_024_r1.jpg]
+
+Again, the artist keeps a sense of mystery as he frames only the lower half of a character whose face is obscured underneath a car.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_025_r1.jpg]
+
+Over the next two shots, Reynolds reveals the faces of the characters and establishes that they know each other.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_026_r1.jpg]
+
+Framing up a simple Over-the-Shoulder Shot, the artist is able to introduce a new character to the scene. This allows the audience to clearly see that this man is approaching our two previously introduced characters.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_027_r1.jpg]
+
+Reynolds then uses a Medium Close-Up Shot to show us the woman’s reaction to this interruption.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_028_r1.jpg]
+
+Over the next four shots, Reynolds pulls the camera closer and closer to the action. This helps to draw the audience into this uncomfortable exchange.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_029_r1.jpg]
+
+Reynolds pulls the camera back out to reestablish the general location and the three characters.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_030_r1.jpg]
+
+With a Medium Close-Up, the artist shows the audience that the main racer is focused on the menace the man poses.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_031_r1.jpg]
+
+This focus helps to add the sense of surprise as the artist cuts to an Over-the-Shoulder to see that the woman is heading back to her own car.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_032_r1.jpg]
+
+Next, Reynolds uses a series of tighter shots: a Medium Shot to show a quick kiss for luck …
+
+[IMAGE_MARKER: Rous_9780385345590_epub_033_r1.jpg]
+
+… another Over-the-Shoulder to show the woman stepping into her car …
+
+[IMAGE_MARKER: Rous_9780385345590_epub_034_r1.jpg]
+
+… and, last, a Close Shot of her hand putting the vehicle into gear.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_035_r1.jpg]
+
+Employing a Full Shot of the car driving away helps to set up the sense of a Point-of-View Shot …
+
+[IMAGE_MARKER: Rous_9780385345590_epub_036_r1.jpg]
+
+… which is confirmed with the last shot of the scene as Reynolds frames the racer looking off screen in a Knee Shot. This second shot helps to motivate the Point-of-View from the previous shot.
+
+Katrina Kissell’s Version
+
+[IMAGE_MARKER: Rous_9780385345590_epub_037_r1.jpg]
+
+In her establishing shot, Katrina Kissell frames a tighter Down Shot than Reynolds did. The shot still establishes the location and the action of the pre-race.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_038_r1.jpg]
+
+Choosing clarity over suspense, Kissell sets up a simple Over-the-Shoulder Shot to introduce both of the main characters in one shot.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_039_r1.jpg]
+
+With a slight Push-In Shot, the previous shot is reframed to focus solely on the reaction to the female’s presence.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_040_r1.jpg]
+
+A Medium Close-Up of the heroine.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_041_r1.jpg]
+
+Kissell then cuts to an Over-the-Shoulder Shot to frame the two together.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_042_r1.jpg]
+
+Kissell then pulls out to frame the entrance of another character.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_043_r1.jpg]
+
+[IMAGE_MARKER: Rous_9780385345590_epub_044_r1.jpg]
+
+The artist then sets up another clear shot, establishing all of the scene elements again with a particular focus on the exchange with the older man.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_045_r1.jpg]
+
+Over the next three shots, Kissell moves the camera closer and closer during this unpleasant exchange. The pacing and framing are noticeably different from Reynold’s storyboards.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_046_r1.jpg]
+
+This final Extreme Close-Up emphasizes the point of the scene and heightens the drama of the scene.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_047_r1.jpg]
+
+Kissell then cuts back to show and set up the man’s exit, and this allows the action of his exit to take place in front of a static camera. She also frames the shot so that the audience can see the two main characters’ reactions.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_048_r1.jpg]
+
+Here, the artist frames the shot as a Close-Up to allow the audience to be drawn to the hero’s worried expression.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_049_r1.jpg]
+
+[IMAGE_MARKER: Rous_9780385345590_epub_050_r1.jpg]
+
+These Medium Shots set up the female character’s departure.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_051_r1.jpg]
+
+Kissell uses a series of slightly wider shots to frame the actions of the female lead’s departure, the kiss for luck, and her subsequent exit from the scene.
+
+Note how the artist is changing the framing of the shots to give each screen focus to both characters, allowing them to connect with the audience.
+
+Interview: Ken Chaplin, DGA/DGC
+
+[IMAGE_MARKER: Rous_9780385345590_epub_052_r1.jpg]
+
+Ken Chaplin at a September 2011 Production Assistant Training Seminar (PATS).
+
+Ken Chaplin grew up on a farm far removed from the Hollywood film industry. On a whim, he boarded a plane for Australia in 1997 to work as a production assistant (PA) on one of the most talked about films of the decade: writer and director Terrence Malick’s 1998 World War II epic The Thin Red Line. With his ability to pack up and go, a phone call sent him on the road to Kansas City, Missouri, for the filming of director Ang Lee’s (once a PA himself) Civil War drama Ride with the Devil.
+
+Within seven years, he had gained membership into the prestigious Directors Guild of America (DGA). After honing his skills on such projects as Runaway Jury, Roswell, and Judging Amy, he went to Canada and became a member of the Directors Guild of Canada (DGC). He has worked on Canadian-made films such as the award-winning The Tommy Douglas Story, The Englishman’s Boy, and the literary classic Moby Dick.
+
+For Kenny’s complete filmography, find his profile online at the Internet Movie Database (IMDB): www.imdb.com/name/nm0152247/.
+
+In 2007, Chaplin and his DGA colleague Gary Romolo Fiorelli (the first two Pirates of the Caribbean films, Runaway Jury, Body of Lies) founded the Production Assistant Training Seminar (PATS), which provides outstanding training for those wishing to break into the business.
+
+For information on the Production Assistant Training Seminar, visit the PATS website: www.patrainingseminar.com/. Chaplin is a remarkably focused and enviably energetic professional. Confident yet approachable, he’s one of the nicest guys you’ll ever meet.
+
+David Harland Rousseau caught up with Chaplin, who was in New York City shooting 4Lies with director Doug Lodato.
+
+DHR: As an assistant director, you have a staggering array of responsibilities, from location scouting to script breakdown and scheduling. In short, you’re the guy who makes sure everything runs on time and, hopefully, under budget. How do you keep it all together?
+
+KC: I believe that an AD hasn’t any power on a film set. He or she allows the flow of the set to occur via the crew. I communicate information. If I prepare and communicate effectively, it is the crew who makes everything run on time.
+
+I rarely make any decisions; it is neither my money nor my creative position to do so. I am a manager, much like a manager at a fast food restaurant. Nothing more.
+
+DHR: In your highly successful Production Assistant Training Seminar (PATS), you emphasize “being unforgettable.” A huge part of that involves understanding and anticipating the needs of each department.
+
+KC: It also involves being partly invisible. The need for validation often gets new PAs and crew members kicked off a film set.
+
+Be aware, and truly observe; anticipate what your boss is requiring—and get there before he or she does. Move on. Don’t wait for the pat on the back. It’ll come in other ways.
+
+DHR: Of course, solid communication with your team is a must.
+
+KC: Patience and questions. Asking each crew member—even in casual conversation at the end of the night over a beer—about the hurdles faced on set each day will give you the awareness of how each department works and why they do what they do.
+
+DHR: Break it down: What makes for an unforgettable storyboard?
+
+KC: Camera angles, equipment needed (crane, lens, and so on), and area at location viewed (where do we not see?).
+
+DHR: In your role as AD, how do storyboards fit into the production of a film?
+
+KC: Storyboards are effective for action or stunt sequences, scenes with difficult camera moves, or shots involving many cast members. There isn’t a need to storyboard a couple drinking coffee at a table because the camera setup is fairly rote.
+
+Storyboards can then help other departments understand what is required in budgeting, equipment, manpower, the positioning of company trucks, the number of extras, and so on. These boards permit the director and cinematographer to communicate their needs and desires before the day begins.
+
+DHR: How often have you relied on storyboards?
+
+KC: Storyboards are theoretical, and they are often a starting point for discussion—but they can be useful tools on set.
+
+Our brains aren’t big enough to remember all the shots required for making the scene, so on larger action sequences I’ll tape the storyboards onto poster board and have those standing by for the director, director of photography (DP), and script supervisor to cross off as each piece of the scene is shot.
+
+DHR: Do storyboards need to be well rendered?
+
+KC: Why? The boards are simply an initial plan, a road map. They are rarely followed note for note. Drawings of stick figures can convey the information required.
+
+No. No one looks at storyboards after the fact, except film geeks. Storyboards are not meant for storytelling or for being pretty to look at.
+
+DHR: Even so, I imagine reproductive quality is a must.
+
+KC: Storyboards are functional. A clear drawing that allows the office PA to get a good photocopy for the crew is all that is needed.
+
+DHR: What makes storyboard artists unforgettable?
+
+KC: Understanding that their function is simply to communicate the director’s or DP’s idea of how each scene is to be shot and understanding that this will help the department head and crew budget, plan, and execute their duties on the day of shooting.
+
+DHR: A surprising number of up-and-coming filmmakers are somewhat dismissive of the storyboarding process, claiming that it takes too much time or perhaps costs too much money. What would you say to emerging directors and cinematographers who prefer to shoot “on the fly”?
+
+KC: Use storyboards for the prepping and planning of action sequences or scenes involving large crowds or a large cast. This saves time and money tenfold.

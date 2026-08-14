@@ -1,0 +1,42 @@
+=== PAGE 084 ===
+
+slang	and	malapropisms	constantly.	Rarely	when	a	man	comes	home	after	a	hard	day’s
+work	is	“Hi,	Honey,	I’m	home”	his	first	utterance.	Nor	does	his	spouse	(in	the	real	world)
+say	“Welcome	home,	Darling,	let	me	take	your	coat.”	More	likely	he	sighs	loudly	as	he
+kicks	off	his	shoes,	muttering	bitterly	about	a	late	train,	after	which	his	annoyed	spouse
+says,	“Leftover	pizza	in	the	fridge.	We	couldn’t	wait.	Oh,	and	your	mother	called	again.
+She	wants	to	visit.”
+
+One	surefire	way	to	keep	dialogue	naturalistic	is	to	indulge	in	the	fine	art	of	subtext	in
+your	dialogue—text	with	a	suggested,	subtle	meaning.	People	use	it	all	the	time,	it	can	be
+very	funny	if	used	right,	and	(more	importantly)	dialogue	with	subtext	forces	the	audience
+to	follow	your	story	more	attentively.	In	a	scene	where	one	space	alien	(Zork)	is	jealously
+competitive	with	a	neighbor,	you	don’t	want	him	to	say,	“My	X-5	space	cruiser	is	far
+larger	and	more	impressive	than	yours!”	Better	that	Zork	leans	over	the	hedges,	eyes	the
+other	alien’s	(Gaxx)	smaller	vehicle	and	grins,	“Cute	space	cruiser.”	Gaxx,	who	is	equally
+competitive,	may	reply,	“Almost	bought	the	X-5,	but	it’s	known	as	the	cruiser	divorced
+men	buy	to	over-compensate	for	size.”	Subtext	is	delicious	to	use,	it	tends	to	loosen	up
+dialogue	that	feels	too	on	the	nose,	and	it	gives	the	audience	fun	play-along	where	they
+have	to	figure	out	what’s	really	being	said.	It’s	a	more	interactive	and	clever	way	to	write.
+
+Finally,	use	dialogue	to	set	the	mood	of	your	scenes.	In	a	tense	moment,	people	tend	to
+speak	in	shorter,	clipped	sentences.	Says	the	bouncer	to	a	couple	of	thugs,	“Out.	Both	of
+you.	Now.”	In	more	lighthearted	moments,	people	tend	to	speak	in	an	almost	musical	way,
+often	going	overboard	with	details.	“We	were	out	all	night,	and	you	know	Henry,	he’s	so
+loud,	screaming,	‘It’s	my	birthday,	It’s	my	birthday,’	the	neighbors	we’re	pounding	on	the
+wall	and	he	kept	yelling	at	the	top	of	his	lungs,	none	of	us	could	stop	him,	so	I	just	gave	in
+to	the	chaos.	Mitch	laughed	so	hard	he	spit	out	his	birthday	cake!”
+
+FYI,	if	you’re	writing	internal	monologue,	these	guidelines	are	just	as	important.	The
+inside	of	your	character’s	brain	is	a	character,	too,	and	it	needs	all	the	personality-driven
+naturalistic	traits	that	all	characters	do.
+
+Narration/VoiceOver	for	Motion	Graphics
+
+While	in	character-based	animation	you	can	choose	whether	or	not	to	lock	your	sound
+script	before	animating,	in	motion	graphics,	where	a	client	often	has	a	specific	TRT	(Total
+Running	Time)	for	you	to	hit,	there	is	no	choice:	You	must	lock	script	and	lay	down	audio
+before	animation	begins.	It’s	for	that	reason	that	when	writing	a	motion	graphics	script
+your	best	friends	are	clarity	and	brevity.	Your	script	must	be	so	simple	that	there	is	no
+room	for	misinterpretation,	and	brief	enough	(given	the	time	limit)	that	there	should	exist
+no	words	except	those	absolutely	necessary	to	getting	your	point	across.

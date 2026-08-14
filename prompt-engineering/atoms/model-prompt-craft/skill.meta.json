@@ -1,0 +1,15 @@
+{
+  "slug": "model-prompt-craft",
+  "version": "1.1.0",
+  "tier": "atom",
+  "domain": "prompt-engineering",
+  "status": "active",
+  "tags": ["prompting", "model-family", "byok", "routing"],
+  "agents": ["creative-director"],
+  "requires_skills": ["model-routing"],
+  "requires_tools": [],
+  "requires_kbs": [],
+  "prompt_library": null,
+  "created": "2026-07-07",
+  "updated": "2026-08-01"
+}

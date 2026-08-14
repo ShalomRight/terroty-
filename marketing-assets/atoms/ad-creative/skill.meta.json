@@ -1,0 +1,13 @@
+{
+  "id": "ad-creative",
+  "title": "Direct Response Ad Creative Engine",
+  "tier": "atoms",
+  "domain": "marketing-assets",
+  "status": "active",
+  "endpoint": "https://rendr-mcp-app-dis5.vercel.app/mcp",
+  "tool_binding": "rendr_generate_image",
+  "agents": [
+    "Agent 4 (Creative Director)"
+  ],
+  "description": "Designs scroll-stopping static and motion ad creatives optimized for Meta, TikTok, and YouTube."
+}

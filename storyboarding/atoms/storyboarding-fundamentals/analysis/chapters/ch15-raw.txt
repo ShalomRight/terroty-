@@ -1,0 +1,467 @@
+=== CH15: Storyboarding Essentials ===
+
+Storyboarding Essentials
+
+[IMAGE_MARKER: Rous_9780385345590_epub_283_r1.jpg]
+
+[IMAGE_MARKER: Rous_9780385345590_epub_284_r1.jpg]
+
+No Reaction Without “Action!”
+
+Few audiences can stomach sitting for two hours watching people talk over coffee. At some point, one of them had better drop a spoon or get up to refill the sugar bowl. That simple movement is considered action, but it’s not worth storyboarding—unless something grand is about to happen, such as a wrecking ball crashing through the wall of the kitchen. That might merit a storyboard or two.
+
+Still, some movies are so full of smash cuts and constant movement that, by the end, the audience feels as though it has just stepped off a roller coaster. That’s not always a good feeling. The balance lies in the middle. Every movement should have meaning or purpose to advance the plot and enhance storytelling. It ultimately falls on the director to determine whether the camera remains stationary or literally follows the action. Much of this depends on how much ground is covered by the action taking place in the scene. After all, the audience would get just as weary of cut after cut when a tracking shot would suffice.
+
+In the previous chapter, you saw the characters of Jack and Dahlia as they were standing in front of city hall, waiting for the race to begin. Every shot depicted was a simple cut; basic editing worked just fine with the straightforward storyline for this particular scene.
+
+Now, imagine that Dahlia is about to deliver the news that she is with child. This life-changing news could not come at a worse time for either of our protagonists. She is conflicted and sick with worry. He needs to be focused on winning his last race. To emphasize the conflict, the director decides to capture Jack’s reaction with a Close-Up, but uses the slow forward movement of a push or zoom to emphasize the gravitas.
+
+Terms
+
+Crane: This is similar to tilt, but it affords greater range of movement.
+
+Cut: An immediate transition from shot to shot, in animation a cut is denoted with a point-down triangle, or the word cut in between the storyboards.
+
+Dolly: Also track or truck. Generally, this is a camera on wheels, of sorts. Sometimes, a Steadicam may be used to achieve similar shots, such as camera in, pull back to reveal, truck with, or push in.
+
+Pan: This is a steady horizontal movement across a scene.
+
+Steadicam: A piece of equipment made by the Tiffin company, the Steadicam is used for steadying a handheld camera, which is attached to a shock-absorbing arm supported by a harness worn by the camera operator.
+
+Tilt: This is a steady vertical movement across a scene.
+
+Tracking Shot: Also Follow Shot. This camera movement call is an indication for the camera to follow the action. It is so named because tracks are laid on uneven terrain to make the shot possible.
+
+Zolly: This is a zoom combined with a dolly shot. Hitchcock successfully used these to create a compressed shot that enhanced the viewer’s sense of unease.
+
+Zoom: This is a stationary camera that uses a zoom lens to enlarge or diminish the image within the frame.
+
+Movements
+
+Directors rely on six basic movements, three kinetic, three static: push/pull versus zoom out/zoom in; tilt versus crane; pan versus track/truck/dolly. With the photographic stills and diagrams of Factor’s Walk in Savannah, Georgia (as seen on this page), you can see how the various movements work.
+
+I Want My Dolly!
+
+Movie terminology is easy to comprehend once you understand its simplicity. For example, dolly, truck, and track are very literal in their meanings, as are the actions push in or pull back. To achieve a follow shot—where the camera follows the actor (are you getting this yet?)—the crew had to push or pull the dolly on a track.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_285_r1.jpg]
+
+Shooting on location for Abraham Lincoln vs. Zombies: Here, cast and crew rehearse for a complex dolly shot. Note the track, laid specifically for this one shot, and the dolly on the track.
+
+Tip
+
+Choosing the right camera movement largely depends on the action taking place, location or setting, and placement of the camera itself.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_286_r1.jpg]
+
+Arguably the simplest of the camera movements, a pan mimics the turning of the head, as if the viewer is standing still, watching the world go by. The camera is fixed, yet it rotates on a single pivot.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_287_r1.jpg]
+
+In the two images above, note the dramatic shift in perspective from start pan to pan stop. Contrast this movement with a lateral tracking shot.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_288_r1.jpg]
+
+Notice in the diagram how the camera must move a considerable distance, as if the viewer is walking along with the action (albeit sideways). This shot is usually accomplished with a dolly or truck placed on tracks, hence the naming convention.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_289_r1.jpg]
+
+Here you can see the results of start track and track stop.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_290_r1.jpg]
+
+A tilt is the vertical cousin of the pan. Again, the camera is in a fixed position, but it is allowed to tilt up and down in order to mimic an easy nodding motion.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_291_r1.jpg]
+
+Note the extreme shift in perspective.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_292_r1.jpg]
+
+The kinetic cousin of the tilt is the crane shot. A camera mounted onto a crane follows the action, providing a smooth and constant shift in perspective, though the crane also allows for lateral movement.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_293_r1.jpg]
+
+Note how the viewer is drawn closer to the action as the crane pushes closer to the footbridge.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_294_r1.jpg]
+
+The last static shot is the zoom. With the camera in a fixed position, the operator simply adjusts the zoom lens to “move in” closer to the action or “pull away” from the action—but something strange and optically unnatural happens with a zoom.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_295_r1.jpg]
+
+Notice the visual compression that occurs in the diagram. Everything seems to flatten out with the shot. Notice how the rail posts and gaslights seem much closer together—a dead giveaway that a zoom lens was used to achieve the shot.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_296_r1.jpg]
+
+An adaptation of a tracking shot is the push or pull, which allows the camera to follow the action without the worry of background performers upstaging the actors as they finish their stroll.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_297_r1.jpg]
+
+Take a moment to compare this image with the zoom on this page. Notice how the distance between the posts and lamps is preserved rather than compressed? This pulls the audience into the environment and provides a more realistic sense of space.
+
+Photomatics and Digimatics
+
+Photomatics are still photographs presented sequentially, often as photographic animatics with voice-over and sound effects. In this traditional sense, advertising agencies dominate the field—but the photomatic is also a powerful research tool.
+
+When many people think of the preproduction process, their minds wander toward concept art and production design, often forgetting that location scouting is important to the filmmaking process. This is where photomatics and digimatics (digital photography) play a key role in determining camera placement and movement. The photomatic can take the place of the traditional storyboard and provide the director’s team with unparalleled versatility.
+
+There are many reasons for films to be shot on location, with budget being a key consideration—especially for period pieces. For example, Fort Pulaski National Monument, near Savannah, Georgia, has been featured in high-end historical dramas, such as The Conspirator, and in low-budget horror flicks, such as Abraham Lincoln vs. Zombies. Both movies were set in the 1860s, and the well-preserved fort provided backdrop and setting.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_298_r1.jpg]
+
+Here, the AD has taken a single image and diagrammed the frames in the desired aspect ratio (2.39:1). He includes arrows noting camera movement as well as a directional arrow noting the movement of the returning heroes.
+
+In the scenario depicted here, our wartime heroes return to the fort after suffering heavy casualties. The director wishes to show the column of weary soldiers marching through the demilune, then across the drawbridge and into the fort. The cinematographer suggests a pan, while the director prefers a tilt. To help with the decision before the day of the shot, an assistant director (AD) may assemble images captured by the location manager in the manner shown here.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_299_r1.jpg]
+
+Here, the AD has composited two images to emulate the necessary shift in perspective that occurs during a dramatic tilt. Like the previous image, this one also includes camera movement arrows and a directional arrow.
+
+Camera Moves as Drawings
+
+There are several things to consider when creating drawings as a means of directing the movement of the camera.
+
+Aspect ratio tops the list because it influences framing height, which determines how much of the scene the audience sees, and camera angle, which determines where the audience is relative to the action. Once the aspects of framing and angle are considered and the movement of the action is determined, the illustrator should take a moment to identify the elements depicted in the shot in the same manner as creating storyboards for static shots—but the storyboard artist must consider how and when to use directional and notational arrows as described above. Let’s revisit the six camera moves, this time represented as storyboards. Pay close attention to the aspects and elements used for each shot.
+
+Pan and Track
+
+Both pan and track start and stop at the same locations along Factor’s Walk—but the visual experience is quite different, as is the way each is drawn. Since both shots cover a lot of ground, additional fields are added to indicate framing starts and stops.
+
+Drawing versus Diagrams
+
+Movement requires additional elements for clarity:
+
+• Directional arrows indicating the movement or action taking place within a scene as framed by the camera lens
+
+• Notational arrows indicating specific instructions for the camera operator
+
+• If either a directional or notational arrow needs clarification, the storyboard artist can indicate the motion or action with a simple notation. Some illustrators add these instructions digitally to the scanned drawing.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_300_r1.jpg]
+
+Notice the fish-eye effect, illustrated to emphasize the shift in perspective in the pan shot. Note, too, how the directional arrow has been warped to simulate a curvilinear perspective. This emulates the panning effect.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_301_r1.jpg]
+
+Like its static counterpart, this tracking shot, proportionally drawn in three fields, indicates action with a directional arrow drawn inside the fields and, to avoid confusion, a notational arrow drawn just below the illustration itself, which includes stop and start instructions as well as the shot call.
+
+Tilt and Crane
+
+Tilt and crane are often drawn from a middle-of-the-road perspective. The notational arrows, which indicate camera movement, are handled differently. Note how the drawings do not exist solely in the frames. This provides the camera crew with more information on framing, angle, and movement.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_302_r1.jpg]
+
+Tilt: Though the extremes of perspective are not depicted here, the camera movement is clearly defined by the notational arrow combined with the framing of the fields.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_303_r1.jpg]
+
+Crane: This illustration shows that the camera is closing in on the subject as it rises in the air. Even though the dimensions of the field appear to diminish from start crane to crane stop, the ratio remains constant.
+
+Going the Distance
+
+Sometimes, the distance is too much to cover in a single illustration. Perhaps the shift in perspective is too extreme, or it must be illustrated to convey the importance of the framing. When this occurs, it is perfectly acceptable to draw separate start and stop frames, provided that each is clearly labeled, as shown here.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_304_r1.jpg]
+
+[IMAGE_MARKER: Rous_9780385345590_epub_305_r1.jpg]
+
+Push/Pull and Zoom
+
+Push/pull and zoom are drawn similarly, with a smaller frame inset. Notice in both drawings how the directional arrows and the notational arrows exist within the same illustration. Start and stop notations are not necessary and might actually confuse the viewer, but the camera crew would benefit from a marginal notation indicating the kind of movement required (zoom versus push/pull).
+
+[IMAGE_MARKER: Rous_9780385345590_epub_306_r1.jpg]
+
+Push: Here, the camera operator sees that he or she is to follow the action as it moves down the walkway. If the shooting script indicated a pull, the frame inset would remain, but both the directional and notational arrows would be reversed, as if pointing to the viewer.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_307_r1.jpg]
+
+Zoom out: Here, the camera operator knows to remain stationary as the action comes to him or her, but he or she is to follow the action shot using a zoom. If the shooting script indicated zoom in, the frame inset would remain, but both the directional and notational arrows would be reversed, as if pointing away from the viewer.
+
+Order Out of Chaos
+
+As you review the panels of this action sequence, see if you can identify the key components (framing, angle, and movement) used to determine the appropriate shot, and pay particular attention to the use of directional and notational arrows.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_308_r1.jpg]
+
+In this Wide Shot, the Rascal strides down the street …
+
+[IMAGE_MARKER: Rous_9780385345590_epub_309_r1.jpg]
+
+… and searches for his derby, as shown in this Close-Up.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_310_r1.jpg]
+
+This pan also serves as a POV for the Rascal …
+
+[IMAGE_MARKER: Rous_9780385345590_epub_311_r1.jpg]
+
+… and we see the object of his desire in this snap-zoom.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_312_r1.jpg]
+
+This Close-Up reveals the excitement felt by the Rascal.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_313_r1.jpg]
+
+The Rascal darts into oncoming traffic. Notice both the notational and directional arrows in this tracking shot.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_314_r1.jpg]
+
+This Close-Up of the panicked driver serves as a cutaway, which allows us to continue the action …
+
+[IMAGE_MARKER: Rous_9780385345590_epub_315_r1.jpg]
+
+… of a head-on collision between two cars. Again, note the directional and notational arrows.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_316_r1.jpg]
+
+In this Medium Shot, our hapless hero has no idea that he is the cause of such mayhem.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_317_r1.jpg]
+
+So he continues on his way in this Full Shot. A pan/tilt captures the action.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_318_r1.jpg]
+
+This High Hat Full Shot places the object of the Rascal’s desire front and center.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_319_r1.jpg]
+
+In this reverse angle, we see the doors to the theater open wide. Things aren’t looking good for our hero.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_320_r1.jpg]
+
+The hustle and bustle of moviegoers is captured in this High Hat.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_321_r1.jpg]
+
+The action is picked up in this low angle. Note the arrows indicating the movement of the hat as it exits the frame as well as the movement of the Rascal as he enters the frame.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_322_r1.jpg]
+
+This low angle Medium Close Shot captures the confused expression of our rascal. Do his eyes deceive him?
+
+[IMAGE_MARKER: Rous_9780385345590_epub_323_r1.jpg]
+
+In this zoom-in, we again see the hat, tempting him, teasing him.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_324_r1.jpg]
+
+Battered but not beaten, the Rascal crawls toward his favorite hat.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_325_r1.jpg]
+
+Could this be the hand of a Good Samaritan in this High Hat?
+
+[IMAGE_MARKER: Rous_9780385345590_epub_326_r1.jpg]
+
+The chunky child dusts off the derby.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_327_r1.jpg]
+
+This slow tilt sets us up …
+
+[IMAGE_MARKER: Rous_9780385345590_epub_328_r1.jpg]
+
+… for the Close-Up on the bubble-blowing boy …
+
+[IMAGE_MARKER: Rous_9780385345590_epub_329_r1.jpg]
+
+… who seems quite proud of his latest acquisition as he struts off in this Wide Shot.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_330_r1.jpg]
+
+Our Rascal just can’t take it anymore, as shown in this Medium Close Shot.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_331_r1.jpg]
+
+[IMAGE_MARKER: Rous_9780385345590_epub_L02_r1.jpg]
+
+ Movement Calls
+
+Photocopy the pages for this exercise. Look at these storyboards created by up-and-coming illustrator Ryan James. Identify which movement is best suited for each panel. Then, using a marker, diagram the following static and kinetic movements: pan, tilt, zoom in (or out), track, crane, and push (or pull).
+
+[IMAGE_MARKER: Rous_9780385345590_epub_332_r1.jpg]
+
+[IMAGE_MARKER: Rous_9780385345590_epub_333_r1.jpg]
+
+[IMAGE_MARKER: Rous_9780385345590_epub_334_r1.jpg]
+
+[IMAGE_MARKER: Rous_9780385345590_epub_335_r1.jpg]
+
+[IMAGE_MARKER: Rous_9780385345590_epub_336_r1.jpg]
+
+[IMAGE_MARKER: Rous_9780385345590_epub_337_r1.jpg]
+
+[IMAGE_MARKER: Rous_9780385345590_epub_338_r1.jpg]
+
+Answer Key:
+
+Correct Answers for Movement Calls
+
+1. Tilt.
+
+2. Pan.
+
+3. Track.
+
+4. Pan/tilt or pan.
+
+5. Track.
+
+6. Zoom or push in.
+
+7. Crane/pan or boom/pan.
+
+A Difference of Opinion
+
+Hyde from Jekyll—Transmogrification
+
+In this installment of “A Difference of Opinion,” up-and-coming sequential artists Daphne Hutchenson and Graham Overby give their take on an excerpt from Hyde from Jekyll.
+
+Daphne Hutchenson’s Version
+
+[IMAGE_MARKER: Rous_9780385345590_epub_339_r1.jpg]
+
+Daphne Hutchenson frames the establishing shot as a Full Shot, introducing the space of the room and the two characters.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_340_r1.jpg]
+
+Hutchenson then chooses to frame Dr. Jekyll only in a Medium Close-Up.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_341_r1.jpg]
+
+[IMAGE_MARKER: Rous_9780385345590_epub_342_r1.jpg]
+
+The choice to have the camera tilt down with the falling beaker helps to reinforce the drama of the moment.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_343_r1.jpg]
+
+[IMAGE_MARKER: Rous_9780385345590_epub_344_r1.jpg]
+
+The artist then pulls the camera back for an Over-the-Shoulder Shot; note that she has maintained her screen direction.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_345_r1.jpg]
+
+The artist also chooses to focus only on Dr. Jekyll as his transformation begins in this Extreme Up Shot.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_346_r1.jpg]
+
+Hutchenson then employs a Close Shot on the candle falling and being extinguished …
+
+[IMAGE_MARKER: Rous_9780385345590_epub_347_r1.jpg]
+
+… and reveals the terror on the face of Dr. Jekyll’s companion with a Medium Close-Up.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_348_r1.jpg]
+
+The artist sets up another Over-the-Shoulder Shot, ever mindful of screen direction.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_349_r1.jpg]
+
+Graham Overby’s Version
+
+[IMAGE_MARKER: Rous_9780385345590_epub_350_r1.jpg]
+
+Graham Overby sets up his first shot as a Two-Shot, with a medium framing height. He still introduces both the space and the two characters.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_351_r1.jpg]
+
+Overby then employs a Close-Up, choosing to focus on Dr. Jekyll’s companion and his reaction first.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_352_r1.jpg]
+
+The Medium Close-Up on Dr. Jekyll ingesting his formula is similar to Hutchenson’s choice, but it employs strong lighting to suggest a more sinister mood.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_353_r1.jpg]
+
+With the canted Extreme Up Shot and with the art implying a wide-angle lens, the artist seeks to make the audience uneasy.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_354_r1.jpg]
+
+While Hutchenson focused on Dr. Jekyll’s transformation into Mr. Hyde alone, Overby shows us the transformation and the reaction from the companion simultaneously over two shots.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_355_r1.jpg]
+
+Overby also makes the choice to indicate that Dr. Jekyll has fallen to the floor during his transformation into Mr. Hyde; he spends the next two shots building the suspense as Mr. Hyde is revealed.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_356_r1.jpg]
+
+The artist chooses to focus on both characters again, emphasizing the relationship between them to end the sequence.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_357_r1.jpg]
+
+While Overby uses a Medium Close-Up for the reaction shot as well, he indicates a spinning zoom in to reach the framing height.
+
+Interview:
+ Whitney Cogar, 
+Storyboard Artist
+
+[IMAGE_MARKER: Rous_9780385345590_epub_358_r1.jpg]
+
+Whitney Cogar is a freelance illustrator currently residing in Savannah, Georgia. Her first job storyboarding Robert Redford’s film The Conspirator jump-started her career in the film industry. Other credits include X-Men: First Class, shorts for Elevation Church, and several short films.
+
+Benjamin Reid Phillips caught up with Cogar as she was working on storyboards for the American Film Company.
+
+BRP: Tell us about your experience working as an on-set storyboard artist. Did the experience enlighten you to the process of filmmaking?
+
+WC: I was taken on for The Conspirator very late in the game—I think it was ten days out from shooting. It was the first film I’d ever worked on, so I learned a lot about the process of filmmaking very quickly. I would often have to wait on set to speak to the director [Robert Redford] during breaks so that we could work out a future scene.
+
+BRP: Tell us about which members of the production you, as a storyboard artist, are dealing with on a daily basis.
+
+WC: Mostly the director and his or her assistant, with the help of the DP and production designer. If the film is in very early stages, I might be working with producers and others directly with the studio to come up with a look book or pitch.
+
+BRP: How important is it to have a functional knowledge of cinematography or even film history?
+
+WC: It’s very important. How do you know what to show in your boards if you don’t even know what aspect ratio to use? What will be picked up in the shot if a wide-angle lens is used? It becomes even more important in films that have a lot of visual effects (VFX)—these films require very precise and accurate boards for the visual effects department to use, so you really need to know what the camera will and will not capture and what the limitations are.
+
+BRP: What would you say to emerging directors and cinematographers who prefer to shoot “on the fly”?
+
+WC: Storyboards can be used to work out a lot of unforeseen problems and can save a lot of time and money in the long run. Maybe snap decisions can make for guttural and exciting storytelling, but if a story can pull you in—even in storyboard form—then you’ll not be taking any chances when filming. Storyboards can also help keep your crew on the same page! When I was on set, a lot of PAs and people in the AD department would come up and thank me for the boards on display.
+
+BRP: Since a storyboard’s main goal is communication, what’s more important, speed or drawing prowess?
+
+WC: Drawing prowess can mean a lot of things. If drawing prowess means you can photorealistically render a chrome bumper on a car without reference, that’s great, but it’s not going to do you any good. If drawing prowess is the ability to portray things clearly and accurately, then you’re all set. It doesn’t necessarily have to be pretty, but viewers have to be able to tell what they’re looking at without a second thought. That is what’s most important, since fast, sloppy, unreadable boards are useless to everyone. But good luck being able to get gigs without the speed.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_359_r1.jpg]
+
+In the following sample storyboards, Cogar explores the old sailor’s myth about the danger of mermaids. We start with a wide establishing shot.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_360_r1.jpg]
+
+Then the camera cuts to a Full Shot of the ship’s bow. We see the two sailors aboard and the dramatic carving of a mermaid that decorates the bow.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_361_r1.jpg]
+
+We follow that with the camera cutting to an Up Shot fully framing the mermaid and her sudden movement.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_362_r1.jpg]
+
+Staying with the slight Up Shot, the camera comes closer for a dramatically foreshortened Medium Close-Up.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_363_r1.jpg]
+
+With an Over-the-Shoulder Shot, the camera reveals the mermaid coming up onto the deck to the surprise of its occupants …
+
+[IMAGE_MARKER: Rous_9780385345590_epub_364_r1.jpg]
+
+… followed immediately by a canted High Hat Shot as she falls to the deck and one of the sailors rushes to her rescue.
+
+BRP: Do storyboards need to be well rendered?
+
+WC: Usually I’d say no—but it depends on the application. If the lighting in a scene is important, then the storyboards should be well rendered. If you’re making the storyboards to impress someone who is about to fund your project, then they should be as pretty and polished as you have time or money to make them.
+
+Having said that, the most important thing is clarity, followed by drama, and then more clarity. They should be just as clear the first time they are run off as the twelfth time.
+
+BRP: What makes for a great storyboard artist?
+
+WC: A great storyboard artist should be able to tell a story just as much as the director can. He or she should know how to draw people, objects, and environments for what they are and not get too caught up in minor things. And he or she should be able to deal with insane hours. A little bit of mind doesn’t hurt either—you may be working with visual people who can’t easily communicate what they need verbally.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_365_r1.jpg]
+
+Then with a medium close up two shot we see as he pulls her up closer to him.
+
+[IMAGE_MARKER: Rous_9780385345590_epub_366_r1.jpg]
+
+Following with a slight up shot pulling back to show that his comrade is coming closer as he cradles the mermaid.

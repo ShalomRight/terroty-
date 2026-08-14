@@ -1,0 +1,13 @@
+{
+  "id": "video-scene-generator",
+  "title": "Seedance 2.0 Video Generator",
+  "tier": "composites",
+  "domain": "video-generation",
+  "status": "active",
+  "endpoint": "https://rendr-mcp-app-dis5.vercel.app/mcp",
+  "tool_binding": "rendr_generate_video",
+  "agents": [
+    "Agent 7 (Cinematic Director)"
+  ],
+  "description": "Direct generation call for 15-second Seedance clips via WaveSpeed API."
+}

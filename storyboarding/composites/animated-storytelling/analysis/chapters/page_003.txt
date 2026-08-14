@@ -1,0 +1,53 @@
+=== PAGE 003 ===
+
+Animated	Storytelling
+Simple	Steps	for	Creating	Animation	&	Motion	Graphics
+Liz	Blazer
+
+Peachpit	Press
+
+Find	us	on	the	Web	at	www.peachpit.com.
+Peachpit	is	a	division	of	Pearson	Education.
+To	report	errors,	please	send	a	note	to	errata@peachpit.com.
+
+Copyright	©	2016	by	Elizabeth	Blazer
+
+Acquisitions	Editor:	Nikki	Echler	McDonald
+Production	Editor:	Tracey	Croom
+Development	Editor:	Jan	Seymour
+Copy	Editor:	Jan	Seymour
+Proofreader:	Kim	Wimpsett
+Compositor:	Kim	Scott,	Bumpy	Design
+Indexer:	James	Minkin
+Front	Cover	Design:	Ariel	Costa
+Cover	Illustration:	Ariel	Costa
+Back	Cover	Design:	Laura	Menza
+Interior	Design:	Laura	Menza
+
+Notice	of	Rights
+
+All	rights	reserved.	No	part	of	this	book	may	be	reproduced	or	transmitted	in	any	form	by
+any	means,	electronic,	mechanical,	photocopying,	recording,	or	otherwise,	without	the
+prior	written	permission	of	the	publisher.	For	information	on	getting	permission	for
+reprints	and	excerpts,	contact	permissions@peachpit.com.
+
+Notice	of	Liability
+
+The	information	in	this	book	is	distributed	on	an	“As	Is”	basis	without	warranty.	While
+every	precaution	has	been	taken	in	the	preparation	of	the	book,	neither	the	author	nor
+Peachpit	shall	have	any	liability	to	any	person	or	entity	with	respect	to	any	loss	or	damage
+caused	or	alleged	to	be	caused	directly	or	indirectly	by	the	instructions	contained	in	this
+book	or	by	the	computer	software	and	hardware	products	described	in	it.
+
+Trademarks
+
+Many	of	the	designations	used	by	manufacturers	and	sellers	to	distinguish	their	products
+are	claimed	as	trademarks.	Where	those	designations	appear	in	this	book,	and	Peachpit
+was	aware	of	a	trademark	claim,	the	designations	appear	as	requested	by	the	owner	of	the
+trademark.	All	other	product	names	and	services	identified	throughout	this	book	are	used
+in	editorial	fashion	only	and	for	the	benefit	of	such	companies	with	no	intention	of
+infringement	of	the	trademark.	No	such	use,	or	the	use	of	any	trade	name,	is	intended	to
+convey	endorsement	or	other	affiliation	with	this	book.
+
+ISBN	13:	9780134133652
+ISBN	10:	013413365X

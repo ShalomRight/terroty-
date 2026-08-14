@@ -1,0 +1,13 @@
+{
+  "id": "product-photography-generator",
+  "title": "Product Photography Generator",
+  "tier": "atoms",
+  "domain": "product-photography",
+  "status": "active",
+  "endpoint": "https://rendr-mcp-app-dis5.vercel.app/mcp",
+  "tool_binding": "rendr_edit_product_image",
+  "agents": [
+    "Agent 5 (Visual Production)"
+  ],
+  "description": "Places bottles, packaging, and goods into photorealistic scenes via WaveSpeed image-to-image."
+}

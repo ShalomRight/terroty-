@@ -1,0 +1,13 @@
+{
+  "id": "video-analyst-recreator",
+  "title": "Commercial Video Reverse-Engineering & Recreation",
+  "tier": "composites",
+  "domain": "video-generation",
+  "status": "active",
+  "endpoint": "https://rendr-mcp-app-dis5.vercel.app/mcp",
+  "tool_binding": "rendr_analyze_video",
+  "agents": [
+    "Agent 7 (Cinematic Director)"
+  ],
+  "description": "Decodes existing video ads into 9-section recreation packages (script, 4-act structure, FRAME briefs, Kling prompts)."
+}

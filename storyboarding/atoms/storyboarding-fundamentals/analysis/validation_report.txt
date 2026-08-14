@@ -1,0 +1,40 @@
+============================================================
+IMAGE REFERENCE VALIDATION REPORT
+============================================================
+Total references found: 29
+  PASS: 29
+  FAIL: 0
+
+[PASS] chapters/ch01-what-is-storyboarding.md: images/Rous_9780385345590_epub_007_r1.jpg
+[PASS] chapters/ch01-what-is-storyboarding.md: images/Rous_9780385345590_epub_008_r1.jpg
+[PASS] chapters/ch01-what-is-storyboarding.md: images/Rous_9780385345590_epub_009_r1.jpg
+[PASS] chapters/ch02-interpreting-the-written-word.md: images/Rous_9780385345590_epub_015_r1.jpg
+[PASS] chapters/ch02-interpreting-the-written-word.md: images/Rous_9780385345590_epub_016_r1.jpg
+[PASS] chapters/ch02-interpreting-the-written-word.md: images/Rous_9780385345590_epub_017_r1.jpg
+[PASS] chapters/ch03-rendering-and-thumbnailing.md: images/Rous_9780385345590_epub_055_r1.jpg
+[PASS] chapters/ch03-rendering-and-thumbnailing.md: images/Rous_9780385345590_epub_056_r1.jpg
+[PASS] chapters/ch03-rendering-and-thumbnailing.md: images/Rous_9780385345590_epub_057_r1.jpg
+[PASS] chapters/ch04-principles-elements-conventions.md: images/Rous_9780385345590_epub_125_r1.jpg
+[PASS] chapters/ch04-principles-elements-conventions.md: images/Rous_9780385345590_epub_126_r1.jpg
+[PASS] chapters/ch04-principles-elements-conventions.md: images/Rous_9780385345590_epub_127_r1.jpg
+[PASS] chapters/ch05-continuity-and-the-180-rule.md: images/Rous_9780385345590_epub_157_r1.jpg
+[PASS] chapters/ch05-continuity-and-the-180-rule.md: images/Rous_9780385345590_epub_158_r1.jpg
+[PASS] chapters/ch05-continuity-and-the-180-rule.md: images/Rous_9780385345590_epub_159_r1.jpg
+[PASS] chapters/ch06-framing-heights-and-camera-angles.md: images/Rous_9780385345590_epub_221_r1.jpg
+[PASS] chapters/ch06-framing-heights-and-camera-angles.md: images/Rous_9780385345590_epub_222_r1.jpg
+[PASS] chapters/ch06-framing-heights-and-camera-angles.md: images/Rous_9780385345590_epub_223_r1.jpg
+[PASS] chapters/ch07-camera-movement-and-animatics.md: images/Rous_9780385345590_epub_285_r1.jpg
+[PASS] chapters/ch07-camera-movement-and-animatics.md: images/Rous_9780385345590_epub_286_r1.jpg
+[PASS] chapters/ch07-camera-movement-and-animatics.md: images/Rous_9780385345590_epub_287_r1.jpg
+[PASS] chapters/ch08-pitching-and-the-martini-shot.md: images/Rous_9780385345590_epub_369_r1.jpg
+[PASS] chapters/ch08-pitching-and-the-martini-shot.md: images/Rous_9780385345590_epub_370_r1.jpg
+[PASS] chapters/ch08-pitching-and-the-martini-shot.md: images/Rous_9780385345590_epub_371_r1.jpg
+[PASS] cheatsheet.md: images/Rous_9780385345590_epub_007_r1.jpg
+[PASS] patterns.md: images/Rous_9780385345590_epub_157_r1.jpg
+[PASS] patterns.md: images/Rous_9780385345590_epub_158_r1.jpg
+[PASS] patterns.md: images/Rous_9780385345590_epub_015_r1.jpg
+[PASS] patterns.md: images/Rous_9780385345590_epub_286_r1.jpg
+
+============================================================
+ALL REFERENCES VALID ✓
+============================================================

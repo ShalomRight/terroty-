@@ -1,0 +1,13 @@
+{
+  "id": "goose-graphics",
+  "title": "Goose Graphics Studio (36 Presets, 7 Formats)",
+  "tier": "composites",
+  "domain": "image-generation",
+  "status": "active",
+  "endpoint": "https://rendr-mcp-app-dis5.vercel.app/mcp",
+  "tool_binding": "rendr_generate_image",
+  "agents": [
+    "Agent 5 (Visual Production)"
+  ],
+  "description": "Multi-format graphics generation across 36 design presets and aspect ratios."
+}

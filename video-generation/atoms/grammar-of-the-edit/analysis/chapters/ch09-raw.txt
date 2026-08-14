@@ -1,0 +1,1049 @@
+=== CH09: Section 9 (Pages 241–270) ===
+
+--- Page 241 ---
+224
+Grammar of the Edit
+10.
+Split edits, L-cuts, and J-cuts change the start time of the picture track or sync
+sound tracks for a clip in the timeline. If picture leads sound, then the audience
+sees a cut to the next video clip while still listening to the audio from the pre­
+vious outgoing clip. If sound leads picture (often referred to as a sound bridge),
+then the audience hears the sounds of the next incoming shot underneath the
+video that they are still watching in the current clip.
+11.
+Sound, whether matching the visual elements or contrary to them, is a great
+tool to enhance meaning in the story and to engage your audience on a different
+sensory level.
+12.
+The goal of the color correction process or color-grading phase of post-produc­
+tion is to allow the editor to make all shots in the sequence look as they should
+for the needs of the program. Basic contrast and color balancing helps the
+images to look better, both technically and aesthetically. Special color treat­
+ments or “looks” may be added (e.g., a cold environment can be given a steely
+blue/gray color treatment; a hot desert may be made to look extra “warm”
+orange/amber).
+13.
+Digital still images may be imported into your video-editing project, but be
+aware of the dimensions of the image versus the dimensions of your video
+project’s format. Images from the web may be smaller, and images from digital
+still cameras may be larger, but few will exactly match the frame size of your
+video. Cropping, resizing, and repositioning may all be required.
+14.
+Become familiar and comfortable with the workflow needed for managing digi­
+tal media assets and the creation of computer-based video edits. Thinking ahead
+and knowing your end result can save you some big headaches.
+15.
+As an editor, do not let the complexity of video-editing software get in the way
+of your good decision-making abilities and solid storytelling skills.
+16.
+Make appropriate typeface/font choices for your titles. Cool and fun can be
+good, but legible and (quickly) understandable are paramount in importance.
+17.
+Be aware of proper on-screen durations for inter-titles and lower-third graphics.
+Leave them on long enough for the general viewer to read, but not too long such
+that they “get in the way” of the visual flow of information or ideas.
+18.
+Use imported digital photographs with appropriate size, shape, and resolution.
+19.
+If working for a client, complete rudimentary color correction on the video track
+prior to showing a rough cut.
+20.
+When color grading, work through shots, then scenes, then an overall look for an
+entire segment or the whole project.
+
+--- Page 242 ---
+Chapter Seven – Exercises
+Chapter Seven  |  Editing Terms, Topics, and Techniques
+225
+Chapter Seven – Exercises
+1.
+Create a montage sequence. Record video of a school or family event or simply
+the “happenings” in your town. Review the footage and pull your favorite clips.
+Assemble a montage sequence and add a piece of music appropriate to the
+mood and pacing of the visual elements.
+2.
+Practice parallel editing. Create a scenario where a person is inside a location
+searching for something important and another person is outside, making his
+or her way to that same location to pick up that very same important item. Cut
+the coverage of each individual as separate mini-sequences and get a feel for
+how they play back-to-back. Now create a new sequence using parallel-editing
+(cross-cutting) techniques with straight cuts – nothing fancy. Watch this new
+sequence for pacing. Does it generate tension and suspense? If not, how
+could you tweak the shot selection and the timing of the shots to make it more
+suspenseful? (HINT: It might also help if each environment has its own distinct
+ambient sound, lighting, and color treatment.)
+3.
+Use a duplicate version of your final cross-cut sequence from Exercise 2 and see
+where you can create effective split edits or L-cuts on the audio tracks. Then
+color grade each clip in the sequence so that it has good contrast and a neutral
+or balanced color spectrum.
+4.
+Either use the video clips you recorded for Exercise 1 or record some new
+material. Edit a short sequence of composited video where at least two (and
+possibly up to four) video tracks live atop one another at different sections of
+the timeline. Beyond superimpositions, try to practice a variety of effects and
+other ways of showing multiple video streams (composed in new ways) within
+your 16:9 frame.
+Chapter Seven – Quiz Yourself
+1.
+What information is represented by the following timecode: 01:06:37:14?
+2.
+Do you think a dissolve could be considered composite editing even though it
+may occur on a single video track? If so, why?
+3.
+This may depend on your editing software, but can rendering an effect clip in
+your timeline generate new media on your media drive? If you change some­
+thing about that rendered video clip, will it “unrender?” Will it delete that
+newly created rendered media file on your hard drive automatically?
+
+--- Page 243 ---
+226
+Grammar of the Edit
+4.
+What are the two most common colors used for creating chromakey transparen­
+cies in video production?
+5.
+What does it mean that Full HDTV is 1920
+×
+1080?
+6.
+Should you first address the contrast (blacks, whites, and grays) of a video image
+or the color values when grading the shots in your timeline?
+7.
+True or false: Most digital still images that you import will have the exact same
+frame dimensions as the video format in your editing project.
+8.
+What is a PIP and when and why might you employ it in a video project?
+9.
+How might the technique of cross-cutting help to show a story more
+dynamically?
+10.
+True or false: “Video scope” is just another term for an old TV set.
+
+--- Page 244 ---
+DOI:
+10.4324/9781003257349-8
+Chapter Eight
+Concluding Thoughts: An Editor’s Mindset
+•	 The Better the Edit, the Less It Is Noticed
+•	 Sound and Vision Are Partners
+•	 A New Shot Should Contain New Information
+•	 There Should Be a Reason for Every Edit
+•	 Pacing Has a Purpose
+•	 Observe the Action Line
+•	 Select the Appropriate Form of Edit Transition
+•	 Editing Is Manipulation
+•	 The Role of an Assistant Editor
+•	 Editing Is Creating
+The material in this last chapter will brief you on some of the key guidelines for any edit
+session. Regardless of the editing fashion of the day, these ways of thinking about the
+editing process have been around for quite some time, and although they have changed
+somewhat over the years, they have stayed true to their purposes. We are looking to
+provide some basic ideas for you, as new editors, so that you may absorb these con­
+cepts, establish an editor’s mindset, and move forward with your editing careers. We
+want you to think on your own and learn by doing. The common grammar presented
+here gets everybody on the same page. Your editing skills will increase over time as you
+creatively expand your craft through practice.
+The Better the Edit, the Less It Is Noticed
+This is the ideal situation for most motion media projects – especially those constructed
+in the continuity editing style. A program that is well edited will result in the edits going,
+mostly, unnoticed by the viewer. If the edits are not seen, or just feel like the natural
+flow of events, then the narrative (whatever its content or purpose) progresses more
+smoothly from beginning to end and keeps the audience engaged.
+Sometimes, the edits can be very powerful. This may be the result of the imagery within
+the edited shots, the category or type of edit, the timing or pacing, or the information
+conveyed. Because they keep the audience engrossed in the experience, they will still
+
+--- Page 245 ---
+228
+Grammar of the Edit
+not be “seen” and as such the well-crafted presentation of sound and vision will help
+the narrative flow. This is the work of a creative editor.
+It is equally true that one bad edit can ruin an entire sequence of shots. No one from the
+general public (excluding filmmakers and those familiar with the technical side of motion
+picture creation) is likely to stand up, point at the screen, and shout, “Hey! That was a
+terrible edit.” What is more likely to happen is much more subtle and also much more
+problematic. The average viewer, when experiencing a bad edit, will acknowledge the
+“glitch” – perhaps not consciously, but that visual or auditory blip will register in his or
+her brain or
+gut
+as something “not quite right.” As the viewer watches the program after
+the bad edit, his or her brain may still be trying to justify what it has earlier experienced
+at the bad cut. The viewer’s ability to absorb the new information presented after the
+bad edit will be compromised.
+This is not to say that creating edited imagery that draws attention to itself is going
+to be bad. On the contrary, there are many types of programs whose style of editing
+is meant to attract attention to itself – YouTube is full of such self-expression-styled
+videos. The audience may or may not appreciate why it is being done, but the presence
+of “self-aware” editing practices will not bother them. Of course, the audience may also
+really enjoy this focus on the assembly of the video, seeing the editor value the cutting
+as much as if not more than the actual content. You never know.
+Remember that it is your job, as the editor, to create a motion media project that will be
+accepted by the audience. If what you do is not to their liking, or presents picture and
+sound elements that go outside of or transgress the traditional film grammar that they
+expect for your type of program, they have the right to reject it. If your editing style fits
+the content of the story, then they are much more likely to accept it. As many people
+are very familiar with this “invisible” technique of film editing (cutting that does not
+purposefully draw attention to itself), you will not go wrong by working in this fashion.
+Some of the best edits are the ones that no one notices but you, the editor.
+Sound and Vision Are Partners
+This seems somewhat obvious, but it is surprising how many new editors allow the
+sound to “fight” the picture. Sound is a partner in the production and must be edited
+with the same care and attention to detail as the visual elements. The ear and the eye
+work in unison, supplementing each other’s information, so any conflict between the
+two could cause confusion for the audience.
+
+--- Page 246 ---
+Sound and Vision Are Partners
+Chapter Eight  |  Concluding Thoughts
+229
+Information on your audio tracks should reinforce and expand the visual content of the
+story. On the most basic level, if you show horses galloping down the prairie, then we
+should hear the sound of horse hooves galloping across matching terrain. We hear what
+we see. As an example of a more complex editing style, say we see a character get into a
+taxi, then we have a series of shots that show the taxi maneuvering through city streets
+and making its way onto a highway. Underneath this exterior montage of the moving
+taxi, we hear the sounds of the streets, and maybe some musical score for the movie,
+but we also hear the sound of jet engines warming up, airport intercom announcements,
+and a boarding call for a flight to New Delhi. This montage sequence may end with us
+seeing that character either onboard the airplane or even already arrived at the new
+location. The picture and audio tracks are giving us different moments of story progres­
+sion at the same time. You are delivering a multi-sensory experience to the audience.
+There is corroboration between the visual and aural information being presented, yet
+there is also a layering of space, time, and content. This combining of story data con­
+denses narrative time, and helps the audience to accept incongruous elements that
+move their understanding forward.
+Sounds can quickly create more “reality” than vision. The eye tends to take what it sees
+factually, whereas sounds stimulate the brain’s imagination centers. Objects off screen
+may never be shown to the audience, but the sounds generated by these unseen things
+can help to establish their presence in the film world. This concept can also hold true
+for the audience viewing things on screen that they have never directly experienced or
+that cannot happen in our reality. An object disintegrating as it is hit by the beam of an
+alien ray gun isn’t real, but the sound you hear while it’s happening on screen makes you
+believe it is real.
+This is why musical scoring and sound design (and the quality of the production record­
+ings of dialogue and natural sounds) can be so important to a motion picture experience.
+Sounds are connected to emotional responses. We process them “viscerally.” As the
+hero walks through the dark cave and we hear a deep bass sub-rumble, a sense of fore­
+boding can be felt in our chests. When the little girl is taken away to the orphanage and
+we hear a single, mournful violin playing, we experience “true” sadness. Never under­
+estimate the manipulative power that sound and music can have over the audience’s
+emotional engagement.
+Consequently, stimulating the ear to help the eye is one of the key tasks of the edi­
+tor. At its most basic, you keep the dialogue clear and clean so that the audience can
+hear what people are saying. There is little more aggravating than watching a motion
+
+--- Page 247 ---
+230
+Grammar of the Edit
+media program that has dialogue that seems important to the story but the audio track
+is so muddled or poorly mixed that you cannot hear the characters’ conversations.
+Frustrating the audience like this is a sure-fire way to get them to “drop out” of the
+viewing experience.
+In more complex manipulations, the audio tracks can provide significant narrative
+details, augment the “reality” of the story’s events, or generate emotional reactions in
+the viewer, and, if sound that directly contradicts the visuals is laid in, it can serve as
+an aural simile, as a comment on themes, or make an ironic statement. An editor should
+always remember that both sound
+and
+vision are critically important elements of motion
+pictures, often combining their efforts to show and tell a better story.
+A New Shot Should Contain
+New Information
+The success of a good motion media project is based on the audience’s expectation
+that there will be a continuous supply of visual information. This supply, if it is correctly
+delivered, will constantly increase and update the visual information of the onscreen
+events received by the viewer.
+If you are editing an instructional video for your YouTube channel, such as how to bake a
+cake, then you have a pretty good understanding of the flow of information. The recipe
+for the cake batter and the process of mixing, baking, and icing the final product is the
+pre-built “script” that you can follow. Each shot can show a new step in the process.
+Thirty-second television commercials are very exacting in their construction. Airtime
+is expensive and 30 seconds is a very short window in which to clearly convey your
+message. The script and storyboards will have been followed very closely during pro­
+duction because many people had to give approval on just those few details. The editor,
+although having some freedom to play creatively, is initially bound to the script and
+storyboards. New information must be present in each shot because you only have so
+many shots that you can possibly fit, coherently, into a 30-second spot.
+This predetermined flow of information can become rather tricky, even with scripted
+production footage from narrative films and outlined documentaries, etc. Time is pre­
+cious to both the presenter and the viewer of motion pictures. If you fail to deliver new
+information with each shot, then you are not being very efficient with screen time, you
+are failing to progress the story, and you may be losing the attention of your audience.
+Keep in mind that information can come from the picture track or sound tracks, it can
+
+--- Page 248 ---
+There Should Be a Reason for Every Edit
+Chapter Eight  |  Concluding Thoughts
+231
+be directly involved with the characters, hosts, or story, or it can take the form of intel­
+lectual or emotional manipulations that you exercise on your audience. Even shots that
+seem to contain no pertinent story information can exist to help to control pacing, set a
+mood, or simply allow the audience time to pause and reflect on the presentation thus
+far. No matter what, you are constructing an experience for the audience, who can
+readily “tune out” if you do not keep them engaged and “tuned in.”
+There Should Be a Reason for Every Edit
+This convention is linked with motivation, one of the six elements of the cut discussed
+in
+Chapter Five
+.
+If the shot is good and complete in itself, with a beginning, a middle, and an end, then it
+may not serve much purpose to cut a section out and replace it – especially if the overall
+result is not better or more interesting than the original, complete shot. In short, do your
+best not to cut apart a shot that stands firmly on its own, intact. Sometimes, the best
+choice for an editor to make is to not cut a shot at all, but simply time its entrance and
+exit within the sequence. This happens on occasion but it is not the norm.
+Consider the following scenario. Two people are having a conversation until one of
+the characters launches into a three-minute monologue. As she drones on, the other
+character is listening and is likely to make some form of facial or body reaction to what
+is being said. These reaction shots could be shown to break up the continual, verbal
+performance of the one character and to provide new information about the listening
+party’s perceived mental and emotional state as the seemingly endless monologue
+continues (
+Figure 8.1
+).
+If, however, in a different story scenario, a character is totally alone and talking to him­
+self, and there are no reasons to add flashbacks or insert shots, then this uninterrupted
+FIGURE 8.1
+For long monologues, you may wish to cut in reaction shots to keep the viewer interested in the scene.
+
+--- Page 249 ---
+232
+Grammar of the Edit
+monologue may stand unedited. Cutting up a shot such as this just so the audience can
+have something else to look at is a poor motivation and may only serve to break the true
+power of the actor’s monologue delivery and disturb the audience. If the shot is boring,
+the fault may lie in the type of shot or the shot composition, the script, or the actor’s
+performance. Most filmmakers will, however, record such monologues from several dif­
+ferent camera angles, so that at least continuity cutting may still be possible. In those
+instances, it will be your task to find the motivations for editing from one shot to another
+of the same performer throughout the scene.
+Pacing Has a Purpose
+Back in the days of silent cinema, especially with costume dramas, the pacing of scenes
+could be excruciatingly slow. Sometimes, it felt like viewing live theater where the
+camera coverage would not change very much – if at all. This even held true for slap­
+stick comedies where the pratfalls often played themselves out from one, wide cam­
+era angle. Tools, techniques, and storytelling practices quickly evolved and the pacing
+of edits soon grew to reflect the genre of the story being shown. In recent history, a
+very fast-paced editing style has become rather widespread. Some trace this back to
+the “MTV effect,” named after the quick cutting of many of the 1980s music videos
+once found on that cable network. Quickly cut sequences, however, especially of action
+scenes, had been around for many years before that. This tendency toward very fast
+pacing has developed alarmingly to the point where a shot lasting more than three sec­
+onds is viewed by some producers and directors as boringly long. Quick cuts can be very
+effective, however, and the reason may have less to do with information and motivation
+and more to do with the energy or anxiety that they can create in the viewing audience.
+Pacing obviously depends on the type of production, the picture content, and the view­
+ing habits of the expected audience. What is acceptable in an action sequence is not
+acceptable in a love scene – typically. The reason to make the edit should be worthwhile
+and visible to all. If you capitalize on the motivation and the reason for the edit, the edit
+will then seem more natural and befitting of the mood of the motion picture.
+Finally, in deciding the length of a shot, it is essential to give the eyes enough time to
+read and absorb the visual information. If you are questioning the “proper” duration for
+a shot, then you could describe, in your mind, what you are seeing in the shot. When
+viewing the example in
+Figure 8.2
+, you could say to yourself, “There is a woman stand­
+ing in a polka-dotted dress, there is a city skyline behind her, there is a gondola on the
+
+--- Page 250 ---
+Observe the Action Line
+Chapter Eight  |  Concluding Thoughts
+233
+water, and it appears to be daytime and maybe summer. Cut!” And that is the length
+of the shot.
+Of course, if you are cutting a very rapid montage in which each shot is only on screen for
+half of a second, then each image is really just a flash of shape, color, and light. The human
+visual system can take in and process such rapidly flashing images, but not all data will be
+absorbed. The eyes and brain will become selective in what they pick up from the pictures.
+More often than not, what you end up creating is a type of concept edit or intellectual edit
+where the audience is left to generate an idea or feeling based around the collection of
+rapidly flashing images. These types of quickly edited montage can be very effective in
+extreme sports programs, commercials, sci-fi, particular genres of YouTube videos, etc.
+The speed can cause excitement, hyper-engagement, or even anxiety in the viewer. The
+desired effect can hinge upon the intended purpose behind the overall video production
+and the type of musical accompaniment chosen to go with the very quick montage.
+Observe the Action Line
+The
+action line
+(or axis of action) is a mental guide for both directors and editors when
+using the master scene continuity style of motion media production. It is the imaginary
+line that cuts through the area of action along talent sight lines or follows in the direc­
+tion of an object’s movement. With it, you establish the 180-degree arc around the sub­
+ject. It dictates from which side of that subject you are able to record imagery. Editors,
+FIGURE 8.2
+One method of deciding shot length is to talk out the basic description of the shot content. If your
+eyes and brain require that much or that little time to digest the image, then most viewers will comprehend the
+visuals at about the same rate.
+
+--- Page 251 ---
+234
+Grammar of the Edit
+practicing the continuity style, must make sure that the shots that they use in the final
+edited version stay on the correct side of the line and therefore maintain the established
+screen direction for the scene.
+Crossing the line results in a visual contradiction for the audience. They are confronted
+with a different viewpoint of the action as screen direction is reversed and this will
+change their perception of what is happening. It will, in essence, flip the orientation of
+left and right within the film space.
+For example, if a car is traveling from right to left across the screen in Shot A, then the
+action line becomes the direction of movement (
+Figure 8.3
+). If another shot is taken from
+the other side of the line, and that shot is then cut next as Shot B, the car will appear to
+be going from left to right as if it immediately reversed its screen direction. In the film’s
+reality, of course, the car is actually going the same way all of the time. Cutting these
+two shots together, the first from one side of the line and the second from the other, will
+break the visual flow and the viewer may become momentarily confused and ask, “Why
+is the car now going the opposite way?”
+Perhaps an insert shot of a police car chasing the hero’s car could be placed between
+Shot A and Shot B to break up the screen direction mismatch. The production team may
+have also recorded a “neutral” shot, such as the camera seeing the driver from the front
+FIGURE 8.3
+The camera placement from Shot A establishes the axis of action and the subsequent screen
+direction for the moving vehicle. When the camera is mistakenly moved to the opposite side of the action line,
+Shot B records the vehicle’s movement again, but will reverse screen direction when edited together with
+Shot A. Edit shots that have respected the 180-degree rule when assembling coverage for a scene.
+
+--- Page 252 ---
+Select the Appropriate Form of Edit Transition
+Chapter Eight  |  Concluding Thoughts
+235
+of the car through the windshield, or maybe the camera was positioned in the backseat
+looking over the driver’s shoulder out the front window. Jumping the line is neutralized.
+Modern viewers of motion imagery are rather adept at assessing visual information,
+so this type of screen direction shift may not stop them in their tracks. However, even
+a brief brain “glitch,” such as that caused by having to account for the car’s change of
+direction, can lift the viewer out of the immersive viewing experience. And that is some­
+thing that we, as editors, want to avoid.
+The editor should only select shots from one side of the action line unless the line is
+seen to change – for example, if the car changes direction on screen during one of the
+shots, if a driver’s point of view (POV) from inside the car is shown, or if the car exits a
+shot and then a new, wider re-establishing shot is cut in.
+The line also exists for people. A two-shot will establish frame left and frame right,
+therefore also establishing screen direction, look room, and lines of attention for the
+two characters. In
+Figure 8.4
+, Character A is looking toward frame right and Character
+B is looking toward frame left. Any coverage single shot, such as a medium shot or a
+medium close-up, should keep the characters on the same sides of the screen and look­
+ing in their appropriate directions. The two shots would edit together well.
+However, if one of the shots – perhaps the single shot of Character B – was shot from
+the opposite side of the established line, then that person would also appear to be
+looking toward frame right (
+Figure 8.5
+). Clearly, with both characters looking right, they
+would appear to be talking to some unseen third person just off screen. It would not
+make sense to the audience, who would only be able to account for the two characters.
+To follow the traditional guidelines of continuity editing, both shots (of Characters A and
+B) should come from the established side of the action line, and within the 180-degree
+arc – not one from each side. Shooting from anywhere around the talent and editing
+from anywhere around the talent can and are being done all of the time, but it may only
+work if it is appropriate for your motion picture’s style of editing.
+Select the Appropriate Form
+of Edit Transition
+If a straight cut does not create a successful transition between two shots, then it is
+very unlikely that a dissolve or a fade will make it look better. A bad dissolve is no better
+than a bad cut. Depending on the type of motion media project being edited, it might be
+possible to use a wipe to make an edit work at an otherwise “sticky” cut point. If a wipe
+
+--- Page 253 ---
+236
+Grammar of the Edit
+is not appropriate for the show, then you are back to square one. Of course, different
+genres of visual media call for different treatments at transitions. You will find, at times,
+that certain edits will just not work.
+If two shots will not go together as a straight cut, then they will almost certainly not go
+together as a dissolve. This may be because:
+•	 The angles are too similar
+•	 The continuity is mismatched
+•	 There is no new information
+•	 There is no motivation
+•	 The shot compositions are conflicting
+•	 There is a combination of the above
+FIGURE 8.4
+Shots that respect the action line for people will cut well together. Screen direction is maintained
+for Character A and Character B.
+
+--- Page 254 ---
+Select the Appropriate Form of Edit Transition
+Chapter Eight  |  Concluding Thoughts
+237
+There is very little an editor can do to improve this because most of the time the fault
+lies within the production footage.
+For example, the action line has been mistakenly crossed in the shots in
+Figure 8.5
+.
+Obviously, Character B is on the wrong side of the frame. As a cut from one shot to the
+other, there will be a blatant jump. It will jar the audience visually. The technical dis­
+junction between the composition of the two images will cause a narrative interruption
+for the viewer and it will not flow smoothly as intended or needed. Clearly, the edit as
+a cut would be incorrect. If, however, you are condensing time during an event where
+a straight cut would cause a jump cut, then the audience would be more accepting of
+a dissolve on this occasion. For example, one camera angle covers a student taking a
+difficult exam in a classroom. The video source clip lasts 12 minutes – way too long.
+FIGURE 8.5
+Shots that do not respect the action line for people will not cut well together. Screen direction is
+reversed for Character B.
+
+--- Page 255 ---
+238
+Grammar of the Edit
+You must cut it down into shorter, digestible chunks, but rather than having jump cuts
+at the transitions in this brief montage, you opt to add dissolves, making the otherwise
+jumpy edits appear smooth and understandable to the audience. Of course, the jump
+cut version can imply a sense of discomfort and agitation on the part of the exam taker,
+while the dissolve version will underscore the extreme length of time necessary to com­
+plete this difficult task.
+A similar issue is found in the over-the-shoulder (OTS) shots in
+Figure 8.6
+. If the editor
+were to treat this transition between these shots as a dissolve, the edit would be as
+equally confusing for the viewer. First, the faces of the man and the woman would
+superimpose over one another during the dissolve, which would make the viewer
+wonder whether this visual treatment were somehow symbolic of the couple’s union, or
+perhaps there is some supernatural activity at play, etc. Second, it would be extremely
+rare for an editor to use a dissolve during any traditionally edited back-and-forth dia­
+logue scene. There is no reason for it – it just does not make sense; and that may be your
+creative intention behind making such a visually confusing edit transition. Sometimes
+turning convention on its head is the best way to express your creative vision – and
+sometimes it is not.
+If an edit should be a straight cut and it fails as such, then the failure might be
+compounded by the use of a dissolve – or other sorts of inappropriate transition
+effects.
+FIGURE 8.6
+The incorrect framing of coverage shots will not work as a straight cut and it is made more
+complicated and questionable by the use of a dissolve.
+
+--- Page 256 ---
+Editing Is Manipulation
+Chapter Eight  |  Concluding Thoughts
+239
+Editing Is Manipulation
+The very nature of the process – constructing a story from separate and potentially
+unrelated sources – is very manipulative. Top that with the goal of providing a particular
+experience to the audience and it seems like all you are doing is manipulating something
+or someone. But it’s all for a good cause.
+A core goal with fictional narrative motion pictures, as opposed to informational and
+certain fact-based, educational, non-fiction programming, is to engage the audience, get
+them to care about the lives of others, and have them willingly suspend their disbelief
+in the actions and events that they experience on screen. The content of the shots that
+you edit together, the pacing that you provide to those clips, and the sounds and music
+that you lay underneath the imagery all lead to mental, emotional, and, often, physical
+reactions in the viewer. It’s part of why people go to the movies and watch television: To
+be transported somewhere else, to relate to or even care about other “people,” and to
+have their emotions manipulated for a short time in a controlled, safe way. When all of
+the sources of motion picture creation come together in the right way (story, shots, per­
+formance, editing, titles, music, etc.), they will combine to make something very special.
+Edit for the emotional experience, and you will win over your audience.
+The Role of an Assistant Editor
+As with many trades over the centuries, knowledge is passed down from the more
+experienced editor to the apprentice or assistant editor. One day, the assistant knows
+enough and has proven himself or herself skilled enough to branch out on his or her own
+and become a full-time editor. Many who start out in the field of video editing get their
+first job as an assistant editor and work their way up from there.
+Responsibilities for assistants can vary widely depending on the type of show produced,
+the size of the budget, the type of post-production facility, etc. Generally speaking, the
+assistant is assigned to an editor or an edit suite (the physical room where the editing
+process takes place). He or she may be responsible for acquiring the raw footage, set­
+ting up a project in the editing software, capturing the picture and sound files onto the
+computer and media drives, organizing the bin or folder structure within the project, and
+helping the editor to output any final versions of the edited program for approval copies
+or eventual mastering of the completed product. The assistant may even get to take a
+first pass at a pre-edit version of a scene or sequence for the full-time editor to polish –
+but this is usually done during off hours such as overnights and weekends.
+
+--- Page 257 ---
+240
+Grammar of the Edit
+There are numerous nitty-gritty details that go along with any editing facility, such as
+standardized naming conventions, particular media formats or media drive allocations,
+etc. The assistant editor works with others behind the scenes, as well as in the edit
+suite, to keep the post-production workflow smooth and easy for the editor. This way,
+the editor can perform the edit free from stress or worry about the organizational
+and technical elements and focus more energy on the storytelling aspect of the job.
+Exposure to both sides of the editing process (technical and creative) is a great train­
+ing ground for the assistant. Observe, ask questions at the appropriate moments, and
+practice editing. You will be in a good position to transition into the editor’s chair when
+the time comes.
+It should also be noted that if you are a do-it-all-yourself solo video content creator,
+then you will be your own editing assistant. The upsides are that you can organize
+your project however you wish, make whatever editorial choices that you want, and
+use the editing system during prime daylight hours. The downsides are that you are in
+it by yourself, with no one to learn from, and, perhaps, no one to consult when tough
+choices confront you. Complete freedom can be great, but growth often comes as an
+editor observes alternate ways of accomplishing goals – and this can be achieved in a
+professional environment filled with creative people all engaged in similar video editing
+pursuits. Being your own editor (and assistant) satisfies many content creators, who are
+then, pretty much, their own boss, and joining post-production groups, reading industry
+news, attending workshops, taking additional training courses, etc., can help fulfill some
+of that growth and skill development.
+Editing Is Creating
+As stated earlier in this book, the editor is one of the last people in the creative chain of
+a motion picture’s production. It is his or her job to craft the final version of the program
+from all of the original picture and sound materials provided by the production team.
+Furthermore, it is the editor’s responsibility to make sure that the types of edits fall
+within the accepted grammar of the program’s genre. If the editing style falls outside
+the audience’s traditional understanding, then the program may not be well received.
+The audience simply may not get it.
+Experience in the editor’s chair develops skills, speeds execution, and builds confidence
+across time. This book presents general editing principles, topics, working practices, and
+advice to those who are new to the world of video post-production. These guidelines for
+motion media editing will establish, in you, a solid basis for approaching the editing process.
+
+--- Page 258 ---
+Chapter Eight – Final Thoughts: Key Takeaways
+Chapter Eight  |  Concluding Thoughts
+241
+As you work, you will not only improve your creative expression with the medium, but you
+will expand your abilities as a creative problem-solver. Understanding (and using) the estab­
+lished conventions gives you a baseline, but then it is up to you to study, experiment, and
+innovate – in both your time-based story showing skills and in your familiarity with related
+technologies and industry trends. There is no such thing as perfect editing grammar. Use
+your tools, your instincts, and your unique vision to play – to find new ways of presenting
+visual and aural experiences to your audience. Look upon each edit as an opportunity for
+you to find the most effective and creative way to show your story – whatever it may be. At
+least it is worth a try. If you don’t like the results, the fix is only an “Undo” away.
+Chapter Eight – Final Thoughts:
+Key Takeaways
+No matter what computer software you end up using to perform your digital video edit,
+remember that you are the editor and the software is just the tool that helps you to exe­
+cute your decisions. As an editor, you are, most likely, the last creative person to touch
+the visual and auditory components of a project in a substantial way. As such, you have
+an incredible opportunity to form (or
+re-form
+) the story being told. Whatever you end up
+cutting, you should strive to combine your picture and sound elements in the best way
+possible for that particular genre of motion media and that unique set of video/audio
+content. The shots that you select, the rhythm and pacing of the individual edits, and the
+transition choices that you make should all serve the story well and keep the viewing
+audience engaged, informed, and entertained. In the end, the grammar of the edit is the
+underlying language used to splice it all together.
+Thank you.
+Chapter Eight – Review
+1.
+Good editing often goes unnoticed. This is a compliment, so be happy.
+2.
+Use sound creatively. It can underscore and enhance the visual data or subvert
+it in some ironic way. You will provide the audience with a better multi-sensory
+experience.
+3.
+Keep the viewer interested by providing new visual or aural information in each
+new shot that you edit in a sequence.
+4.
+Find the motivation for each edit. There should be a reason to leave a shot at a
+certain time and a reason to transition into that certain moment at the beginning
+of the next shot when you do.
+
+--- Page 259 ---
+242
+Grammar of the Edit
+5.
+Pacing creates energy in the movie. Use the timings of shots to engage and
+influence your audience and set a good, story-appropriate tempo.
+6.
+Observe the action line by editing material that holds true to the established
+screen direction, lines of attention, and lines of motion.
+7.
+Select the appropriate form of edit transition. Learn when a cut or dissolve or
+wipe is best and know that sometimes nothing may work to your liking.
+8.
+Editing is manipulative in its nature. Cut your movies for emotion and for perfor­
+mance and you will score every time.
+9.
+An assistant editor performs a variety of important and necessary tasks that
+help to make the entire post-production process possible for the editor. Assisting
+an established editor is a great way to learn while you work and to become
+recommended when a new job comes along for you.
+10.
+Learn and understand the basic guidelines and techniques of editing grammar
+and film language, but be prepared to creatively innovate when you know why,
+how, and when to do so.
+Chapter Eight – Exercises
+1.
+Go edit as many projects as you can, learn a lot, and have fun doing it.
+Chapter Eight – Quiz Yourself
+1.
+What is the best job in the world? (Answer: Video editor.)
+
+--- Page 260 ---
+Appendix A
+Helpful Resources for Video Content Creators
+Websites
+www.aotg.com
+www.cined.com
+www.cinematography.com
+www.cinematography.net
+www.colorgradingcentral.com
+www.dofmaster.com
+www.filmmakeriq.com
+www.googleartproject.com
+www.newsshooter.com
+www.premiumbeat.com/blog
+www.theasc.com
+www.videomaker.com
+www.wga.hu/index1.html
+(All website URLs accessible as of January 1, 2023)
+Books
+Cinematography: Theory and Practice Image Making for Cinematographers
+and Directors,
+4th edition,
+by Blain Brown (Routledge, 2022)
+Voice & Vision A Creative Approach to Narrative Film and DV Production,
+3rd edition,
+by Mick Hurbis-Cherrier (Routledge, 2018)
+Grammar of the Shot,
+5th Edition,
+by Christopher J. Bowen (Routledge, 2023)
+DSLR Cinema Crafting the Film Look with Video,
+3rd edition,
+by Kurt Lancaster (Routledge, 2018)
+The Visual Story Creating the Visual Structure of Film, TV, and Digital Media,
+3rd edition,
+by Bruce Block (Routledge, 2021)
+
+--- Page 261 ---
+244
+Appendix A
+|  Helpful Resources for Video Content Creators
+Motion Picture and Video Lighting,
+3rd edition,
+by Blain Brown (Routledge, 2019)
+Light Science and Magic: An Introduction to Photographic Lighting,
+6th edition,
+by Fil Hunter, Paul Fuqua, Steven Biver, and Robin Reid (Routledge, 2021)
+The Art Direction Handbook for Film & Television,
+2nd edition,
+by Michael Rizzo (Routledge, 2015)
+If It’s Purple, Someone’s Gonna Die: The Power of Color in Visual Storytelling,
+by Patti Bellantoni (Routledge, 2005)
+The Screenwriter’s Roadmap: 21 Ways to Jumpstart Your Story,
+by Neil Landau (Routledge, 2012)
+Directing Film Techniques and Aesthetics,
+6th edition,
+by Michael Rabiger and Mick Hurbis-Cherrier (Routledge, 2020)
+Changing Direction: A Practical Approach to Directing Actors in Film and Theatre,
+by Lenore DeKoven (Routledge, 2019)
+Directing the Story: Professional Storytelling and Storyboarding Techniques for Live
+Action and Animation,
+by Francis Glebas (Routledge, 2008)
+The Technique of Film and Video Editing History, Theory, and Practice,
+6th edition,
+by Ken Dancyger (Routledge, 2019)
+FilmCraft: Editing,
+by Justin Chang (Focal Press, 2011)
+Make the Cut: A Guide to Becoming a Successful Assistant Editor in Film and TV,
+by Lori Coleman and Diana Friedberg (Focal Press, 2010)
+The Camera Assistant’s Manual,
+7th edition,
+by David E. Elkins (Routledge, 2020)
+Experimental Filmmaking: Break the Machine,
+by Kathryn Ramey (Focal Press, 2016)
+
+--- Page 262 ---
+Appendix B
+Crew Positions Commonly Needed
+for Motion Media Production
+Assistant Director (AD)
+– Responsible for setting and maintaining the production
+schedule. The assistant director will verify with all departments that they are ready for
+a take, call the actors to the set for the director, and call the roll to begin the recording
+process for a take.
+Boom Operator
+– In charge of holding or rigging a microphone from a boom pole (a tel­
+escoping rod that supports the sensitive microphone suspended over the talent as they
+speak). Works with the sound mixer and camera operator to find the best placement of
+microphones for sound levels and picture integrity.
+Camera Assistant (AC)
+– Technician responsible for all camera equipment (bodies,
+lenses, accessories, batteries, media, etc.). Ensures that everything is clean, cabled,
+and running correctly. During the take, usually controls the follow focus apparatus. Also,
+often is the keeper of the camera report and logs. On smaller productions, the camera
+assistant may also do the head slating of each take for picture and sound.
+Camera Operator
+– In charge of running the camera. Responsible for ensuring proper
+framing and double-checking focus during a shot. Sometimes starts and stops the
+recording process of the camera.
+Digital Imaging Technician/Data Wrangler (Media Wrangler) (DIT)
+– On pro­
+ductions exclusively using digital video cameras that generate media files, the digital
+imaging technician is the person in charge of calibrating the digital imaging sensors of
+the cameras and doing on-set color grading in cooperation with the director of photogra­
+phy. The data wrangler also copies media from camera memory cards, backs them up,
+and transports them to the hard drives of the post-production team. Without film or tape
+original sources, these media files are extremely important, and their careful replication
+and preservation is paramount.
+Director
+– In charge of interpreting the written words of the screenplay story and turn­
+ing them into viewable motion pictures. Responsible for selecting shots and working with
+talent to achieve desired characterizations. Collaborates with many other members of the
+production and post-production teams to realize her or his overall vision for the piece.
+
+--- Page 263 ---
+246
+Appendix B
+|  Crew Positions Commonly Needed for Motion Media Production
+Director of Photography/Cinematographer (DP/DOP)
+– Responsible for creating
+the overall look of the film. Chief member of the camera department. Works with the
+director to select the shots. Creates the lighting scheme for each set-up. Collaborates
+with the electric, grip, and art department heads. Often consults on color correction and
+grading during post-production.
+Dolly Grip
+– A grip specifically assigned to assemble, maintain, and move the camera
+dolly around the film set. May set up and level any tracks or rail needed for the dolly moves.
+Editor
+– The person, during post-production, responsible for editing picture and sound
+elements into the final story that will be experienced by the audience. Depending on the
+project, the editor may also occasionally be on set during production to edit together
+scenes from the digital “dailies” made each day.
+Electric
+– Responsible for running the power lines of electricity to all departments on
+a film set.
+Gaffer
+– Chief electric in charge of the entire electric department. In consultation with the
+director of photography, chooses and sets the lighting fixtures that illuminate the film’s sets
+or locations. Responsible for achieving the desired look and levels of light for exposure.
+Grip
+– Member of the grip department. Grips have many responsibilities and can
+perform many tasks on a film set that involve moving and supporting things.
+Key Grip
+– Chief grip in charge of all grips on the crew. Works closely with the director
+of photography and gaffer to get the necessary support equipment (for camera and
+lighting) placed for each shot.
+Lighting Technician
+– Hoists, strikes, and angles the film lights on set.
+Producer
+– There are several different varieties of “producer” in filmmaking. Their
+responsibilities can vary depending upon which role(s) they are undertaking. It is most
+common for producers to oversee the financing, hiring, scheduling, and logistics of a
+motion media project while also consulting on creative and narrative aspects of the
+production. Producers may also manage the post-production, marketing, and distribu­
+tion phases.
+Production Designer
+– In charge of the design elements of a film’s overall look.
+Generates the concepts for and oversees set design, costuming, make-up, etc.
+Collaborates closely with the director, director of photography, and art director.
+
+--- Page 264 ---
+Appendix B  |  Crew Positions Commonly Needed for Motion Media Production
+247
+Appendix B: Crew Positions Commonly Needed for Motion Media Production
+Screenwriter
+– Writes the screenplay, which is either an original idea or an adaptation
+of an existing property. Not typically involved during the production or post-production
+phases of the project unless rewrites or additional material for the final film is required.
+Script Supervisor
+– Responsible for monitoring each take during production and not­
+ing how closely it follows the written script. Takes notes on all significant aspects of
+the set, props, actions, line delivery, etc. Keeps track of scene and take numbers and
+provides that data to the camera and sound departments for the organization of slate
+information.
+Sound Recordist/Sound Mixer
+– Audio technician in charge of running any audio-
+recording equipment on set. Maintains good levels of sound during recording. Coordinates
+the best microphone placement with the set boom operator.
+
+--- Page 265 ---
+
+
+--- Page 266 ---
+Appendix C
+Practice Script, “Hey. Hey.”
+The following is a very simple short fiction sample script that you may use to practice
+recording coverage of dialogue and action using the shot types (found in
+Chapter Two
+)
+and all of the editing techniques presented throughout the book. It is referred to as a
+“contentless scene,” meaning that it is purposefully vague and does not follow strict
+screenplay formatting so that you may interpret freely and maximize your creativity. You
+will provide the details of who, where, when, why, and how. It may be helpful if you first
+read the script, then make some decisions about who these characters are, what their
+story is, and where and when each moment of dialogue exchange should take place.
+These decisions will then inform how you approach recording and editing the two brief
+scenes. Have fun with “Hey. Hey.”
+CHARACTER A
+Hey.
+CHARACTER B
+Hey.
+CHARACTER A
+How’s it going?
+CHARACTER B
+Good.
+CHARACTER A
+Cool. Cool. Um, listen – I’m really
+sorry about —
+CHARACTER B
+Yeah. It’s no big deal.
+What are you going to do about it, right?
+CHARACTER A
+Right.
+
+--- Page 267 ---
+250
+Appendix C
+|  Practice Script, “Hey. Hey.”
+CHARACTER B
+Well, I’ve got to get going.
+CHARACTER A
+Yeah. Yeah. Me too.
+Character B exits – cut to new location.
+Character B enters followed by Character A.
+CHARACTER A
+Hey. Wait up. You forgot this.
+CHARACTER B
+That’s not mine.
+A few hints about this contentless scene script:
+•	 It should happen in at least two different locations.
+•	 Character A must be sorry about something that can be represented visually,
+in some way, in the scene. (Remember, Show – Don’t Tell.)
+•	 Character A must try to present Character B with some “forgotten” item,
+in either a literal sense or in a figurative or symbolic fashion.
+•	 It will be helpful if you also determine if the scene is to be comedic or dramatic.
+Remember that although the script does not call out locations or specific items, your
+shot list should allow for such things as establishing shots, detail shots, inserts/
+cutaways, and a variety of shot compositions. This variety will provide you plenty of
+editing options during post-production practice.
+
+--- Page 268 ---
+Glossary
+4K
+– A shorthand reference to the 4096
+×
+2160 pixel image of digital cinema projection.
+Also popularized among monitor manufacturers who round-up their 3840
+×
+2160 UHD
+TV resolution.
+4:3
+– The aspect ratio for standard-definition television. Four units wide by three
+units tall – more square in its visual presentation than the widescreen high-definition
+16:9 video display.
+16:9
+– The aspect ratio for High-Definition (HD), Full-HD, and UHD video. Sixteen units
+wide by nine units tall – a widescreen display.
+30-Degree Rule
+– A cousin to the 180-degree rule, this rule suggests that when
+recording coverage for a scene from differing camera angles within the film set, the
+camera should be moved around the 180-degree arc by at least 30 degrees from one
+shot to the next to create enough variation on the angle on action so that the two
+different shots will edit together and appear different enough in their framing. A focal
+length change between set-ups will also help.
+50–50
+– A profile two-shot, typically in a medium shot or closer, where both subjects
+look across the screen at one another. Used especially in dialogue scenes.
+180-Degree Line/Action Line/Axis of Action/Imaginary Line
+– The imaginary line
+established by the sight lines of objects within a shot that determines where the
+180-degree arc of safe shooting is set up for the camera coverage of that scene.
+Traditionally, the camera should not be moved to the opposite side of this action line
+because it will cause a reversal in the established screen direction when the shots
+are edited together. See also
+180-Degree Rule, Sight Line.
+180-Degree Rule
+– In filmmaking, an imaginary 180-degree arc, or half-circle, is estab­
+lished on one side of the shooting set once the camera first records an angle on the
+action in that space. All subsequent shots should be made from within that same
+semi-circle. As screen direction, left and right, for the entire scene is already estab­
+lished, the camera cannot photograph the subject from the other side of the circle
+without causing a reversal in the screen direction.
+Act (noun)
+– Much as in stage plays, in long-form programming (feature films or epi­
+sodic television, etc.), the story is broken down into several major sections known
+
+--- Page 269 ---
+252
+Glossary
+as acts. In fictional narrative filmmaking, a story will traditionally have three acts,
+loosely termed the set-up, the confrontation, and the resolution.
+Action
+– What the director calls out to signify that the acting for the shot being
+recorded should begin.
+ADR (Automated Dialogue Replacement)
+– A process where actors record lines
+of dialogue in a recording studio. Used to replace poor-quality or altogether missing
+production audio. An editor may then use these clean recordings for the actual edit.
+Aesthetics
+– A way of creating and analyzing art and art forms for their beauty.
+Ambience/Atmosphere (sound)
+– The general background sounds of any location
+where a scene for a film is shot. Examples: School cafeteria, football stadium, subway
+car, remote forest.
+Analog
+– Not digital in nature. Composed of or designed with a more free-form variant
+not specifically limited to a single, quantifiable range.
+Angle of Incidence
+– The angle from which incident light falls upon a film set. A
+single lighting fixture directly overhead will have a 90-degree (from horizon) angle of
+incidence.
+Angle of View
+– The field of view encompassed by the light-gathering power of a
+camera’s lens. A wide-angle lens has a wide angle of view. A telephoto lens has a
+narrower angle of view on the world.
+Angle on Action
+– The angle from which a camera views the action on the film set.
+Aperture
+– In motion picture equipment terms, the aperture refers to the iris or flexible
+opening of the camera lens that controls how much or how little light is used to expose
+the image inside the camera. A wide aperture or iris setting lets in a larger amount of
+light. A smaller aperture lets in less light. On many camera lenses, the aperture can
+also be fully “stopped down” or closed all of the way for total darkness on the image.
+Artificial Light
+– Any light generated by a manmade device such as a film light, a desk
+lamp, or a neon sign.
+Aspect Ratio
+– The numerical relationship between the dimensions of width and
+height for any given visual recording medium. In the example 16:9, the first number,
+16, represents the units of measure across the width of a high-definition video frame.
+The second number, 9, represents the same units of measure for the height of the
+same frame.
+
+--- Page 270 ---
+Glossary
+253
+Glossary
+Assembly Edit
+– The phase during the post-production process when an editor first
+assembles the raw footage into a basic story structure.
+Assistant Editor
+– A support position within a post-production environment. The
+duties and responsibilities of an assistant editor change with the complexity of the
+program being edited, the budget, and the facility in which the edit is completed. Gen­
+eral tasks include capturing and organizing footage within an editing project, attend­
+ing to the chief editor’s needs, authoring proof copies for review and approval, etc.
+Atmospherics
+– Any particulates suspended in the air around a film set or location,
+such as fog, mist, or dust, which will cumulatively obscure the distant background or
+“catch” and “show” the light in the air.
+Attention
+– The direction in which a subject looks within the film space. The attention
+of a subject may be drawn by another subject, an inanimate object, or anything that
+attracts his or her gaze. An imaginary line connects the eyes of the subject and the
+object of his or her attention and, most often, the audience will trace this line to also
+see what the subject is observing. See also
+Sight Line.
+Audio Mix
+– The process of blending together the many different audio tracks used
+in an edited program such that their levels (volumes) work appropriately together.
+Spoken dialogue, voice-over narration, music, sound effects, etc., are all blended so
+they sound good with one another under the picture track.
+Axial Edit
+– Cutting two shots together that view the subject from the exact same angle
+on action but only change the magnification of the subject. See also
+Cut-In, Punch-In.
+Background
+– The zone within a filmed frame that shows the deep space further away
+from the camera. The background is often out of focus, but serves to generate the
+ambience of the location.
+Back Light
+– A light used on a film set placed behind an object but pointed at its backside.
+It generally serves to help to separate the object from the background by providing a rim
+or halo of light around the edges of the body, head, and hair. It may also illuminate the
+reflective surfaces around the subject such as wet pavement or polished floors.
+Back Timing
+– Laying in audio from a known and desired end point with a yet-to-be-
+determined starting point in your program.
+Beat
+– A moment in time. A pause of no precise timing but appropriate for the needs
+of the edited piece. When strung together, several beats can account for the editor’s
+gut instinct in proper timing of shots, titles, transition effects, etc.

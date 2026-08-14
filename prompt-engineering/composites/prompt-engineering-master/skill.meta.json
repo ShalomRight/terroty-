@@ -1,0 +1,15 @@
+{
+  "slug": "prompt-engineering-master",
+  "version": "1.0.0",
+  "tier": "composite",
+  "domain": "prompt-engineering",
+  "status": "active",
+  "tags": ["prompting", "optimization"],
+  "agents": ["creative-director"],
+  "requires_skills": ["mcsla-assembler"],
+  "requires_tools": [],
+  "requires_kbs": [],
+  "prompt_library": null,
+  "created": "2026-07-07",
+  "updated": "2026-07-07"
+}

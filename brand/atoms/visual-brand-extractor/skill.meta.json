@@ -1,0 +1,13 @@
+{
+  "id": "visual-brand-extractor",
+  "title": "Visual Brand Extractor",
+  "tier": "atoms",
+  "domain": "brand",
+  "status": "active",
+  "endpoint": "https://rendr-mcp-app-dis5.vercel.app/mcp",
+  "tool_binding": "rendr_extract_brand_signals",
+  "agents": [
+    "Agent 1 (Research Agent)"
+  ],
+  "description": "Extracts color palettes, typography, and aesthetic style cues from brand assets."
+}

@@ -1,0 +1,28 @@
+{
+  "source_file": "/Users/shalomsutherland/Documents/Books2Skill/books/Sanet.st_Building a StoryBrand 2.0 - Donald Miller.pdf",
+  "filename": "Sanet.st_Building a StoryBrand 2.0 - Donald Miller.pdf",
+  "format": "pdf",
+  "extraction_method": "PyPDF2",
+  "extraction_mode": "text",
+  "file_size_mb": 5.26,
+  "pages": 228,
+  "chars": 391985,
+  "words": 68874,
+  "estimated_tokens": 91832,
+  "estimated_tokens_human": "~91K",
+  "output_text": "/Users/shalomsutherland/Documents/Books2Skill/analysis/full_text.txt",
+  "chapters_detected": 23,
+  "chapter_headings_sample": [
+    "1. The Key to Being Seen, Heard, and Understood",
+    "2. The Secret Weapon That Will Grow Your Business",
+    "3. The Simple SB7 Framework",
+    "4. A Character",
+    "5. Has a Problem",
+    "6. And Meets a Guide",
+    "7. Who Gives Them a Plan",
+    "8. And Calls Them to Action",
+    "9. That Helps Them Avoid Failure",
+    "10. And Ends in a Success"
+  ],
+  "has_toc": false
+}

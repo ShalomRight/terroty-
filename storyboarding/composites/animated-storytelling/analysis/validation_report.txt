@@ -1,0 +1,33 @@
+============================================================
+IMAGE REFERENCE VALIDATION REPORT
+============================================================
+Total references found: 22
+  PASS: 22
+  FAIL: 0
+
+[PASS] chapters/ch01-pre-production.md: images/page_010_img_01.jpg
+[PASS] chapters/ch01-pre-production.md: images/page_012_img_01.jpg
+[PASS] chapters/ch02-storytelling.md: images/page_021_img_01.jpg
+[PASS] chapters/ch02-storytelling.md: images/page_026_img_01.jpg
+[PASS] chapters/ch03-storyboarding.md: images/page_037_img_01.jpg
+[PASS] chapters/ch03-storyboarding.md: images/page_042_img_01.jpg
+[PASS] chapters/ch04-color-sense.md: images/page_051_img_01.jpg
+[PASS] chapters/ch04-color-sense.md: images/page_059_img_01.jpg
+[PASS] chapters/ch05-weird-science.md: images/page_063_img_01.jpg
+[PASS] chapters/ch05-weird-science.md: images/page_074_img_01.jpg
+[PASS] chapters/ch06-sound-ideas.md: images/page_077_img_01.jpg
+[PASS] chapters/ch06-sound-ideas.md: images/page_080_img_01.jpg
+[PASS] chapters/ch07-design-wonderland.md: images/page_088_img_01.jpg
+[PASS] chapters/ch07-design-wonderland.md: images/page_090_img_01.jpg
+[PASS] chapters/ch08-technique.md: images/page_098_img_01.jpg
+[PASS] chapters/ch09-animate.md: images/page_110_img_01.jpg
+[PASS] chapters/ch09-animate.md: images/page_118_img_01.jpg
+[PASS] chapters/ch10-show-and-tell.md: images/page_119_img_01.jpg
+[PASS] patterns.md: images/page_012_img_01.jpg
+[PASS] patterns.md: images/page_059_img_01.jpg
+[PASS] patterns.md: images/page_074_img_01.jpg
+[PASS] patterns.md: images/page_080_img_01.jpg
+
+============================================================
+ALL REFERENCES VALID ✓
+============================================================

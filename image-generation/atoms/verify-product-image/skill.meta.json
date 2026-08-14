@@ -1,0 +1,13 @@
+{
+  "id": "verify-product-image",
+  "title": "Product Image Verification & QC",
+  "tier": "atoms",
+  "domain": "image-generation",
+  "status": "active",
+  "endpoint": "https://rendr-mcp-app-dis5.vercel.app/mcp",
+  "tool_binding": "rendr_save_brand_data",
+  "agents": [
+    "Agent 8 (Evaluation Agent)"
+  ],
+  "description": "Audits generated imagery against brand axioms, label readability, and optical realism."
+}

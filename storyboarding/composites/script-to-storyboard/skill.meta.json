@@ -1,0 +1,13 @@
+{
+  "id": "script-to-storyboard",
+  "title": "Script to Storyboard Studio",
+  "tier": "composites",
+  "domain": "storyboarding",
+  "status": "active",
+  "endpoint": "https://rendr-mcp-app-dis5.vercel.app/mcp",
+  "tool_binding": "rendr_generate_shotlist",
+  "agents": [
+    "Agent 6 (Storyboard Artist)"
+  ],
+  "description": "Converts 30s/60s scripts into 4-act storyboards with C/S/P manifest, color scripts, and animatic timings."
+}

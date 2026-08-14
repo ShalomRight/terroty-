@@ -1,0 +1,13 @@
+{
+  "id": "negative-prompt-builder",
+  "title": "Negative Prompt Builder (Anti-Pattern Bank)",
+  "tier": "atoms",
+  "domain": "image-generation",
+  "status": "active",
+  "endpoint": "https://rendr-mcp-app-dis5.vercel.app/mcp",
+  "tool_binding": "rendr_assemble_mcsla_prompt",
+  "agents": [
+    "Agent 4 (Creative Director)"
+  ],
+  "description": "Injects category-specific negative exclusions to prevent AI slop, plastic textures, and anatomy errors."
+}

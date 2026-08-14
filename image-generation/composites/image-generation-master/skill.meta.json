@@ -1,0 +1,13 @@
+{
+  "id": "image-generation-master",
+  "title": "Image Generation Master Composite",
+  "tier": "composites",
+  "domain": "image-generation",
+  "status": "active",
+  "endpoint": "https://rendr-mcp-app-dis5.vercel.app/mcp",
+  "tool_binding": "rendr_generate_image",
+  "agents": [
+    "Agent 5 (Visual Production)"
+  ],
+  "description": "Dispatches high-fidelity text-to-image jobs to WaveSpeed (GPT Image 2, Seedream Pro) with S3 storage mirroring."
+}

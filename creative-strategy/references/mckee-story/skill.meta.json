@@ -1,0 +1,14 @@
+{
+  "id": "mckee-story",
+  "title": "Robert McKee Storynomics & Expectation Gaps",
+  "tier": "references",
+  "domain": "creative-strategy",
+  "status": "active",
+  "endpoint": "https://rendr-mcp-app-dis5.vercel.app/mcp",
+  "tool_binding": "rendr_generate_brand_script",
+  "agents": [
+    "Agent 2",
+    "Agent 3"
+  ],
+  "description": "Beat logic, expectation gaps, scene turning points, and narrative arcs."
+}

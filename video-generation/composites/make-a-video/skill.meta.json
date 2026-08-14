@@ -1,0 +1,13 @@
+{
+  "id": "make-a-video",
+  "title": "Website to HyperFrames Video",
+  "tier": "composites",
+  "domain": "video-generation",
+  "status": "active",
+  "endpoint": "https://rendr-mcp-app-dis5.vercel.app/mcp",
+  "tool_binding": "rendr_generate_video",
+  "agents": [
+    "Agent 7 (Cinematic Director)"
+  ],
+  "description": "Converts landing pages and website screenshots into animated video ads."
+}

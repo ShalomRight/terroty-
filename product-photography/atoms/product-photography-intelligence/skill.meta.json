@@ -1,0 +1,13 @@
+{
+  "id": "product-photography-intelligence",
+  "title": "Product Photography Intelligence (Aristotelian Laws)",
+  "tier": "atoms",
+  "domain": "product-photography",
+  "status": "active",
+  "endpoint": "https://rendr-mcp-app-dis5.vercel.app/mcp",
+  "tool_binding": "rendr_assemble_mcsla_prompt",
+  "agents": [
+    "Agent 4 (Creative Director)"
+  ],
+  "description": "Governs gaze direction, surface physics, 1/60s motion blur, and anti-stock friction."
+}

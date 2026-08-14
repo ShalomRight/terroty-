@@ -1,0 +1,618 @@
+=== CH10: The Director’s Cut (Pages 235-250) ===
+
+220
+
+Chapter 10 ◆ The Director’s Cut
+
+However, because of the explosion of storytelling commercials and
+the  simultaneous  (though  not  necessarily  combined)  increase  in
+visual  effects, more  and  more  directors  are  being  invited, if not
+required, to take part in the post production. For storytelling and
+dialogue commercials, it makes a lot of sense to have the director
+there to see his vision through to the end. For effects-heavy spots,
+only  the  director  can  guide  the  effects  artists  through  his  vision
+(and this can take months). But when you’re dealing with product
+shot-driven spots or action car commercials, the director’s input is
+not as necessary.
+
+It  is  pretty  common, though, that  the  director  does  the  director’s
+cut, which is the best rendition of his vision and hopefully the com-
+mercial. This is not like the director’s cut of a feature film, which is
+usually  much  longer  than  the  original  version. The  commercial
+director’s cut has to be in the right time frame and fulfill all the nec-
+essary requirements. There may be a version of the commercial that
+you cut for your reel. That is also referred to as the director’s cut,
+and it can be, and usually is, longer than the on-air version.
+
+Strike the Balance
+
+Here  is  agency  producer  John  van  Osdol’s  answer  to  the  question  of
+whether or not he wants the director involved in post:
+
+Absolutely. The director is part of the expanded creative team.
+The director should be involved with seeing his vision through to
+the end. This works best when the director truly understands the
+balance of art and commerce within advertising to ensure that
+the final ad communicates the message well and actually sells.
+Many  directors  can  get  frustrated  during  post  because  of  the
+many compromises that can occur (longer product shot, anyone?),
+usually  shorting  the  “art”  portion  of  the  balance.  However,  a
+director’s  passion  can  have  wide  influence,  and  can  help  con-
+tinue the evolution of the creative through to the finish.
+
+
+
+The Lab
+
+221
+
+simply  means  that  you  are  not  working
+
+In general, you can divide post production into the offline phase and
+the  online  phase. Offline
+with final-quality footage. Not only are you working with roughly
+transferred dailies, but also with footage that is often highly com-
+pressed  from  low-quality  videotape. Online means  that  you  are
+compiling  the  images  for  the  final  product—the  master  tape  that
+will actually go on air.
+
+Project by Project
+
+Agency  producer  Kelly  Trudell  has  this  to  say  about  the  director’s
+involvement in post:
+
+It really depends on the project. Usually, I do want the director’s
+input on the post. However, it sometimes depends on where we
+do the post work and the schedule. Occasionally, the timing of a
+project won’t allow it. And, of course, a heavy effects project typ-
+ically requires the director to see it through from start to finish.
+
+The differences are that in offline you work with a whole lot more
+footage, which  translates  into  higher  costs—meaning  more  film-
+to-tape  transfer, more  disk  space  for  editing, and  more  hours  to
+log. The machines used, however, are much cheaper than in online.
+The focus in offline is the edit.
+
+In online, the focus is to finalize that edit in its highest image qual-
+ity  and  with  all  the  elements  from  different  sources. More  about
+that in the next chapter. In this chapter, I will describe the process
+through the director’s cut, simply because that is where the direc-
+tor may check out and the agency takes over.
+
+The Lab
+In post production, many processes run simultaneously. Post starts
+with the wrap of production. While everyone else is going home to
+catch some rest, the 2nd assistant cameraman, the loader, or some
+underpaid production assistant is off to the lab to drop off the film
+for processing.
+
+
+
+222
+
+Chapter 10 ◆ The Director’s Cut
+
+Captain EO
+
+The  loader, or  whoever  else  is  in  charge  of  the  film  and  magazines,
+carries a great responsibility. Any mistake in loading might not be visible,
+under some circumstances, until the film is developed and transferred. In
+other words, the shoot is long done, and the negative may be unusable.
+
+During my time in film school, an AC once loaded an Eclaire magazine
+incorrectly—the film had the emulsion side out (which means the stock
+ran through the camera normally, except that the side exposed to the
+light  was  not  light-sensitive, but  rather  opaque). He  did  that  for  the
+entire  shoot, thinking  that  he  was  loading  it  correctly. After  develop-
+ment, all  they had was black film. Ever since, that AD’s nickname  has
+been Captain EO—for Emulsion Out.
+
+If you  are  shooting  on  film  (and  most  commercials  are  shot  on
+35mm), then your film negative has to be developed in a lab. This
+process  runs  automatically, and  you  usually  don’t  have  to  think
+twice about it. However, there are certain techniques that you can
+use  to  change  and  enhance  the  look  of your  footage. Be  careful,
+though, as these techniques may not be reversible. Once you have
+treated the negative, the process cannot be undone. A safer option
+is to re-create the same effect digitally, although any purist will tell
+you  that  it  is  simply  not  the  same. If you  are  considering  any  of
+these  techniques, it  is  advisable  to  shoot  tests  and  work  in  close
+cooperation with the lab.
+
+Push Processing
+In push processing, the film’s development time is increased. The
+negative travels longer through the chemical bath, thus resulting in
+greater  density. This  is  generally  used  to  correct  underexposed
+footage, but it also results in a grainier look, which may be a cre-
+ative choice.
+
+
+
+The Lab
+
+223
+
+Pull Processing
+Pull processing is pretty much the opposite of push. If film is over-
+exposed, it can be developed for a shorter time than usual and thus
+reduce the overexposure. However, you also lose contrast.
+
+Skip Bleach/Bleach Bypass
+The film stock contains silver, which is removed in the laboratory
+in  a  process  called  bleach. If this  process  is  skipped  or  reduced,
+some of the silver is retained, resulting in a specific look called skip
+bleach or bleach bypass. The result is that the contrast is increased,
+and the colors are desaturated. While this process can be used in
+several stages of film production (negative, intermediate positive,
+duplicate  negative, final  print, or  a  combination  of these  stages),
+commercials tend not to go farther than the original negative, after
+which the footage is transferred to tape.
+
+Let’s Get Dirty
+
+I was supervising a telecine session in London once when a director/DP
+team next door took all their negatives out to the street and unrolled
+them. They literally stepped on them and pulled them under the soles of
+their shoes, foot by foot. Obviously, they wanted to scratch and deterio-
+rate the film to give it a cool look. The director ran down the street with
+400 feet of film trailing behind him. After they had rolled it all back up,
+they demanded that now it must be transferred with “organic and real-
+istic” scratches.
+
+The only problem was that the telecine operator certainly wasn’t going
+to  let  dirty  and  dusty  film  run  through  his  expensive  machine. So  the
+director and DP had to go to a lab and get it re-cleaned. But the lab said
+they would only clean it as the last footage on the last day before the
+chemical change (labs change their development chemicals once a week,
+and the cleaning baths are part of that), because they didn’t want the
+dirt to compromise anyone else’s footage.
+
+
+
+224
+
+Chapter 10 ◆ The Director’s Cut
+
+Depending  on  the  stage  of the  film, the  effects  are  different.
+Applied to the original camera negative, the process will result in
+blown-out highlights, higher contrast, and more grain. If you want
+to achieve results associated with the other stages, you have to cut
+the  negative  after  you  finish  the  offline  edit  and  go  through  the
+process of film printing.
+
+Dailies
+Most of the time, your negative will be processed and readied for
+dailies  transfer. This  means  each  lab  roll  is  specially  cleaned  to
+achieve the best results in telecine. The dailies are, of course, what
+you  edit  with. While  the  transfer  of the  negative  to  videotape  is
+usually  a  routine  process, nevertheless, it  can  have  huge  conse-
+quences for you.
+
+Again, the  dailies  are  the  footage  you  will  be  editing  with. That
+means  the  agency  and  the  client  will  get  to  see  many  of these
+dailies. Unfortunately, they may fall in love with the look that’s set
+during the dailies transfer. And then you’re stuck with it, and all the
+“great look” ideas you had are no longer an option.
+
+Back to the Backup
+
+On a recent project, we had done a “normal” one-light for the offline cut
+and much more intense select takes with fairly wild colors. The agency
+simply didn’t want it to look like anything else at first, and it certainly
+didn’t. I was very happy with the look, but the agency grew more and
+more uncomfortable, feeling they had stuck their necks out too far. We
+finally  ended  up  going  with  the  one-light  footage  that  we  had  luckily
+transferred onto DigiBeta as well. We were able to color-correct in online
+without having to do another third telecine session.
+
+There are a few different options for the dailies process, which I will
+describe later. But if you are doing a one-light transfer, it is advis-
+able to give the dailies transfer operator very clear directions. I can’t
+
+
+
+Dailies
+
+225
+
+tell  you  how  often  I  have  had  to  fight  for  my  visual  intentions
+because someone had color-corrected my footage with a completely
+different sense of style and taste. As for dailies and the final setting
+of the look, there are a few different possibilities.
+
+One-Light
+In  a  one-light, there  are  actually  two  telecine  sessions. The  first
+telecine is called a one-light, which is an old term from movie times
+when  negative  film  was  printed  to  positive  film  for  editing. Since
+there is usually a lot more footage than what actually ends up in the
+film, it makes no sense to color-correct every foot of it to perfection.
+
+Rather, in  the  one-light  process, the  operator  sets  the  exposure,
+contrast, and color balance to a medium setting, and pretty much
+lets  everything  run  through  at  the  same  values. The  DP  or  the
+director may actually have given the colorist more specific notes,
+like “Make it cooler” or “Make it contrasty.”
+
+In any case, a one-light is not the final look. It’s working footage,
+which is usually transferred to low-grade videotape with a window
+in the image that shows the time code and key frame information.
+
+After  the  editing, there  are  only  30  seconds  of footage  that  are 
+actually in the commercial (depending on the length, obviously).
+A  second  telecine  session, called  select  takes, is  then  booked  in
+which only those 30 seconds
+thing is scrutinized to the tiniest detail. A lot more work is being
+put into each shot in this very expensive process. More about that
+in the next chapter.
+
+are transferred again. This time every-
+
+Safety One-Light 
+This  is  a  fairly  recent  addition  to  this  process. Everything  is  the
+same  as  the  one-light  process  mentioned  previously, except  that
+parallel to the low-grade video, a high-grade digital videotape runs
+at the same time and records the entire footage, but without a time
+code window (also called “c lean”).
+
+
+
+226
+
+Chapter 10 ◆ The Director’s Cut
+
+Thus, on  the  morning  of the  edit, the  editor  has  both  low-grade
+video to edit with and a high-grade digital tape for safety, and pos-
+sibly to skip the select-takes telecine. If time is of the essence and
+the commercial needs only moderate color correction (like many
+storytelling commercials do), then the grading can actually be done
+in the online process on a digital editing machine.
+
+The reason this process is so new is that color correction on online
+machines has gotten a lot better over the past few years. However,
+there  are  obvious  drawbacks: The  sharpest, highest-resolution
+image  with  the  most  color  and  contrast  information  is  the  film
+negative. In a telecine bay, that is your basis.
+
+If you do color correction on the online machine, the basis is the
+digital videotape from the one-light telecine, and thus it is vastly
+inferior. Again, because  of the  quality  of film  stock  and  digital
+transfer, as well as online machines, this has nevertheless become a
+viable option for many projects. Don’t forget that telecine with a
+good  operator  is  very, very  expensive, so  the  budgetary  savings
+could be substantial.
+
+CASE STUDY
+
+High-Quality Dailies
+
+On the Ford project, we decide to do a safety one-light, hoping that
+the quality of the one-light is sufficient to do only one pass. The rea-
+son for this is primarily the extremely short post schedule.
+
+When the dailies come back, the word is that they are very warm
+in  color  with  lots  of  red  and  yellow  chroma  in  the  image. This  is,
+however, fairly easy to correct. The footage is being loaded into the
+Avid  at  Boxer  Films  where  the  editor  Rob  Groenwald  will  start
+working ASAP.
+
+
+
+Let the Editor Have a Look
+
+227
+
+Transfer All
+This option is often used if there is not that much footage to trans-
+fer. Basically, the  one-light  is  skipped, and  the  entire  footage  is
+transferred  in  a  supervised  telecine  session. The  final  look  is  set
+here—before editing.
+
+The advantage is that the offline edit, or rough cut, already looks
+pretty close to the final image, albeit at a lower resolution. Often,
+there  will  be  a  tape-to-tape  color  correction  after  the  online, in
+which the final touch is added. A tape-to-tape, however, is not as
+powerful as a film-to-tape telecine.
+
+Let the Editor Have a Look
+Once  the  dailies  are  transferred, they  are  delivered  to  the  editing
+house for cutting. Generally, there are a number of different paths
+your editing process can take, depending as much on the routine of
+a production company, agency, or post production house as on the
+project’s parameters. Avid is the standard platform in commercial
+editing. However, there are other platforms that work just as well
+and  may  have  slightly  different  features. These  range  from  Final
+Cut Pro to Lightworks.
+
+Whichever  system  you  use, you  will  probably  be  working  with  a
+low-quality image on a digital editing system. But it’s not about the
+system, it’s about the editor—he is the one who will make the cut
+work, sometimes create a little magic, or even save a project when
+things go wrong.
+
+Usually, the editor has not been part of the production. He has not
+seen any of the footage, and he has not been present at conversa-
+tions with the agency. This is actually a very good thing. The editor
+is in the unique position to look at the footage with a completely
+fresh eye. The images speak to him without the baggage of know-
+ing what it took to get them. He is unconditioned to the problems,
+troubles, changes, ideas, or  chance  attached  to  each  shot. To  the
+editor, it is only an image.
+
+
+
+228
+
+Chapter 10 ◆ The Director’s Cut
+
+As the director, you often have a certain order of shots in mind to
+tell  the  story. But  the  editor  may  see  two  shots  and  edit  them
+together in a way you have not anticipated. The editor may think
+a shot that you didn’t like works as a reaction shot. In his initial
+look  at  the  footage, the  editor  creates  entirely  new  relationships
+between  shots  in  his  head, because  he  is  not  locked  in  to  your
+order. No  shot  lives  on  its  own. It  is  usually  dependent  on  the 
+context  of the  other  shots. Thus, if your  sequence  of shots  was 
+1-2-3-4-5-6, the editor may cut it 5-4-2-3-1-6, thereby creating new
+relationships, connections, associations, and meaning between the
+individual frames.
+
+For  this  reason, you  might  want  to  let  the  editor  work  initially
+without  your  input. This  is  sometimes  a  luxury, particularly  on
+tight schedules. But it’s a huge advantage to see someone’s neutral
+reaction to the images you have created.
+
+The editor takes the footage, the script, and the board. In a day or
+so, he assembles a rough cut, or even several versions, and then you
+join him to take a look. As I said, editors often come up with amaz-
+ing new ideas, which may or may not be right for the spot. But in
+any case, an editor’s input can help you think in new ways about
+your own shooting board.
+
+The editor, by the way, is one of your most important crew mem-
+bers, for all these reasons—and for a lot of other reasons. Too many
+people  see  editors  as  operators  who  press  buttons. You  need  to
+work with an editor you like, one you can talk freely with, and one
+who  feels  he  can  tell  you  what  he  thinks. The  editor  is  the  most
+important bounce board for you at this point. He’ll ask you ques-
+tions, such  as: “How  about  this?” “What  about  this  shot?” “What
+about this reaction?”
+
+Remember that a film or a commercial is made three times. First, it’s
+written, then  shot, and  finally  edited. You  can  forget  all  the  work
+you’ve done before, because now all you’ve got is the footage at hand.
+It’s a limited supply of images, but they are your raw material.
+
+
+
+It’s Your Vision
+
+229
+
+It’s Your Vision
+The director’s cut should be the expression of your fullest and best
+vision. Use the best takes and work on nuances that are important
+to you. Create your story. You will now find out if your initial beat
+breakdown works as well as you thought it would.
+
+Moment by moment, you can chisel out the timing, the joke, the
+drama. You may have had a very clear previsualized idea of the cut.
+But things may have changed during the shoot. Now is the time to
+go through the variations. Which reaction is the best? Too much,
+too  little?  Is  this  shot  needed? What  does  it  say?  Does  it  take  too
+long to get to the main turning point? 
+
+I usually have a pretty good idea of where I want to go with the edit.
+But I’m frequently surprised by editors. If I come in and see some-
+thing really great, I would be foolish not to consider it for the edit.
+
+Nevertheless, I always try out “my version,” which is the version I
+shot—if only to see whether what I had previsualized works in the
+way  I  intended  it  to  work. It’s  sort  of a  self-check. It’s  a  learning
+experience. It’s always a lesson.
+
+Did I get this or that moment right? Did I need it to tell the story in
+the first place? How was that camera move? Too long? Note to self:
+No more 10-second camera moves in 20-second commercials. All
+that stuff is invaluable. I’d like to think that I’m my own harshest
+critic, although not necessarily in public and with the agency. But I
+certainly work through things with the editor if I know him well.
+
+So, together with the editor, we do a first cut, which is always too
+long. Sometimes  by  a  whole  lot. Then  we  chop  it  down  to  the
+required  time. Obviously, you  must  fulfill  the  parameters  of the
+commercial in terms of pack shots, logos, brand communication,
+and  time  frame. Later, you  may  get  a  chance  to  work  on  your 
+“perfect” director’s cut. It can be longer than the on-air version, and
+you can use it on your reel to feature your directorial talents.
+
+At this early stage of the process, though, your cut is the one you
+want to see on-air.
+
+
+
+230
+
+Chapter 10 ◆ The Director’s Cut
+
+The chopping down is where you have to “kill your babies.” Your
+babies are the shots that you have in the commercial simply because
+you like them, not because they absolutely need to be there. That line
+of dialogue which sounds so cool. The shot that looks so dramatic.
+The 10-second camera move. Time to chop.
+
+CASE STUDY
+
+The Edit
+
+Wednesday, January 4, the day after the shoot. Rob, the editor, has
+done his first pass, and I come in to take a look. The falling-bottle
+section is bumpy, and he didn’t use some of the shots that I liked.
+But, in general, the cut works pretty well. We’re discussing several
+options  for  the  reveal—the  moment  when  we  show  that  the
+climbers are not actually at high altitude.
+
+It could be the bottle hitting the grass, or Paige stepping in, or a
+wide shot. We’re still way long, but right now we’re not concerned
+with that. There is always “air” that can be taken out.
+
+For some reason, the bottle hitting the platform, tumbling, and hit-
+ting the grass is all very complicated and takes a while to develop.
+Time that we don’t have. We opt for a shorter, clearer version where
+the bottle drops out of sight, but we stay on the climbers to see their
+reaction. The shot where they look down (which is the shot where
+the bottle hits the camera lens, but we cut in later) is hilarious.
+
+We let all of the shots run in real time rather than slow motion. It
+just takes too long. A good lesson to learn: There is just not enough
+time in 30 seconds to have four slow motion shots in a story of 13
+or 14 shots.
+
+Our padding is the performance of the two guys as they wake up
+and pull out the bottle. We have a lot of great footage there, but we
+can pretty much cut it to any length we want. We reserve a good 10
+seconds for the two ending shots, which have logos, legal text, and
+voiceover on top.
+
+
+
+Enter: The Agency
+
+231
+
+Enter: The Agency
+Once you achieve a version you like, it’s time for the agency to have
+a look. By the way, if the director is not part of the editing process,
+the agency still goes through much of the same steps with the editor.
+
+The  agency  will  have  yet  another  viewpoint. Again, the  collision
+between  art  and  commerce  takes  place  right  here. Although  the
+agency is generally on the creative side of things, they know that
+their  client  has  parameters  that  need  to  be  met. They  will  make
+sure that the cut is “showable” to the client.
+
+Here, as well, you and the agency are a team.You will come up with one
+edit. Hopefully, your vision is already fairly close to what the agency
+wants the cut to look like, and the discussions are merely about details.
+
+I don’t like his reaction here.
+
+The car doesn’t look good enough in this shot, let’s use another one.
+
+I feel like the wide shot is unnecessary there.
+
+I’m put off by the way the line is delivered.
+
+If you’ve  stuck  close  to  the  shooting  board, things  should  go
+smoothly. If you’ve found a new idea—or your editor came up with
+one—then you will need to be able to justify it in case the agency
+doesn’t agree. Often, the agency will want to look through various
+takes and see if they find alternatives. They may even remember a
+specific take from the shoot.
+
+A lot of time is spent trying out alternate versions, exchanging takes,
+flipping the order of shots, and cutting this or that moment. It’s also
+a very good idea to sleep things over. The next morning—with some
+distance—you may have a better and clearer look at the cut.
+
+If there  are  major  problems  in  the  cut, this  can  be  an  intense
+process  where  you  should  try  to  position  yourself as  a  problem
+solver  rather  than  a  roadblock. You  should  fight  for  your  vision,
+though, but you have to be able to justify it. As in every step along
+the way, diplomacy is a good skill to own.
+
+
+
+232
+
+Chapter 10 ◆ The Director’s Cut
+
+O v e r - E d i t i n g
+
+On  some  commercials, the  agency  and  client  go  through  hundreds  of
+edits. This may sound crazy, but it comes from a place of insecurity. There
+are too many people involved at that point, and too many comments and
+remarks need to be taken into account. The result is a “safe” cut or a
+mixture of compromises, neither of which is really pretty. In some cases,
+an entire commercial is finished online and ready to go on the air when
+the top managers finally take a look and decide they don’t like it. Every-
+thing has to be stopped and redone.
+
+In usually two or three days, there will be a tight cut that the client
+can look at. These days, much of the approval process happens over
+the  Internet. Clients, wherever  they  are, have  almost  immediate
+access to what you have just edited. The client may have changes or
+remarks, which are then addressed.
+
+Step  by  step, the  cut  is  polished  and  fine-tuned  until  you  have  a 
+version  that  is  approved. The  approved  version  is  called  a  locked
+picture, because the cut will not change any more.
+
+During  the  offline  editing, you  will  be  working  with  a  rough
+soundtrack. In fact, the soundtrack is very important in “selling”
+the  cut  and  getting  it  approved. With  sound, each  cut  will  flow 
+better and be more presentable. Good music will actually improve
+the image in the viewer’s imagination. Additionally, some effects or
+music may even have to be timed to the cut, or vice versa. But all
+these  elements  are  temporary, mere  placeholders. For  now, the
+online process begins when all the elements are put together.
+
+
+
+Enter: The Agency
+
+233
+
+CASE STUDY
+
+The Agency Edit
+
+Still Wednesday, January 4. Due to the extremely short schedule, the
+agency  comes  in  the  same  evening  we  begin  cutting  to  have  a  first
+look. The  response  is  positive, and  together  we  work  on  the  reveal.
+We  all  agree  on  a  specific  choice  for  that  moment—Paige  (over  her
+shoulder) steps into a shot of the climbers, and their heads snap up to
+look at her. This shot wasn’t intended to be used at that moment, but
+we like the reaction of the guys, and it makes everyone laugh.
+
+Again, I had let the shot run from a few beats before and had Paige
+step  in, to  be  able  to  cut  it. A  shooting  technique  I  use  as  second
+nature—start the shot a few beats earlier—gave us the moment we
+liked the best. Had Paige already been standing in place, it wouldn’t
+have worked.
+
+We add some sound effects, such as wind and a screaming eagle, plus
+game-show  music  for  the  retail  section, and  the  cut  is  ready  to  be
+shown  to  the  client. We  will  get  feedback  tomorrow, and  will  have
+almost all of Thursday to do changes and finalize the cut.
+
+
+
+This page intentionally left blank 
+
+
+
+Chapter 11
+
+Director’s Prep
+
+The online process, from beginning to end, involves a great num-
+ber of specialists. Each one has a specific expertise to bring to the
+commercial. Your  post  producer, the  agency  producer, and  often
+the  editor  are  the  supervisors  of this  process. Depending  on  the
+project, you may be involved heavily or not at all.
+
+I said earlier that online simply means that you are now in the final
+compilation process of the master. The edit has been decided on,
+and  there  is  an  edit  decision  list  (EDL). Basically  a  collection  of
+time  codes, the  EDL  is  used  to  re-create  the  edit  you  did  in  the
+offline editing system, frame by frame, on an online machine. But
+before  I  get  into  the  onlining  of a  commercial, let’s  take  a  closer
+look at telecine.
+
+Telecine
+The  telecine  or  film  transfer  process  is  basically  the  same  as  the
+dailies transfer, but now it’s the real thing. Most of the time, you
+will only be transferring the takes that are actually in the final cut.
+This process that I already mentioned is called select takes.
+
+235

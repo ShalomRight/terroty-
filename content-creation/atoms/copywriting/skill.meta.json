@@ -1,0 +1,13 @@
+{
+  "id": "copywriting",
+  "title": "Direct Response & Brand Copywriting",
+  "tier": "atoms",
+  "domain": "content-creation",
+  "status": "active",
+  "endpoint": "https://rendr-mcp-app-dis5.vercel.app/mcp",
+  "tool_binding": "rendr_generate_brand_script",
+  "agents": [
+    "Agent 3 (Content Strategist)"
+  ],
+  "description": "Writes high-conversion captions, ad copy, and video scripts using StoryBrand principles."
+}

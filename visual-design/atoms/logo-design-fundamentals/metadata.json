@@ -1,0 +1,45 @@
+{
+  "source_file": "/Users/shalomsutherland/Documents/Books2Skill/books/Filmmaking e-Books/Logos that Last How to Create Iconic Visual Branding.epub",
+  "filename": "Logos that Last How to Create Iconic Visual Branding.epub",
+  "format": "epub",
+  "extraction_method": "ebooklib",
+  "extraction_mode": "text",
+  "file_size_mb": 11.84,
+  "pages": 26,
+  "chars": 137597,
+  "words": 23843,
+  "estimated_tokens": 31790,
+  "estimated_tokens_human": "~31K",
+  "output_text": "/Users/shalomsutherland/Documents/Books2Skill/analysis/full_text.txt",
+  "total_sources": 1,
+  "sources": [
+    {
+      "source_file": "/Users/shalomsutherland/Documents/Books2Skill/books/Filmmaking e-Books/Logos that Last How to Create Iconic Visual Branding.epub",
+      "filename": "Logos that Last How to Create Iconic Visual Branding.epub",
+      "format": "epub",
+      "extraction_method": "ebooklib",
+      "file_size_mb": 11.84,
+      "pages": 26,
+      "pages_label": "spine_items",
+      "chars": 137277,
+      "words": 23820,
+      "estimated_tokens": 31760,
+      "chapters_detected": 9,
+      "has_toc": true
+    }
+  ],
+  "chapters_detected": 9,
+  "chapter_headings_sample": [
+    "Chapter 1: What Makes a Logo Last?",
+    "Chapter 2: Brand Mark Process",
+    "Chapter 3: Inspiration Hunting",
+    "Chapter 4: Badge Design Process",
+    "Chapter 5: Brand Extensions",
+    "Chapter 6: Brand Evolution",
+    "Chapter 7: The Shop",
+    "Chapter 8: Case Studies",
+    "Chapter 9: Passion Projects",
+    "Chapter 1: What Makes a Logo Last?"
+  ],
+  "has_toc": true
+}

@@ -1,0 +1,13 @@
+{
+  "id": "animated-storytelling",
+  "title": "Animated Storytelling (Blazer Methodology)",
+  "tier": "composites",
+  "domain": "storyboarding",
+  "status": "active",
+  "endpoint": "https://rendr-mcp-app-dis5.vercel.app/mcp",
+  "tool_binding": "rendr_generate_shotlist",
+  "agents": [
+    "Agent 6 (Storyboard Artist)"
+  ],
+  "description": "Directs motion paths, timing notation, and visual rhythm for animated content."
+}

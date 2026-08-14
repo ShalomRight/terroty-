@@ -1,0 +1,13 @@
+{
+  "id": "web-typography",
+  "title": "Web Typography & Pairing System",
+  "tier": "atoms",
+  "domain": "visual-design",
+  "status": "active",
+  "endpoint": "https://rendr-mcp-app-dis5.vercel.app/mcp",
+  "tool_binding": "rendr_generate_image",
+  "agents": [
+    "Agent 4 (Creative Director)"
+  ],
+  "description": "Typeface pairing rules, modular scale, optical line height, and accessibility standards."
+}

@@ -1,0 +1,1241 @@
+=== CH02: Understanding the Visual Material (Pages 40–77) ===
+
+--- Page 40 ---
+Chapter One – Exercises
+Chapter One  |  Video Editing  23
+3.	 There are many factors that play a role in how a motion picture is edited, and 
+the editor does not always have control over all of them.
+4.	 The basic post-production workflow consists of the following stages: 
+Acquisition, organization, review and selection, assembly, rough cut, fine cut, 
+picture lock, finishing, and mastering and delivery.
+5.	 The four traditional types of basic transition edits for picture tracks are cut, 
+dissolve, wipe, and fade.
+6.	 A successful video editing project begins with good media asset management 
+and project content organization.
+7.	 Enhance your video editing software performance by using extensive keyboard 
+shortcuts to execute functions, especially those that are called upon with great 
+frequency such as Undo and Save.
+8.	 Consistently place certain media assets on particular tracks in most of your 
+sequences.
+9.	 Keep your sequence rough cut filled with all good content, knowing it may need 
+to be edited down further as you work.
+10.	 Review your edited material with great frequency while in an edit session. You 
+will not fully understand how well an edit works (or doesn’t) if you do not play it 
+back in real time.
+11.	 Place ego aside and seek feedback on your edit-in-progress from others whose 
+opinions you trust.
+12.	 Time allowing, take a break from your editing to refresh your eyes, ears, and 
+brain. Watching with renewed senses can often highlight previously unseen 
+flaws or areas that are working very well.
+13.	 Duplicate your sequence in the project prior to making significant changes or 
+additions.
+Chapter One – Exercises
+There is an Exercises section like this at the end of each chapter in this book. 
+These exercises may be simple or more involved, multi-part experiences. They 
+are presented to underscore some of the main principles and practices covered in 
+the chapter just completed. Feel free to build on these steps, modify them, or cre­
+ate your own. The key point is that you’ll be reinforcing your understanding of the 
+
+
+--- Page 41 ---
+24  Grammar of the Edit
+material – learning by doing. Application and experience are the best ways to 
+engrain good behaviors.
+1.	 Watch any movie, television or streaming service program, or web video 
+with the sound turned off. Take notes on what you see regarding anything 
+to do with the images, such as how often the image changes and how 
+many different types of images are used to show the program. What do you 
+notice about color use and bright vs. dark scenes? Are graphics used (such 
+as still photos, titles, or motion graphics)? When are they used and for what 
+purpose, in your opinion? The important thing is to observe and analyze 
+what types of visual information are shown to you and when and how are 
+they shown.
+2.	 If you can, experience the same movie, show, or video from Exercise 1 a second 
+time, but face away from the images or mute the visual monitor and only listen 
+to the audio. Take notes on what you hear, such as quality of sounds, quantity 
+of sounds, whether there is music, and when. In your opinion, do the sounds you 
+hear support the story or message of the video? If so, how? Does the “narrative” 
+make sense as an audio-only experience?
+3.	 If you already have an editing project on your computer, open it and observe 
+how you have organized your bins/folders/clips/sequences, etc. If you do 
+not find much organization, figure out what you could do to better group 
+or arrange your video and audio assets – both on your hard drives and 
+inside your editing project. Have you made a back-up of the original source 
+files – perhaps to some cloud storage, a USB memory stick, or a removable 
+hard drive?
+4.	 Think about your most recent editing project and map out all the stages of 
+post-production (as described in this chapter) that you went through. Did you 
+have a different workflow? What might you try differently on your next project? 
+What step(s) did you do that did not get mentioned in our list?
+Chapter One – Quiz Yourself
+There is a Quiz section like this at the end of each chapter. There is no “answer key.” 
+Some of the answers are factual and are found among the content presented in the 
+chapter just completed. However, some questions are subjective – asking you to 
+think about how you may interpret information or apply certain practices in given 
+
+
+--- Page 42 ---
+Chapter One – Quiz Yourself
+Chapter One  |  Video Editing  25
+editorial situations. You will eventually find a solution to each question or scenario – 
+good luck!
+1.	 In the early days of filmmaking, how did “cutters” physically attach one strip of 
+plastic movie film to another?
+2.	 What are two factors that can contribute to editorial choices that you may have 
+to make?
+3.	 Name the four basic types of traditional transitions that can occur at an edit 
+point on your picture track.
+4.	 Subjective question: Do you consider a dissolve between two shots or a fade-
+to-black/fade-from-black between two shots to be more dramatic? Why? What 
+factors need to be taken into consideration for either transition to be effective 
+and appropriate?
+5.	 List four ways that you could organize your video and audio original source clips 
+in your editing project.
+6.	 If you are in the assembly stage of post-production, what processes might you 
+execute at that phase of the edit?
+7.	 During which stage of post-production would you color grade the video tracks 
+and attend to the final audio mix?
+8.	 Are there any key differences between the rough cut and the fine cut stages of 
+the editing process? If so, in your opinion, what are they and do you think that 
+they might exist for most projects?
+9.	 Which picture track transition typically uses a moving line or a geometric shape 
+to switch from one video clip to the next in the sequence?
+10.	 True or false: Keeping each clip in a sequence on screen for the exact same 
+duration is the best way to present most visual material to a modern audience.
+
+
+--- Page 43 ---
+
+
+--- Page 44 ---
+DOI: 10.4324/9781003257349-2
+Chapter Two
+Understanding the Visual Material
+•	 Basic Shot Types Used in Cinematic Visual Language
+•	 Shot Categories: Simple, Complex, and Developing
+When you watch a stage play, a music concert, or a sports event in an actual public 
+theater, club, or stadium, you generally only get to observe the actions of the perform­
+ers from one static viewpoint. If any of these events are recorded and broadcast on 
+television, the person watching at home, although missing out on the thrill of being at 
+the live event, will benefit from having a more “intimate” and visually diverse viewing 
+experience. This is due to the event being covered by multiple cameras from varying 
+positions and with differing lens focal lengths. The person at home “sees” more 
+views and details on the broadcast images than the person at the actual event is able 
+to see.
+It is this same concept of coverage that allows people watching a motion picture to 
+feel as though they are observing actual events unfolding before their eyes. They get 
+to “see” more because the camera records the people, places, and actions from many 
+different vantage points that show varying magnifications of detail. Typically, following 
+the master scene technique, the production team captures the important action from 
+what they consider to be the most advantageous and necessary points of view. Each 
+one of these camera views of the action covered is called a shot.
+These shots, or individual units of visual information, are eventually given to the editor 
+during post-production. Even though the editor had no control over which shots were 
+recorded on the film set or how they were composed, it will be his or her job to review 
+all of the material and choose the best viewpoints and performances – to pull the 
+selects – and to combine these various shots to show the audience the best presenta­
+tion of the story, whatever it will be.
+You may consider the individual shot types to be a kind of vocabulary – the visual phrases 
+of our cinematic language. Knowing the “words” and their interpreted meanings will 
+help an editor to construct visual “sentences” that may be more broadly understood by 
+a diverse viewing audience.
+
+
+--- Page 45 ---
+28  Grammar of the Edit
+The Basic Shot Types
+Most editors get involved with a project only during post-production. Although many 
+professional editors may have worked in production on a film set or in a television 
+studio at some point in their careers, it is not that common for them to work both 
+production and post-production jobs. What is common, however, is the need for edi­
+tors to know certain production concepts and terminologies and be well versed in 
+the visual grammar of filmmaking. Knowing the basic shot types and how to best 
+juxtapose them during the edit is a key responsibility for the editor. He or she should 
+know how to best show the story with these shots. As a review, we present the fol­
+lowing section, which highlights and illustrates the main building blocks of cinematic 
+language – the basic shots:
+•	 The extreme close-up (XCU/ECU)
+•	 The big close-up (BCU) (UK)/“choker” (US)
+•	 The close-up (CU)
+•	 The medium close-up (MCU)/bust shot
+•	 The medium shot (MS)/mid-shot
+•	 The medium long shot (MLS)/medium wide shot (MWS)
+•	 The long shot (LS)/wide shot (WS)
+•	 The very long shot (VLS)/very wide shot (VWS)
+•	 The extreme long shot (XLS/ELS)/extreme wide shot (XWS/EWS)
+•	 The two-shot (2-shot/2S)
+•	 The over-the-shoulder shot (OTS/OSS)
+Shot Descriptions
+The basic shot types can be used to record subjects or objects of any size. For illustrative 
+purposes, we are going to focus our examples mainly on the framing of a human subject 
+(Figure 2.1). Obviously, you will encounter these same shots framing non-human objects 
+or even “empty” film space without any human figures present and you will understand 
+them just the same.
+
+
+--- Page 46 ---
+The Basic Shot Types
+Chapter Two  |  Understanding the Visual Material  29
+FIGURE 2.1  The extended family of basic shot types from our cinematic visual language.
+
+
+[IMAGE_MARKER: images/fig_008_p046_f31f5575.jpeg]
+
+
+--- Page 47 ---
+30  Grammar of the Edit
+The Extreme Close-Up (XCU/ECU)
+1.	 Purely a detail shot. The framing favors one aspect of a subject such as his or 
+her eyes, mouth, ear, or hand. It may be a magnification of any object or item or 
+just a part of an object or item (Figure 2.2).
+2.	 Lacking any points of reference to the surrounding environment, the audience 
+has no context in which to place this body part or object detail, so understanding 
+will stem from how or when this shot is edited into the motion picture. It is often 
+helpful, but not required, that the subject whose body detail is displayed in the 
+XCU is shown before or after in a wider shot so that context may be established 
+for the viewer.
+3.	 This type of extremely magnified imagery can be used in documentary 
+work such as medical films or scientific studies, more fanciful projects like 
+music videos and experimental art films, or as appropriate in a fictional 
+narrative story.
+4.	 Editor’s Main Concerns? Focus – Video clips of objects recorded with 
+this level of magnification may have soft-focus issues due to a very shallow 
+depth of field (especially if the subject or camera are in motion). Framing – 
+Such extreme close-ups may suffer from poor framing or difficult-to-decipher 
+imagery of unknown, enlarged subject parts.
+ 
+FIGURE 2.2  Examples of extreme close-up (XCU/ECU) shots. 
+
+
+[IMAGE_MARKER: images/fig_009_p047_d0365496.jpeg]
+
+
+[IMAGE_MARKER: images/fig_010_p047_4a7047d6.jpeg]
+
+
+[IMAGE_MARKER: images/fig_011_p047_c656fcdd.jpeg]
+
+
+--- Page 48 ---
+The Basic Shot Types
+Chapter Two  |  Understanding the Visual Material  31
+The Big Close-Up (BCU) (UK)/“Choker” (US)
+1.	 The human face occupies as much of the frame as possible and the image 
+clearly shows the key features of eyes, nose, and mouth. The top of the frame 
+is just above the eyebrows and the bottom of the frame is just below the lips or 
+chin (Figure 2.3).
+2.	 Such an intimate shot puts the audience directly in the face of the subject. Every 
+detail of the face is highly visible, therefore facial movements or expressions 
+need to be subtle. Very little head movement can be tolerated before the subject 
+significantly alters the tight composition or leaves the area of best focus.
+3.	 This shot is about who and how that who feels: angry, scared, joyful, etc.
+4.	 Editor’s Main Concerns? Framing – Beyond the possible issue of the lower 
+lip/mouth dropping below the bottom edge of the frame if the subject speaks, 
+the entire “concept” of the BCU composition for a human face can be awk­
+ward. It is not a common framing in many genres of motion media production, 
+so make sure that its use has solid purpose in the visual design of your project. 
+May be best inserted as a non-speaking reaction shot to reveal immediate 
+and clear subject facial responses visually indicating thought and emotion, etc. 
+Make-up – Almost all performers (fiction or non-fiction) wear some sort of 
+make-up to beautify or enhance their facial features. A shot this close (in UHD 
+4K) could be compromised by improperly (or excessively) applied make-up.
+ 
+FIGURE 2.3  Examples of big close-up (BCU)/“choker” shots. 
+
+
+[IMAGE_MARKER: images/fig_012_p048_3b23220e.jpeg]
+
+
+[IMAGE_MARKER: images/fig_013_p048_1548b187.jpeg]
+
+
+[IMAGE_MARKER: images/fig_014_p048_0c71c714.jpeg]
+
+
+--- Page 49 ---
+32  Grammar of the Edit
+The Close-Up (CU)
+1.	 Sometimes called a “head shot” because the framing is primarily the face, but 
+it may cut off the top of the subject’s hair. The bottom of the frame can begin 
+anywhere just below the chin or, more traditionally, with the neck and some 
+upper shoulder visible (Figure 2.4).
+2.	 A very intimate full-face shot of a human subject showing all detail in the eyes. It 
+conveys the subtle emotions that play across the eyes, mouth, and facial muscles 
+of a performer. Health conditions, facial hair, and make-up use are clearly visible.
+3.	 The audience should be totally focused on the human face. An emotional 
+connection to the on-screen subject can be easily made. The looser framing at 
+frame bottom allows for greater lower-jaw movement while the subject speaks 
+(unlike the XCU). A non-human subject will fill the frame and should be easily 
+relatable and identifiable.
+4.	 Shows who but not so much where or when.
+5.	 Editor’s Main Concerns? Subject’s eye-line – If using an objective shooting 
+style (as for most fictional narratives), do the performer’s eyes look out of the 
+frame in the correct direction, matching the context of film space in the wider 
+shots of this character? If using a subjective shooting style (as for a vlogger, 
+news reporter, or video podcast show host), do the performer’s eyes look 
+directly into the lens (connecting with the audience) or just awkwardly off the 
+lens axis (not connecting with anything)?
+ 
+FIGURE 2.4  Examples of close-up (CU) shots. 
+
+
+[IMAGE_MARKER: images/fig_015_p049_4e49e64a.jpeg]
+
+
+[IMAGE_MARKER: images/fig_016_p049_14189d14.jpeg]
+
+
+[IMAGE_MARKER: images/fig_017_p049_b6db7938.jpeg]
+
+
+--- Page 50 ---
+The Basic Shot Types
+Chapter Two  |  Understanding the Visual Material  33
+The Medium Close-Up (MCU)/Bust Shot
+1.	 Sometimes called a “two-button” for the tight bottom frame cutting off at the 
+chest, roughly where you would see the top two buttons on a shirt. Definitely 
+cuts off any visible arm above the elbow joint. The bottom of the frame may 
+be slightly different for men or women, depending on costuming and physical 
+attributes (Figure 2.5).
+2.	 The subject’s facial features are rather clear. Where the eyes look is obvious, as 
+is apparent emotion, hair style and color, make-up, etc. This is one of the most 
+common shots in filmmaking because it provides a large amount of information 
+about the character while speaking, listening, or performing an action that does 
+not involve much body or head movement.
+3.	 The audience is supposed to be watching the human face in this tight framing, 
+so actions or objects in the surrounding environment should hold little to no 
+importance.
+4.	 Depending upon lighting and costuming, you may discern general information 
+about where and when.
+5.	 Editor’s Main Concerns? Composition – Is the human figure frame left, frame 
+right, or central? Is the continuity of screen direction being maintained? 
+Does the background compete too much with the subject? Is the depth of field 
+for the “in-focus” region too large?
+ 
+FIGURE 2.5  Examples of medium close-up (MCU) shots. 
+
+
+[IMAGE_MARKER: images/fig_018_p050_725f3228.jpeg]
+
+
+[IMAGE_MARKER: images/fig_019_p050_79c54aac.jpeg]
+
+
+[IMAGE_MARKER: images/fig_020_p050_9623a366.jpeg]
+
+
+--- Page 51 ---
+34  Grammar of the Edit
+The Medium Shot (MS)/Mid-Shot
+1.	 May also be called the “waist shot” because the frame cuts off the human 
+figure near the waist or belt-line (Figure 2.6).
+2.	 The human torso is most prominent in the frame. However, the eyes and the 
+direction they look, clothing, and hair color and style are all plainly visible.
+3.	 Beware of the subject breaking frame (when an actor’s body part touches or 
+moves beyond the established edge of the picture frame).
+4.	 Certainly shows who and also provides generic detail about where (inside or 
+outside, apartment, store, forest, etc.) and when (day or night, season).
+5.	 Editor’s Main Concerns? Beyond subject movements breaking frame, 
+watch out for matching headroom and look room (also known as nose 
+room) in dialogue scene coverage shots that need to be juxtaposed in the 
+sequence.
+ 
+FIGURE 2.6  Examples of medium shots (MS). 
+
+
+[IMAGE_MARKER: images/fig_021_p051_fb10d2dd.jpeg]
+
+
+[IMAGE_MARKER: images/fig_022_p051_c96d2638.jpeg]
+
+
+[IMAGE_MARKER: images/fig_023_p051_f99a659d.jpeg]
+
+
+--- Page 52 ---
+The Basic Shot Types
+Chapter Two  |  Understanding the Visual Material  35
+The Medium Long Shot (MLS)/
+Medium Wide Shot (MWS)
+1.	 The first shot where the surrounding environment occupies significantly more 
+screen space than the subject. Traditionally framed such that the bottom of the 
+frame cuts off the leg either just below or, more commonly, just above the knee 
+(Figure 2.7). The choice of where to frame the leg may depend on costuming 
+or body movement of the individual in the shot. If you cut the bottom of the 
+frame above the knee, it is sometimes referred to as the “cowboy.” (In classical 
+Hollywood Westerns, it was important to get the obligatory “six gun” strapped 
+to the hero’s thigh in the shot.)
+2.	 The human figure is prominent and details in clothing, gender, and facial expres­
+sions are visible. The environment is clearly conveyed, understandable, and 
+plays a significant role in story “showing” as it offers important visual informa­
+tion to the audience.
+3.	 Shows who, where, and roughly when.
+4.	 Editor’s Main Concerns? Awkward bottom of frame – Keep an eye on the 
+subject’s legs and costuming (especially when the subject is in motion). Is there 
+an aspect of those elements that is distracting? Similarly, is there some sort of 
+“slice” of distracting object hovering just inside the bottom of the frame? It may 
+be possible to scale the image up slightly to remove these from view.
+ 
+FIGURE 2.7  Examples of medium long shots (MLS). 
+
+
+[IMAGE_MARKER: images/fig_024_p052_a0b7e55c.jpeg]
+
+
+[IMAGE_MARKER: images/fig_025_p052_6fe968fe.jpeg]
+
+
+[IMAGE_MARKER: images/fig_026_p052_af7d7043.jpeg]
+
+
+--- Page 53 ---
+36  Grammar of the Edit
+The Long Shot (LS)/Wide Shot (WS)
+1.	 This is usually considered a “full body” shot, wide but still in close to the full 
+figure. It often frames the feet just above the bottom of the frame and the head 
+just below the top of the frame. It may often be noted as a generic wide shot 
+(WS) as well (Figure 2.8).
+2.	 The tall vertical line of the standing human figure attracts the viewer’s eye away 
+from the surrounding environment; however, a fair amount of the location is 
+visible and should be considered important to the composition.
+3.	 May work well for an establishing shot of a smaller interior location or a 
+contained exterior area like a storefront doorway.
+4.	 Shows where, when, and who. Gender, clothing, movements, and general facial 
+expressions may be seen but significant facial detail is somewhat lacking.
+5.	 Editor’s Main Concerns? Visibility of emotion – With the face being so small 
+in the frame, try not to use the LS for highlighting facially-expressed emotion, 
+but should be okay if the overall movements of the subject’s body are being used 
+to clearly convey that state of mind. Continuity – As the entire body is visible, an 
+audience may detect a mismatch in continuity when the next shot of this subject 
+is edited on screen.
+ 
+FIGURE 2.8  Examples of long shots (LS). 
+
+
+[IMAGE_MARKER: images/fig_027_p053_7768ad9c.jpeg]
+
+
+[IMAGE_MARKER: images/fig_028_p053_935b347f.jpeg]
+
+
+[IMAGE_MARKER: images/fig_029_p053_3d2030d5.jpeg]
+
+
+--- Page 54 ---
+The Basic Shot Types
+Chapter Two  |  Understanding the Visual Material  37
+The Very Long Shot (VLS)/
+Very Wide Shot (VWS)
+1.	 A proud member of the wide shot family (Figure 2.9).
+2.	 Easily recorded in exterior locations but may be accomplished in interior shoot­
+ing places where enough width and height exist within the studio set or location 
+building.
+3.	 The human figure is visible but only generalities of race, clothing, hair, and 
+physical demeanor may be observed. The environment within the film space 
+dominates much of the screen.
+4.	 May be used as an establishing shot.
+5.	 Shows where, when, and who (but usually they are too small to see real detail).
+6.	 Editor’s Main Concerns? Visibility of subject – Does the subject get lost 
+among the background elements in the shot? Does the composition of the frame 
+incorporate enough visual information to be useful to the audience?
+ 
+FIGURE 2.9  Examples of very long shots (VLS). 
+
+
+[IMAGE_MARKER: images/fig_030_p054_165e89de.jpeg]
+
+
+[IMAGE_MARKER: images/fig_031_p054_9cdd13c7.jpeg]
+
+
+[IMAGE_MARKER: images/fig_032_p054_76a03949.jpeg]
+
+
+--- Page 55 ---
+38  Grammar of the Edit
+The Extreme Long Shot (XLS/ELS)/
+Extreme Wide Shot (XWS/EWS)
+1.	 Also referred to as an extreme wide-angle shot (Figure 2.10).
+2.	 Traditionally used in exterior shooting, but may be used if the interior location is 
+large enough.
+3.	 Encompasses a large field of view, and therefore forms an image that shows a 
+large amount of the environment within the film space.
+4.	 Often used as an establishing shot at the beginning of a motion picture or at the 
+start of a new sequence within a motion picture. An XLS may be cut in when­
+ever a very wide vista needs to be shown in the story.
+5.	 Shows where (urban, suburban, rural, mountains, desert, ocean, etc.) and may 
+show when (day, night, summer, winter, spring, fall, distant past, past, present, 
+future, etc.).
+6.	 May show a lone stranger walking into town, or a massive invading army. Most 
+often, the human figures in the XLS are so small that details are indistinguisha­
+ble. General, not specific, information will be conveyed about a subject. Drone 
+aerial footage can easily capture XLS shots from high above and far away.
+7.	 Editor’s Main Concerns? Horizon line – If it should be level, is this the case? 
+Unwanted objects – Due to the potentially large number of objects visible in 
+this wide vista of film space, is there an object that should not be present in this 
+shot (a period-piece XLS showing a cell tower, or a billboard for an inappropriate 
+product or business)?
+ 
+FIGURE 2.10  Examples of extreme long shots (XLS/ELS). (Photo credit: B – The Creek, 2012, John Malesevic.) 
+
+
+[IMAGE_MARKER: images/fig_033_p055_85684392.jpeg]
+
+
+[IMAGE_MARKER: images/fig_034_p055_8d411f98.jpeg]
+
+
+[IMAGE_MARKER: images/fig_035_p055_1f1c6901.jpeg]
+
+
+--- Page 56 ---
+The Basic Shot Types
+Chapter Two  |  Understanding the Visual Material  39
+The Two-Shot (2-Shot/2S)
+1.	 Contains two subjects who generally either face toward the camera (but not directly 
+into the lens) or face each other and are seen in profile or 3/4 profile (Figure 2.11).
+2.	 The framing depends on whether the subjects are standing or sitting, moving or 
+static, or making gestures and performing actions. A medium two-shot (M2S) is 
+common but allows for little gesturing or body movement. Medium long shot or long 
+shot two-shots will allow more room around the subjects for movement or action.
+3.	 The framing for tighter shots (MCU, CU) would entail extremely close proximity 
+of subjects’ heads, implying intimate connectivity or aggressive posturing like 
+two boxers in a clinch. To see the faces of both subjects in a very tight two-shot, 
+you would have to “favor” one body before the other, literally overlapping the 
+people within the frame. The person closest to the camera and seen fully by the 
+viewer is given favor. No overlapping is required if seen in CU two-shot profile, 
+as in a kissing shot, a slow dance, or boxers before a match.
+4.	 Adding persons creates a three-shot (3-shot), a group shot, or a crowd shot, 
+depending on how many individuals are clustered together in the frame. The 
+framing would be wider for the extra people who are added to the composition 
+and the bodies would have to be staggered into the depth of the frame.
+5.	 Editor’s Main Concerns? Continuity – As we now have two or more persons 
+in the frame, it becomes difficult to always match continuity of action, eye-line, 
+etc., when you cut to other coverage shots of the same people in this scene.
+ 
+FIGURE 2.11  Examples of the two-shot, the overlapping two-shot, and the group shot. (Photo credit: C – Hope 
+Dies Last, 2021, John Malesevic.) 
+
+
+[IMAGE_MARKER: images/fig_036_p056_67424fa6.jpeg]
+
+
+[IMAGE_MARKER: images/fig_037_p056_d0dea569.jpeg]
+
+
+[IMAGE_MARKER: images/fig_038_p056_1aaf8843.jpeg]
+
+
+--- Page 57 ---
+40  Grammar of the Edit
+The Over-the-Shoulder Shot (OTS/OSS)
+1.	 A special two-shot in which one subject is favored by facing the camera (either 
+frame left or frame right) and the other subject has his or her back turned toward 
+the camera on the opposite side of the frame. The non-favored subject creates 
+an “L” shape at the edge and bottom of the frame with the back of their head 
+and shoulder, hence the name. The camera shoots over one subject’s shoulder to 
+frame up the face of the other subject for the viewer to see (Figure 2.12).
+2.	 Due to the “shoulder subject” being partially cut off at the edge of the frame, 
+the shot type used for the OTS shot may be as tight as a medium close-up – or 
+maybe even a full close-up. Anything closer and the composition would alter the 
+balance of the frame and the shoulder may get lost, creating what some may 
+call a dirty single. Wider OTS shots can be easily and effectively composed 
+with the “shoulder” performer closer to camera and the visible subject at some, 
+further, distance from the camera – even out to an XLS.
+3.	 It is often helpful to have a decreased depth of field so that the portion of the 
+shoulder subject visible in the corner of the frame is a bit blurry while the face of 
+the favored subject is well focused. Having a well-focused back of the head may 
+prove to be distracting for the audience. Editing software matte and blur effects 
+can help with this if needed.
+4.	 Editor’s Main Concerns? Audio – You may need to layer in the audio from a 
+good close-up shot for the subject whose back is to the camera. As his or her 
+mouth is not visible, exact sync is not an issue, but beware of how the head 
+and/or jaw move in conjunction with the alternate-take voice track.
+ 
+FIGURE 2.12  Examples of over-the-shoulder (OTS) framing. 
+
+
+[IMAGE_MARKER: images/fig_039_p057_f50fb5f0.jpeg]
+
+
+[IMAGE_MARKER: images/fig_040_p057_fcd2ae17.jpeg]
+
+
+[IMAGE_MARKER: images/fig_041_p057_7c83aecd.jpeg]
+
+
+--- Page 58 ---
+Shot Categories: The Increasing Complexity of Motion Imagery
+Chapter Two  |  Understanding the Visual Material  41
+Shot Categories: The Increasing 
+Complexity of Motion Imagery
+It is worth noting that all of the shot types outlined above have one thing in common: 
+they belong to an over-arching shot category that we will call simple shots. They could, 
+however, evolve into two other categories: complex shots or developing shots. 
+Before we clarify what constitutes a simple, complex, or developing shot, we should 
+give a bit of attention to the four basic physical components of shot creation. How these 
+elements are used helps to determine into which category a shot may be placed.
+1.	 Lens – Beyond shifts in the Critical Plane of Focus, do the lens’ glass elements 
+move during the shot? Does the lens alter its light-gathering characteristics 
+while the shot is being recorded? Lens movement, or optical alteration of the 
+angle of view, can only be achieved when using a zoom lens (or varifocal 
+lens) with a stationary camera. So you have to determine if there is a zoom or a 
+focal length change during the shot (Figure 2.13).
+2.	 Camera – Does the entire camera body move during the shot? Essentially, is 
+there a panning action or a tilting action executed while the camera is record­
+ing the shot? The camera mount (tripod head) would have to allow for these 
+horizontal and vertical axes changes, but the camera support (feet of the tripod) 
+would not be in motion (Figure 2.14).
+3.	 Mount/Support – Does the camera’s mount or support physically move the 
+camera around the film set or location during a shot? In a television studio, the 
+camera is mounted atop a pedestal, which can boom up (raise camera height) 
+or boom down (lower camera height) and roll around the smooth floor. On a 
+film set, the camera can be mounted to a moving dolly on tracks or a slider 
+FIGURE 2.13  A camera lens with zoom or varifocal capabilities.
+
+
+[IMAGE_MARKER: images/fig_042_p058_414454bf.jpeg]
+
+
+--- Page 59 ---
+42  Grammar of the Edit
+(for crab or truck moves), attached to a crane or jib arm, a drone, suspended 
+from cables, or carried with a motion-stabilizing gimbal device or Steadicam™, 
+etc. (Figure 2.15).
+4.	 Subject – Does the subject being recorded move during the shot? The subject 
+can be a person or many people, an animal, an animated object (something 
+non-living capable of movement, like a remote-controlled toy car), or an 
+ 
+FIGURE 2.14  A camera mounted to a pan and tilt tripod head. 
+FIGURE 2.15  A camera on a MOZA AirCross 3.0 (by Gudsen) motorized stabilizing gimbal. Camera moves 
+achieve smooth, fluid, controllable action adding calm or dynamic energy to motion video.
+
+
+[IMAGE_MARKER: images/fig_043_p059_bbd1161f.jpeg]
+
+
+[IMAGE_MARKER: images/fig_044_p059_0fad6ae2.jpeg]
+
+
+[IMAGE_MARKER: images/fig_045_p059_22baa2d3.jpeg]
+
+
+--- Page 60 ---
+Shot Categories: The Increasing Complexity of Motion Imagery
+Chapter Two  |  Understanding the Visual Material  43
+inanimate object (something that does not typically move on its own, like a brick 
+or a pirate’s treasure chest) (Figure 2.16).
+Because you, as the editor, were not on the film set during production, you will not defin­
+itively know which shots contain these four elements. Most often, their presence or lack 
+thereof will be noticeable to some degree because they all involve movement of some 
+kind. What you should understand, though, are the basic categories that shots will fall 
+into when one or several of the four elements are present. These three basic categories 
+are simple shots, complex shots, and developing shots. Describing these over-arching 
+shot categories now will help us in our analysis of editing them together – a topic we 
+cover later in this book.
+Simple Shots
+•	 No lens movement     ✗
+•	 No camera movement     ✗
+•	 No mount movement     ✗
+•	 Simple subject movement     ✓
+Simple shots are just that: Simple. They have no focal length changes (zooms). They 
+have no pans or tilts. They show no camera body movement, as with a dolly or a sta­
+bilizing gimbal. They do, however, show the subject moving in simple ways across the 
+screen, standing, sitting, speaking, gesticulating, etc. The basic shot types, discussed 
+earlier, are all covered from a particular angle, with a set focal length on the lens and 
+a locked-off mount. Whatever simple action unfolds before the camera, it happens 
+within that established and finite framing. Often, simple shots can make up the bulk of 
+fictional narrative motion picture content that is dialogue driven. Talking-head inter­
+views for documentaries, or news anchor MCU shots, or similarly subjective shots for 
+vlog video hosts may be considered non-fiction simple shots (Figure 2.17).
+ 
+FIGURE 2.16  Subjects in motion and at rest. 
+
+
+[IMAGE_MARKER: images/fig_046_p060_1231a078.jpeg]
+
+
+[IMAGE_MARKER: images/fig_047_p060_a4e9bd5f.jpeg]
+
+
+--- Page 61 ---
+44  Grammar of the Edit
+Complex Shots
+•	 Lens movement     ✓
+•	 Camera movement     ✓
+•	 No mount movement     ✗
+•	 Simple subject movement     ✓
+A complex shot may contain:
+•	 A pan (horizontal)
+•	 A tilt (vertical)
+•	 A pan and a tilt (diagonal upward or downward camera lens movement)
+•	 Lens movement (a zoom or a focus pull)
+•	 Lens movement and a pan (hiding a zoom by panning the camera at the 
+same time)
+•	 Lens movement and a tilt (hiding a zoom by tilting the camera at the same time)
+•	 Subject movement and a pan to follow action
+•	 Subject movement and a tilt to follow action
+If a shot contains any combination of the three active elements (lens movement, camera 
+movement, or simple subject movement), then it may be considered a complex shot.
+If the complex shot does contain a pan or a tilt, then the production team should have 
+ensured that it begins with a static start frame, goes through its move, and completes 
+with a static end frame. The static start and end frames of these pan and tilt shots are 
+FIGURE 2.17  A simple shot has no lens, no camera, and no mounting or support movement but may have 
+minimal subject movement.
+
+
+[IMAGE_MARKER: images/fig_048_p061_f918899a.jpeg]
+
+
+--- Page 62 ---
+Shot Categories: The Increasing Complexity of Motion Imagery
+Chapter Two  |  Understanding the Visual Material  45
+very important to the editor. You will find that it may be difficult to cut from a static shot 
+into a shot already in motion, or to cut out of a motion shot to a static shot. Entering 
+or leaving movement at the cut can be very jarring for the audience. The best-case 
+scenario is for you to be presented with pan and tilt shots that start and end with 
+static frames and contain smooth, even movement in between. With complex shots 
+containing subject and/or camera movement, it may be challenging to match continuity 
+of action at the edit points (Figure 2.18).
+Developing Shots
+•	 Lens movement     ✓
+•	 Camera movement     ✓
+•	 Mount movement     ✓
+•	 More complex subject movement     ✓
+A developing shot incorporates movement of all four elements. As such, you can imagine 
+that these shots are rather difficult to accomplish. Subjects may move in complicated 
+blocking patterns on set, the camera is moved about following action (perhaps hand­
+held, on a dolly, or a gimbal, etc.), the lens may be re-focused or perhaps zoomed, and 
+there will be a panning or tilting action at some point to maintain good composition 
+(Figure 2.19).
+FIGURE 2.18  A complex shot may combine a zoom with a camera tilt in order to follow subject movement.
+
+
+[IMAGE_MARKER: images/fig_049_p062_50f62a38.jpeg]
+
+
+--- Page 63 ---
+46  Grammar of the Edit
+As an editor, you should watch these developing shots very carefully for quality assur­
+ance. They will most likely start and end with static frames, but the middle portion 
+could be a hodgepodge of actions. Watch for proper focus, good framing, and smooth 
+movements. These types of elaborate developing shots are designed by the filmmakers 
+to be used as one stunning show piece, so there is often little actual editing that you 
+may need to do beyond cutting the shot into the overall scene at the appropriate point. 
+Cutting into and out of moving developing shots can upset the flow of the entire shot 
+and take away from its effect on the viewing audience. This may be necessary for crea­
+tive purposes, or if some of the action within the developing shot is not top quality – or 
+if there is a lot of good coverage available to show a very dynamic action sequence.
+A specific example of a developing shot is known as the “Vertigo shot.” Alfred Hitchcock 
+incorporated this type of in-camera visual effects shot in the 1958 Paramount Pictures 
+release Vertigo. The camera either dollies toward a subject while simultaneously zoom­
+ing wider or dollies away from the subject while zooming in. The goal is to keep the 
+“foreground” object (the subject) the same size in the frame throughout the move. The 
+result is a warping of perspective/magnification on the visible background elements in 
+the shot. The audience are made to feel uneasy because of this unnatural visual trick. 
+It is often used in filmmaking to indicate a disquieting, imbalanced, or freaky feeling for 
+that character or within the narrative at that moment. This shot is sometimes called a 
+“zolly” or a “dolly zoom.”
+Keep in mind that the category names (simple, complex, and developing) are not the sig­
+nificant element here. The takeaway for you should be the thought processes involved 
+with the observation and analyses of the varying shot content that the categories 
+FIGURE 2.19  A developing shot follows complex subject action with lens, camera, and camera mount 
+movements.
+
+
+[IMAGE_MARKER: images/fig_050_p063_19b9297e.jpeg]
+
+
+--- Page 64 ---
+Chapter Two – Final Thoughts: Camera Shots Are Your Building Blocks
+Chapter Two  |  Understanding the Visual Material  47
+denote. Watch shots for any sort of focal length changes, camera head movements (like 
+pans and tilts), and subject movements. Additionally, you may also find shots where all 
+of these aspects of the shot coverage and content exist plus there is major camera body 
+movement (via camera support device movement) inside the one shot. These shot cate­
+gories relate to the production team’s chosen visual style(s) and will influence how you 
+choose to work within (or around) both their treatments of the individual shot content 
+and the overall visual style of the entire program.
+Chapter Two – Final Thoughts: Camera 
+Shots Are Your Building Blocks
+When editors sit down in their chairs to begin work on a project, they usually do not 
+know what the material that they are being tasked with editing will look like. Reviewing 
+the video and audio assets is an important early step in the post-production process. 
+Understanding the visual language of the basic shot types and being able to quickly cat­
+egorize the shot style(s) of the director or director of photography will start the creative 
+wheels turning in the mind of the editor. She or he can already begin pre-envisioning 
+how the assembled piece might look – how things may or may not move around the 
+screen, and how this particular story may be shown visually given the production foot­
+age supplied. Figuring out how it all might sound is another thing all together, and we 
+cover the types of audio files an editor may encounter in the next chapter. Then, in 
+Chapter Four, after you’ve become comfortable with the visual and aural assets you will 
+eventually have to work with, we present some criteria that may help you assess all of 
+this material and choose the best shots for the assembly.
+Chapter Two – Principles in Practice
+Reason
+If you have coverage of a three-person dialogue scene that contains several two-
+shots, then in all likelihood, the central character will appear to jump from one side 
+of the screen to the other (Figure 2.20). A shot taken from Camera Position 1 shows 
+the center person (Character B) on the right-hand side of the screen with Character A 
+on the left. If you now cut to another two-shot from Camera Position 2, then this shot 
+will show Character B on the left-hand side of the screen, with Character C on the 
+☞  PIP #1 In a Three-Person Dialogue, Beware of 
+Cutting from a Two-Shot to Another Two-Shot
+
+
+--- Page 65 ---
+48  Grammar of the Edit
+right-hand side. This is a screen placement jump cut for Character B and can disrupt 
+the visual flow of the shots, cause a continuity trap, or confuse the audience.
+Solution
+Provided other coverage shots are available, cut to a single shot of a person instead. 
+For example, cut from a two-shot of Characters A and B to a medium close-up of 
+Character C. Or, conversely, cut from a medium close-up of Character A to a two-shot 
+of Characters B and C.
+You could also cut back out to a wide shot of the entire trio between both of the two-
+shots, provided there is appropriate continuity. If available and appropriate, you could 
+also edit in a cutaway or insert shot before you return to Characters A, B, and C.
+Exception
+There are no exceptions to this practice unless the style of editing for this project 
+accepts and encourages such visual jumps.
+ 
+ 
+FIGURE 2.20  In this example, three people covered by two two-shots will result in a compositional jump 
+for Character B from frame right to frame left at the cut point. Instead, use any other coverage to separate the 
+connection of the troublesome two-shots. 
+
+
+[IMAGE_MARKER: images/fig_051_p065_97f0d093.jpeg]
+
+
+[IMAGE_MARKER: images/fig_052_p065_52b9b1dc.jpeg]
+
+
+[IMAGE_MARKER: images/fig_053_p065_b0a2bafc.jpeg]
+
+
+[IMAGE_MARKER: images/fig_054_p065_6a47df4f.jpeg]
+
+
+--- Page 66 ---
+Chapter Two – Principles in Practice
+Chapter Two  |  Understanding the Visual Material  49
+Reason
+It can be easy for the audience to forget the exact location of subjects in the film 
+space, especially during a fast-moving production. After a series of medium shots, 
+medium close-ups, and close-ups, particularly those with out-of-focus backgrounds, 
+it becomes important to re-establish the location of the scene and the subjects. 
+If you choose to introduce a series of characters, all in close-up, then you should 
+show them all again grouped together in the wide shot. The wider group shot also 
+represents unity – the visual reminder that these three individuals are actually part 
+of a small group – for better or for worse at this point in the narrative (Figure 2.21).
+Solution
+Be careful about editing an entire sequence with only close-ups – unless there is a 
+need to do so.
+Even one quick cut to a long shot, showing the relationship of the subjects to each 
+other and to their surroundings, gives a much better grounding to the scene for the 
+viewing audience.
+Exception
+The exception to this practice is where the location or scene is well known to the 
+audience, such as the main set of a popular TV show.
+ 
+ 
+FIGURE 2.21  After a series of closer shots, it may be helpful to show a wide shot to re-establish the scene in 
+the viewer’s mind. 
+☞  PIP #2 Edit in a Wide Shot as Soon as Possible after 
+a Series of Close-Up Shots in a Group Scene
+
+
+[IMAGE_MARKER: images/fig_055_p066_b3f66b93.jpeg]
+
+
+[IMAGE_MARKER: images/fig_056_p066_7f3938fe.jpeg]
+
+
+[IMAGE_MARKER: images/fig_057_p066_dec8c4bc.jpeg]
+
+
+[IMAGE_MARKER: images/fig_058_p066_0e9bc9e5.jpeg]
+
+
+--- Page 67 ---
+50  Grammar of the Edit
+Reason
+This may be the first appearance of this subject and the audience will want to know 
+who he or she is. The audience should be shown the new information as soon as is 
+practical.
+A long shot will only show the new subject in relationship to other subjects and to 
+the location, but someone new entering the wide scene needs to be shown in a 
+closer shot to be more properly identified (Figure 2.22).
+Solution
+Edit in a closer shot of the subject at the earliest opportunity. This also applies if the 
+character is not new but has not been seen by the audience for some time. Support 
+the audience’s understanding of the story by reminding them of events and people 
+through tighter shots that provide the necessary details.
+Exception
+The obvious exceptions are when the character is an extra or a “bit” player, needs 
+a delayed introduction for comedic reasons, or needs to be kept secret for narrative 
+purposes.
+Reason
+The audience not only likes to know what is happening in a new scene, but also 
+where it is happening. They benefit from seeing some form of visual “geography” 
+that establishes the relationship between the environment and the subjects in the 
+scene that unfolds there (Figure 2.23).
+ 
+FIGURE 2.22  Inform the audience by showing them a closer shot of a new character entering a scene. 
+☞  PIP #3 Cut to a Close Shot of a New Subject as They Enter  
+a Scene
+☞  PIP #4 Use an Establishing Shot to Set Up a New Scene’s  
+Location
+
+
+[IMAGE_MARKER: images/fig_059_p067_67bae418.jpeg]
+
+
+[IMAGE_MARKER: images/fig_060_p067_c3b8a579.jpeg]
+
+
+--- Page 68 ---
+Chapter Two – Principles in Practice
+Chapter Two  |  Understanding the Visual Material  51
+Solution
+Some form of wide shot – for example, a long shot, a very long shot, or an extreme 
+long shot – will be helpful. This wide shot should serve several purposes, such as to 
+give some geography of the scene, to show time of day or season of year, to establish 
+the relationship of the character(s) to the surroundings, and/or to establish a general 
+impression of the movement of the subjects.
+In documentary or non-fiction motion media productions, these types of establishing 
+shots should be among the B-roll footage. For any kind of project that lacks these 
+shots in its original, visual material, consider using stock footage libraries or still 
+photographs of locations – perhaps with a motion effect to provide some energy.
+Exception
+You may opt, for creative reasons, not to show an establishing shot but rather to cut right 
+to the scene, perhaps in a close-up shot of some element within the set. Then you could 
+pull back and show a wider shot of the location of the scene. This method creates more 
+of an anti-establishing shot. It highlights audio ambience over exterior imagery while 
+you are grounding the viewer in the new location and makes for a refreshing change. If 
+the scene is shown in closer shots and seems to take place in an unknown location, the 
+actual establishing wide shot could be shown last as a sort of reveal and a surprise for the 
+audience – perhaps for shock, perhaps for comic intent, or perhaps purely as information.
+ 
+ 
+FIGURE 2.23  Using a wider shot to open a new sequence of scenes at a new location can help to ground the 
+audience and provide much-needed information with one image. This holds true for both exterior and interior 
+locations within your story. 
+
+
+[IMAGE_MARKER: images/fig_061_p068_7845eefc.jpeg]
+
+
+[IMAGE_MARKER: images/fig_062_p068_10b0b806.jpeg]
+
+
+[IMAGE_MARKER: images/fig_063_p068_5e6a0664.jpeg]
+
+
+[IMAGE_MARKER: images/fig_064_p068_0e45236b.jpeg]
+
+
+--- Page 69 ---
+52  Grammar of the Edit
+Reason
+A close-up of anyone’s face is a very intimate shot. It carries with it a great deal 
+of visual information and, depending on the expression of the face and the context 
+within the story at that point, it can easily sway the audience emotionally. Using such 
+a powerful shot too early in a scene’s development could dilute the efficacy of close-
+ups when they are used later to make an emotional point or underscore a certain 
+counter-current in the storyline through a reaction shot (Figure 2.24).
+Solution
+Save the close-up shot of the character or characters for when the audience will 
+benefit most from seeing the actors’ faces in such intimate detail. The close-up will 
+yield a clearer assessment of a character’s emotional or mental state to the viewer. If 
+the drama or tension of the scene is rising, cutting to closer shots toward the climax 
+will provide the audience with more emotionally engaging visuals. This effect will be 
+watered down if you go to the close-up shots too soon in a scene’s development – or, 
+perhaps even worse, if you allow the energy to dissipate by cutting back out to the 
+wide shot too frequently.
+ 
+FIGURE 2.24  The close-up conveys much emotional detail. Use where appropriate, but often later in the 
+scene is preferable for the greatest emotional effect on the audience. (Photo credit: C – Stone Free, 2022, Rod 
+Costner.) 
+☞  PIP #5 Use Close-Ups of Subjects in a Scene 
+for the Greatest Emotional Effect
+
+
+[IMAGE_MARKER: images/fig_065_p069_e1962a4c.jpeg]
+
+
+[IMAGE_MARKER: images/fig_066_p069_311b8750.jpeg]
+
+
+[IMAGE_MARKER: images/fig_067_p069_859816c9.jpeg]
+
+
+--- Page 70 ---
+Chapter Two – Principles in Practice
+Chapter Two  |  Understanding the Visual Material  53
+Exception
+Documentary and news talking-head interviews will be recorded mostly in medium 
+shots and closer. You will have to use these shots right away in the sequence. Often, fic­
+tional narrative television and web programming will have significantly more coverage 
+with close shots of individuals due to the smaller screen on which they are displayed. 
+Cutting to such close-up shots sooner in each scene could be encouraged for television 
+and Internet programming. Additionally, if the lighting on a close-up of the character 
+partially or entirely obscures the face for narrative purposes (to protect an identity, 
+create mystery, etc.), then these shots should be edited in the sequence as required.
+Reason
+If the action of the close-up happens at the same speed as that of the wider shot, 
+then the speed of the action, as seen on the close-up, seems faster. This is due to 
+the relative size of the object within the tighter framing. It is now a large object, so 
+it has very little screen space to move within the close-up frame. Any quick or even 
+“normal” movement would appear to happen too quickly because the object has less 
+distance to travel around the screen before it breaks out through an edge. You hope 
+that the production team understood this phenomenon and got some of the close-up 
+takes at a slower speed of object movement.
+For example, in Figure 2.25, the subject is picking up a book in the wide shot. The 
+close-up shows the hand also picking up the book. The action on the long shot is at 
+normal speed and the book never leaves the frame. But in the closer shot, the book 
+moves out of the frame very quickly. So, if the close-up action is carried out at the 
+same speed, it seems faster.
+ 
+FIGURE 2.25  Be aware of the speed of action in closer shots where the magnified object’s movement clears 
+the frame very quickly. Shot 1 is a medium long shot of a woman picking up a book. Shot 2 is a close-up highlight­
+ing the book’s movement out of the frame. 
+☞  PIP #6 When Cutting to a Close-Up of an Action, Select a 
+Version of the Close-Up Where the Action Is Slower
+
+
+[IMAGE_MARKER: images/fig_068_p070_62e72083.jpeg]
+
+
+[IMAGE_MARKER: images/fig_069_p070_b951b7f7.jpeg]
+
+
+--- Page 71 ---
+54  Grammar of the Edit
+Solution
+You hope that the director has provided an additional close-up with a slightly slower 
+action. The slower version will appear to move at a “normal” speed. If necessary, 
+your video-editing software may have motion effects built in that can slow down a 
+shot just enough to be effective. Be forewarned, however, because a keen audience 
+may easily detect this slight slow-motion effect.
+Exception
+This practice does not apply to close shots of moving machinery.
+Reason
+Many consider a “zooming” image to be a very unnatural visual effect due to 
+its uniform magnification of distant objects. The camera does not move and the 
+lens optically enlarges all visual elements within the frame. It has no change 
+in perspective. The horizon (or far distance) and the middle distance will come 
+toward you at the same speed as any objects in the foreground. As our eyes do 
+not zoom, the “movement” through film space can seem unnatural and stand out 
+to a viewer.
+Solution
+Unlike a zoom shot, a dolly-in shot (sometimes called a truck-in or a push-in) is 
+considered a more natural movement that will have a perspective change analogous 
+to what our normal vision would produce. The camera lens, like our eyes, is moved 
+closer to the subject, who appears to grow larger while the background remains 
+(perspective-wise) “further away.”
+The two sequences of shots in Figure 2.26 show the difference between the zoom 
+and the dolly-in. Note the differences in size and apparent “nearness” of the door­
+way awning at the corner of the building in the background frame left.
+It is also a common practice for filmmakers to combine lens and camera support 
+movement within a complex shot. A shot containing a zoom may also be used if 
+it contains another camera movement at the same time that helps to camouflage 
+the zoom.
+☞  PIP #7 Understand the Visual Differences 
+between a Dolly-In and a Zoom
+
+
+--- Page 72 ---
+Chapter Two – Principles in Practice
+Chapter Two  |  Understanding the Visual Material  55
+Examples of such shots include:
+•	 A tilt with a zoom
+•	 A pan with a zoom
+•	 A crab dolly with a zoom
+•	 A pedestal or boom elevation with a zoom, etc.
+FIGURE 2.26  Zoom movements will alter perspectives on the film space, especially the background. The left 
+column shows zoom movement and the right column shows dolly-in movement. Subjects receive similar magni­
+fication but notice the differences in size and proximity of background elements, chiefly that triangular doorway 
+awning seen in the background frame left.
+
+
+[IMAGE_MARKER: images/fig_070_p072_3c25b04b.jpeg]
+
+
+--- Page 73 ---
+56  Grammar of the Edit
+Exception
+An example of a non-traditional zoom is when it “creeps,” i.e., when it is so slow that 
+you actually do not realize it is a zoom. Slow zooms during long takes of slowly paced 
+action or dialogue-driven shots will evolve the composition over a longer time and 
+the subtle changes in framing happen so gradually that viewers will most likely not 
+notice as they pay attention to the actors, etc. As an editor, you will find this type 
+of shot relatively easy to cut into the program in its entirety, or to cut up with other 
+reaction shots as necessary, because the zoom will be so slow that cutting on the 
+lens movement will most likely not be noticed.
+A zoom in TV news or other “reality”-type programming or sports coverage is another 
+exception as it is more accepted within those genres. Obviously, a detail of the con­
+tent or action is the motivation to make the zoom.
+In addition, a zoom used in a shot without any discernible background, (e.g., a white 
+wall, sky, or flat ocean) might possibly go unnoticed.
+Reason
+A dolly track-out (sometimes called a truck-out, a pull-out, or just a dolly-out) 
+can often initiate a scene to show more of the location or it can signal the end of a 
+sequence or a scene. It may precede either a dissolve or a cut to another scene or 
+even a fade-to-black. If no subject movement comes toward the camera initiating 
+the track-out (backward, away from the established angle of view on the scene loca­
+tion), then the camera takes on a consciousness of its own. The audience may not 
+be accustomed to the camera suddenly moving as if it were motivated by its own 
+thoughts or desires (Figure 2.27).
+Solution
+The motivation for the dolly track-out will usually be included in the shot. In the case 
+where no motivation is evident, or where motivation does not exist in the previous 
+shot, see if the scene can still run without that tracking shot. Typically, dolly shots 
+take a long time and can cost a production a lot of money, so it might not be an option 
+to leave it out of the final edit.
+Exception
+If this is a visual treatment that has already been established in the motion picture (a 
+free-moving camera with its own “motivations”), then it would be part of the style of 
+☞  PIP #8 Beware of Shots That Dolly Out Without Motivation
+
+
+--- Page 74 ---
+Chapter Two – Principles in Practice
+Chapter Two  |  Understanding the Visual Material  57
+the film and, therefore, appropriate to use. Another exception may be when a track-
+out precedes a narrative jump in time, location, or tempo, or where the dolly-out is 
+the final shot of the production.
+Reason
+Dolly moves and panning shots that follow talent movement are often rather tricky 
+to record during production. Several variables and different crew members, plus 
+the talent, are involved in their creation and it is easy for things to not quite flow 
+as intended. When reviewing the takes of complex or developing shots like these, 
+watch for the one with smooth camera movement, adequate lead room for the sub­
+ject’s movement, proper focus, and good pacing. An audience watching a bumpy 
+move, a bad composition, or a blurry moment in the shot may have their viewing 
+experience compromised.
+Solution
+Again, an editor cannot change the quality of the shots that he or she is given, but 
+must work with the material presented as best as possible. Seek out the best takes 
+FIGURE 2.27  Understand when track-out dolly shots are motivated by subject movement and when they are 
+not. A camera moving away from the location of a scene on its own appears to have a certain consciousness that 
+may not be evident among the other scenes in the program.
+☞  PIP #9 Select the Best Version of a Pan or Crab Dolly Shot
+
+
+[IMAGE_MARKER: images/fig_071_p074_1465e646.jpeg]
+
+
+--- Page 75 ---
+58  Grammar of the Edit
+that are available that meet the criteria for such a shot. In some cases, you may 
+use just the good portions of multiple takes and stitch them together with some 
+cutaways. If there are several takes, a shot should be selected where the camera 
+has “led the subject” (i.e., where there is more frame space before the subject than 
+behind – as shown in Figure 2.28), has good focus throughout, and is smooth, with 
+good pacing appropriate for the entire scene.
+Exception
+The exceptions to this practice may be found in fast-paced action shots, or even 
+handheld cinéma vérité style shooting where the slightly jerky camera adds to a 
+sense of immediacy, danger, or reality.
+Reason
+Cutting into a shot that is already in motion can cause a jump cut effect within the 
+mind of the viewer. Cutting away from a shot that is in motion to a static shot can 
+also be jarring, but it may be more acceptable if the narrative calls for such a visual 
+treatment.
+Solution
+The production team should provide pan, tilt, and dolly shots that begin with a static 
+frame, move for the duration of action, and then end on a static frame. This is not 
+always the case, but as an editor, you would hope for this scenario (Figure 2.29).
+If Shot 1 is a static, simple shot and you wish to cut to the complex moving shot 
+(Shot 2), then you should keep those static frames at the head of Shot 2. This allows 
+you to cut from static frames to static frames. The audience will treat this as an 
+invisible edit because movement comes after the static transition.
+ 
+FIGURE 2.28  Select the crab dolly shots that provide stability, good focus, and ample lead room for talent 
+movement. 
+☞  PIP #10 Begin and End Each Pan, Tilt, or 
+Dolly Shot on a Static Frame
+
+
+[IMAGE_MARKER: images/fig_072_p075_c205a036.jpeg]
+
+
+[IMAGE_MARKER: images/fig_073_p075_f4782a40.jpeg]
+
+
+--- Page 76 ---
+Chapter Two – Principles in Practice
+Chapter Two  |  Understanding the Visual Material  59
+At the end of Shot 2, after the tilt, pan, or dolly move, you would most likely wish to 
+finish that shot on a static frame as well. You can then cut to Shot 3, the next static 
+shot. This again provides an invisible edit for the audience: static to static.
+Exception
+If you decide to string several complex movement shots together, perhaps in an 
+action sequence, then you can cut not static to static but moving to moving to keep 
+the pace of the action going. One thing to watch out for in this scenario, however, is 
+the speed of the camera movement and of the subject movement within the shots 
+that you are cutting together. If the speeds do not match or are not at least some­
+what similar, then this can cause visual interruptions to the flow of images and the 
+audience may sense the shift in tempo.
+Reason
+Screen direction and flow of motion have a continuity of their own. When object 
+movement motivates a leading camera pan or tilt in Shot A and then Shot B reverses 
+that object’s movement, a visual “crash” will occur at the cut point. Screen directions 
+will have suddenly switched and the viewer will feel this reversal as a disorientation 
+of visual flow.
+ 
+ 
+FIGURE 2.29  The locked-off camera at the end of Shot 1 will help to create an invisible cut into the static start 
+frames in dolly Shot 2. 
+☞  PIP #11 Avoid Cutting Pans and Tilts That 
+Reverse Direction at the Cut Point
+
+
+[IMAGE_MARKER: images/fig_074_p076_fb9715e7.jpeg]
+
+
+[IMAGE_MARKER: images/fig_075_p076_8922600e.jpeg]
+
+
+[IMAGE_MARKER: images/fig_076_p076_999cab15.jpeg]
+
+
+[IMAGE_MARKER: images/fig_077_p076_59a95caf.jpeg]
+
+
+--- Page 77 ---
+60  Grammar of the Edit
+Solution
+You hope that the production team maintained screen direction and visual continuity 
+while they were shooting the coverage for the scene. If you do not have a continuous 
+direction in the footage between Shot A and Shot B, then you can either not use Shot 
+B or insert some other shot between the two to distract viewers and re-orient their 
+sense of movement so that when Shot B comes on the screen, they are not disturbed 
+by the alteration in the pan or tilt’s direction of movement.
+You can also employ a flip effect to switch left/right direction of movement (if no text 
+or numbers appear on the screen during the flipped shot).
+Exception
+As a creative practice, it may be worthwhile, given the appropriate topic in a pro­
+gram, to attempt to marry reversing pan or tilt shots to cause the visual crash for 
+effect. A story with strong conflicting themes, an experimental film, a non-fiction 
+promotional video, or a music video may exhibit such crash cuts.
+Chapter Two – Review
+1.	 An editor may show the actions of a scene unfold in different ways when 
+presented with a good variety of coverage shots. If the editor lacks diverse or 
+usable source material, his or her choices are greatly reduced.
+2.	 The basic shot types are the extreme close-up, big close-up/choker, close-up, 
+medium close-up/bust shot, medium shot/mid-shot, medium long shot/medium 
+wide shot, long shot/wide shot, very long shot/very wide shot, extreme long 
+shot/extreme wide shot, two-shot, and over-the-shoulder shot.
+3.	 Simple shots are static shots with only slight subject movement.
+4.	 Complex shots will contain a zooming focal length change and/or a pan/tilt 
+action.
+5.	 Developing shots have subject movement, lens movement, camera movement, 
+and mount movement all within the single take of the action being covered.
+6.	 In a three-person dialogue scene, beware of cutting from a 2-shot to another 
+2-shot, as one of those characters will be repeated and continuity of perfor­
+mance issues may exist.
+7.	 Edit in a wide shot depicting the placement of all subjects in the scene as soon 
+as possible after an extended series of close-up shots.

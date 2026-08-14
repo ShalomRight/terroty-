@@ -1,0 +1,13 @@
+{
+  "id": "directing-commercials",
+  "title": "Directing Commercials & TV Spots",
+  "tier": "composites",
+  "domain": "marketing-assets",
+  "status": "active",
+  "endpoint": "https://rendr-mcp-app-dis5.vercel.app/mcp",
+  "tool_binding": "rendr_generate_video",
+  "agents": [
+    "Agent 7 (Cinematic Director)"
+  ],
+  "description": "Directs 30s/60s broadcast and social commercials from treatment to final cut."
+}

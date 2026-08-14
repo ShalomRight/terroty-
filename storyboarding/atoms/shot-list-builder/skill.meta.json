@@ -1,0 +1,13 @@
+{
+  "id": "shot-list-builder",
+  "title": "Shot List Builder",
+  "tier": "atoms",
+  "domain": "storyboarding",
+  "status": "active",
+  "endpoint": "https://rendr-mcp-app-dis5.vercel.app/mcp",
+  "tool_binding": "rendr_generate_shotlist",
+  "agents": [
+    "Agent 6 (Storyboard Artist)"
+  ],
+  "description": "Creates structured camera shot lists with framing heights (ELS to ECU), angles, and focal lengths."
+}

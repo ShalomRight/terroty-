@@ -1,0 +1,15 @@
+{
+  "slug": "gsb-scoring-reference",
+  "version": "1.0.0",
+  "tier": "reference",
+  "domain": "content-creation",
+  "status": "active",
+  "tags": ["gsb", "benchmarks", "research"],
+  "agents": ["research-agent", "content-strategist"],
+  "requires_skills": [],
+  "requires_tools": [],
+  "requires_kbs": [],
+  "prompt_library": null,
+  "created": "2026-07-07",
+  "updated": "2026-07-07"
+}

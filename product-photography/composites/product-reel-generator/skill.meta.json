@@ -1,0 +1,13 @@
+{
+  "id": "product-reel-generator",
+  "title": "Product Reel Generator",
+  "tier": "composites",
+  "domain": "product-photography",
+  "status": "active",
+  "endpoint": "https://rendr-mcp-app-dis5.vercel.app/mcp",
+  "tool_binding": "rendr_generate_video",
+  "agents": [
+    "Agent 7 (Cinematic Director)"
+  ],
+  "description": "Creates Instagram and TikTok dynamic product showcase sequences."
+}
